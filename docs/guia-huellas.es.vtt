@@ -1,0 +1,536 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.938
+¿Os acordáis de la reserva de Laredo
+
+2
+00:00:01.950 --> 00:00:03.688
+que pasó de tres a nueve noches?
+
+3
+00:00:04.550 --> 00:00:06.925
+Imaginad que alguien os enseña la pantalla y
+
+4
+00:00:06.938 --> 00:00:10.050
+os dice, tranquilos, la comprobación ha
+salido bien.
+
+5
+00:00:10.925 --> 00:00:12.212
+Antes de dar por bueno el
+
+6
+00:00:12.225 --> 00:00:14.112
+cierre, yo le haría una pregunta.
+
+7
+00:00:14.975 --> 00:00:16.688
+¿Qué fichero acabas de comprobar?
+
+8
+00:00:17.562 --> 00:00:18.512
+Hoy vais a ver por
+
+9
+00:00:18.525 --> 00:00:20.300
+qué importa tanto esa pregunta.
+
+10
+00:00:21.162 --> 00:00:23.025
+Vamos a empezar en vuestro equipo,
+
+11
+00:00:23.175 --> 00:00:24.900
+desde la carpeta del laboratorio.
+
+12
+00:00:25.775 --> 00:00:27.512
+Si ya tenéis activo el perfil de
+
+13
+00:00:27.525 --> 00:00:30.088
+Hadoop de la unidad dos, podéis
+aprovecharlo.
+
+14
+00:00:30.962 --> 00:00:32.862
+Si venís de otro perfil, guardad
+
+15
+00:00:32.875 --> 00:00:34.700
+primero las evidencias y paradlo.
+
+16
+00:00:35.562 --> 00:00:38.388
+Después, elegid la orden de vuestro sistema
+y
+
+17
+00:00:38.400 --> 00:00:40.512
+esperad a que el laboratorio esté listo.
+
+18
+00:00:41.375 --> 00:00:43.462
+Ahora ejecutad esta orden para abrir
+
+19
+00:00:43.475 --> 00:00:45.325
+una consola dentro del contenedor.
+
+20
+00:00:46.188 --> 00:00:48.075
+Fijaos en el cambio de terminal.
+
+21
+00:00:48.950 --> 00:00:50.812
+A partir de aquí, las órdenes de la
+
+22
+00:00:50.825 --> 00:00:53.275
+práctica se escriben dentro de esa consola.
+
+23
+00:00:54.150 --> 00:00:56.688
+Y recordad dónde estáis, porque dentro de un
+
+24
+00:00:56.700 --> 00:00:59.300
+momento vamos a distinguir los ficheros
+locales del
+
+25
+00:00:59.312 --> 00:01:02.012
+contenedor de los que guarda el sistema
+distribuido.
+
+26
+00:01:02.188 --> 00:01:05.075
+Antes de copiar nada, elegid vuestro
+recorrido.
+
+27
+00:01:05.938 --> 00:01:09.000
+Si estáis preparando la práctica
+integradora, abrid el
+
+28
+00:01:09.012 --> 00:01:11.038
+enlace al primer paso de los apuntes.
+
+29
+00:01:11.912 --> 00:01:13.450
+Allí vais a guardar la huella
+
+30
+00:01:13.462 --> 00:01:14.925
+antes de provocar el cambio.
+
+31
+00:01:15.800 --> 00:01:18.088
+Para este vídeo seguiremos el ensayo breve,
+
+32
+00:01:18.300 --> 00:01:20.850
+donde ya tenemos preparadas las dos
+versiones.
+
+33
+00:01:21.725 --> 00:01:24.962
+Así podemos concentrarnos en interpretar
+cada resultado.
+
+34
+00:01:25.825 --> 00:01:28.325
+Primero creamos una carpeta temporal nueva.
+
+35
+00:01:29.188 --> 00:01:31.550
+La variable te guarda el camino hasta ella.
+
+36
+00:01:32.425 --> 00:01:35.450
+Entramos en esa carpeta y copiamos los dos
+ficheros.
+
+37
+00:01:36.362 --> 00:01:37.650
+¿Veis el punto al final
+
+38
+00:01:37.662 --> 00:01:38.850
+de la orden de copia?
+
+39
+00:01:39.712 --> 00:01:41.988
+Significa que queremos dejarlos aquí, en
+
+40
+00:01:42.000 --> 00:01:44.112
+la carpeta en la que estamos trabajando.
+
+41
+00:01:44.988 --> 00:01:47.138
+Comprobad que aparecen los dos nombres.
+
+42
+00:01:48.000 --> 00:01:49.688
+Vamos a tomar como referencia
+
+43
+00:01:49.700 --> 00:01:51.362
+el cierre que validó Finanzas.
+
+44
+00:01:52.238 --> 00:01:54.388
+La primera orden calcula su huella y el
+
+45
+00:01:54.400 --> 00:01:57.075
+signo mayor que dirige el resultado a un
+fichero.
+
+46
+00:01:57.950 --> 00:02:00.812
+Si la consola se queda en silencio, es
+normal.
+
+47
+00:02:01.712 --> 00:02:03.212
+Usad la segunda orden para
+
+48
+00:02:03.225 --> 00:02:04.550
+ver lo que habéis guardado.
+
+49
+00:02:05.412 --> 00:02:07.525
+Veréis una cadena larga de caracteres
+
+50
+00:02:07.538 --> 00:02:09.175
+y, a su derecha, un nombre.
+
+51
+00:02:10.062 --> 00:02:12.500
+Ahora sí, ejecutad la comprobación.
+
+52
+00:02:13.362 --> 00:02:15.300
+Nos dice que el aprobado está bien.
+
+53
+00:02:16.162 --> 00:02:17.500
+Parad aquí un segundo.
+
+54
+00:02:18.375 --> 00:02:20.288
+Si el candidato sigue teniendo nueve
+
+55
+00:02:20.300 --> 00:02:22.350
+noches, ¿por qué no nos ha avisado?
+
+56
+00:02:23.212 --> 00:02:24.700
+Mirad el nombre que acabamos
+
+57
+00:02:24.712 --> 00:02:26.075
+de leer en el manifiesto.
+
+58
+00:02:26.938 --> 00:02:28.825
+La orden ha buscado el aprobado.
+
+59
+00:02:29.700 --> 00:02:32.625
+El candidato todavía no ha entrado en la
+comprobación.
+
+60
+00:02:33.475 --> 00:02:35.650
+Calculemos entonces las dos huellas.
+
+61
+00:02:36.500 --> 00:02:38.800
+En pantalla os enseño solo el principio
+
+62
+00:02:38.812 --> 00:02:40.650
+y el final para que podáis leerlas.
+
+63
+00:02:41.525 --> 00:02:43.475
+Vosotros comparadlas completas.
+
+64
+00:02:44.350 --> 00:02:47.225
+Son distintas, así que los contenidos
+difieren.
+
+65
+00:02:48.100 --> 00:02:51.025
+Ahora bien, ¿podemos saber mirando esas
+letras si
+
+66
+00:02:51.038 --> 00:02:53.688
+ha cambiado el hotel, el importe o las
+noches?
+
+67
+00:02:54.575 --> 00:02:56.775
+Para eso necesitamos otra herramienta.
+
+68
+00:02:57.650 --> 00:03:00.325
+Al comparar las líneas, buscad el signo
+menos
+
+69
+00:03:00.338 --> 00:03:02.675
+y el signo más delante de la primera
+reserva.
+
+70
+00:03:03.550 --> 00:03:05.050
+Leed la cuarta columna.
+
+71
+00:03:05.925 --> 00:03:08.112
+Ahí están el tres y el nueve de Laredo.
+
+72
+00:03:08.975 --> 00:03:10.762
+Y un detalle que suele despistar.
+
+73
+00:03:11.638 --> 00:03:14.012
+En esta comparación, un código de salida
+
+74
+00:03:14.025 --> 00:03:16.662
+uno significa que se han encontrado
+diferencias.
+
+75
+00:03:17.550 --> 00:03:19.162
+Es justo lo que esperábamos.
+
+76
+00:03:20.100 --> 00:03:21.762
+Hagamos una última prueba.
+
+77
+00:03:22.625 --> 00:03:25.175
+Dentro de otra carpeta, guardad una copia
+
+78
+00:03:25.188 --> 00:03:27.288
+del candidato con el nombre del aprobado.
+
+79
+00:03:28.150 --> 00:03:31.288
+Antes de ejecutar la última línea, pensad
+qué pasará.
+
+80
+00:03:32.162 --> 00:03:34.225
+¿Bastará con ponerle el mismo nombre?
+
+81
+00:03:35.100 --> 00:03:36.375
+Ahora comprobadlo.
+
+82
+00:03:37.250 --> 00:03:39.262
+La verificación falla porque los bytes
+
+83
+00:03:39.275 --> 00:03:40.988
+siguen siendo los del candidato.
+
+84
+00:03:41.888 --> 00:03:45.150
+El aprobado original sigue intacto en la
+carpeta anterior.
+
+85
+00:03:46.038 --> 00:03:48.062
+¿Y si ahora generamos una referencia
+
+86
+00:03:48.075 --> 00:03:49.650
+nueva a partir del candidato?
+
+87
+00:03:50.512 --> 00:03:53.200
+La comprobación de esa copia podría salir
+bien,
+
+88
+00:03:53.412 --> 00:03:55.625
+pero habríamos perdido la comparación con el
+
+89
+00:03:55.638 --> 00:03:59.012
+cierre de Finanzas si sustituyésemos el
+manifiesto original.
+
+90
+00:03:59.912 --> 00:04:01.775
+Por eso es tan importante conservar
+
+91
+00:04:01.788 --> 00:04:04.062
+la referencia de confianza por separado.
+
+92
+00:04:04.938 --> 00:04:07.725
+Anotad también cuándo se obtuvo y de dónde
+salió.
+
+93
+00:04:08.600 --> 00:04:09.850
+Cambiemos de escala.
+
+94
+00:04:10.712 --> 00:04:14.138
+Hasta ahora hemos usado ficheros locales
+dentro del contenedor.
+
+95
+00:04:15.000 --> 00:04:17.650
+Vamos a preguntar al cliente de Hadoop qué
+sistema
+
+96
+00:04:17.663 --> 00:04:21.025
+tiene configurado por defecto, cuántos bytes
+cubre cada suma
+
+97
+00:04:21.038 --> 00:04:23.788
+de verificación y qué nodos de datos están
+activos.
+
+98
+00:04:24.712 --> 00:04:28.050
+Ejecutad las tres órdenes y guardad vuestra
+propia salida.
+
+99
+00:04:29.044 --> 00:04:30.519
+Fijaos en la dirección.
+
+100
+00:04:31.394 --> 00:04:33.606
+El puerto ocho mil veinte se utiliza aquí
+
+101
+00:04:33.619 --> 00:04:35.582
+para hablar con el servicio de nombres.
+
+102
+00:04:36.456 --> 00:04:39.256
+En cambio, el nueve mil ochocientos setenta
+es el
+
+103
+00:04:39.269 --> 00:04:41.744
+que abrís en el navegador para explorar el
+sistema.
+
+104
+00:04:42.606 --> 00:04:45.169
+Y si la segunda orden devuelve quinientos
+doce,
+
+105
+00:04:45.369 --> 00:04:47.606
+hablamos de bytes por suma de verificación.
+
+106
+00:04:48.469 --> 00:04:50.544
+No es el tamaño de un bloque entero.
+
+107
+00:04:51.406 --> 00:04:53.406
+Imaginad que queremos leer un fichero
+
+108
+00:04:53.419 --> 00:04:55.419
+que ya está en el sistema distribuido.
+
+109
+00:04:56.332 --> 00:04:57.832
+¿Quién nos entrega sus bytes?
+
+110
+00:04:58.732 --> 00:05:00.844
+Primero, el cliente pregunta al nodo
+
+111
+00:05:00.856 --> 00:05:02.732
+de nombres dónde están los bloques.
+
+112
+00:05:03.594 --> 00:05:05.794
+Después contacta directamente con un nodo
+
+113
+00:05:05.806 --> 00:05:07.456
+de datos que tenga una copia.
+
+114
+00:05:08.344 --> 00:05:10.419
+Al recibir los datos, el cliente
+
+115
+00:05:10.432 --> 00:05:12.194
+comprueba las sumas de cada tramo.
+
+116
+00:05:13.056 --> 00:05:15.744
+Dibujad esas dos conversaciones por
+separado.
+
+117
+00:05:16.619 --> 00:05:18.669
+Volvamos a la pregunta del principio.
+
+118
+00:05:19.532 --> 00:05:21.556
+Si el candidato se guardó ya con nueve
+
+119
+00:05:21.569 --> 00:05:25.282
+noches, podríamos leerlo sin que el sistema
+detectase daños.
+
+120
+00:05:26.144 --> 00:05:28.032
+Para decidir si corresponde al cierre
+
+121
+00:05:28.044 --> 00:05:31.069
+necesitamos contrastarlo con la referencia
+de Finanzas.
+
+122
+00:05:31.956 --> 00:05:33.932
+Guardad las dos huellas, la línea
+
+123
+00:05:33.944 --> 00:05:35.482
+que cambió y vuestro dibujo.
+
+124
+00:05:36.344 --> 00:05:38.719
+Y antes de pasar a mantenimiento, anotad
+
+125
+00:05:38.732 --> 00:05:40.619
+la ruta y dejad abierta la terminal.

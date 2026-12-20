@@ -1,0 +1,49 @@
+UT3 · 3.3–3.4 · HUELLAS Y CLIENTE HDFS
+BDA · IES Ataúlfo Argenta
+Reservas ficticias. Huellas abreviadas en pantalla y resultados esperados de ejemplo.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/huellas/
+
+00:00:00 · ¿Qué fichero acabas de comprobar?
+¿Os acordáis de la reserva de Laredo que pasó de tres a nueve noches? Imaginad que alguien os enseña la pantalla y os dice, tranquilos, la comprobación ha salido bien. Antes de dar por bueno el cierre, yo le haría una pregunta. ¿Qué fichero acabas de comprobar? Hoy vais a ver por qué importa tanto esa pregunta.
+
+00:00:20 · Preparad el laboratorio
+Vamos a empezar en vuestro equipo, desde la carpeta del laboratorio. Si ya tenéis activo el perfil de Hadoop de la unidad dos, podéis aprovecharlo. Si venís de otro perfil, guardad primero las evidencias y paradlo. Después, elegid la orden de vuestro sistema y esperad a que el laboratorio esté listo.
+
+00:00:40 · Abrid Bash dentro del contenedor
+Ahora ejecutad esta orden para abrir una consola dentro del contenedor. Fijaos en el cambio de terminal. A partir de aquí, las órdenes de la práctica se escriben dentro de esa consola. Y recordad dónde estáis, porque dentro de un momento vamos a distinguir los ficheros locales del contenedor de los que guarda el sistema distribuido.
+
+00:01:02 · Elegid un recorrido
+Antes de copiar nada, elegid vuestro recorrido. Si estáis preparando la práctica integradora, abrid el enlace al primer paso de los apuntes. Allí vais a guardar la huella antes de provocar el cambio. Para este vídeo seguiremos el ensayo breve, donde ya tenemos preparadas las dos versiones. Así podemos concentrarnos en interpretar cada resultado.
+
+00:01:25 · Trabajad sobre copias
+Primero creamos una carpeta temporal nueva. La variable te guarda el camino hasta ella. Entramos en esa carpeta y copiamos los dos ficheros. ¿Veis el punto al final de la orden de copia? Significa que queremos dejarlos aquí, en la carpeta en la que estamos trabajando. Comprobad que aparecen los dos nombres.
+
+00:01:47 · Guardad la referencia de Finanzas
+Vamos a tomar como referencia el cierre que validó Finanzas. La primera orden calcula su huella y el signo mayor que dirige el resultado a un fichero. Si la consola se queda en silencio, es normal. Usad la segunda orden para ver lo que habéis guardado. Veréis una cadena larga de caracteres y, a su derecha, un nombre.
+
+00:02:09 · Un «OK» que puede despistar
+Ahora sí, ejecutad la comprobación. Nos dice que el aprobado está bien. Parad aquí un segundo. Si el candidato sigue teniendo nueve noches, ¿por qué no nos ha avisado? Mirad el nombre que acabamos de leer en el manifiesto. La orden ha buscado el aprobado. El candidato todavía no ha entrado en la comprobación.
+
+00:02:33 · Comparad las dos huellas
+Calculemos entonces las dos huellas. En pantalla os enseño solo el principio y el final para que podáis leerlas. Vosotros comparadlas completas. Son distintas, así que los contenidos difieren. Ahora bien, ¿podemos saber mirando esas letras si ha cambiado el hotel, el importe o las noches? Para eso necesitamos otra herramienta.
+
+00:02:57 · ¿Qué campo cambió?
+Al comparar las líneas, buscad el signo menos y el signo más delante de la primera reserva. Leed la cuarta columna. Ahí están el tres y el nueve de Laredo. Y un detalle que suele despistar. En esta comparación, un código de salida uno significa que se han encontrado diferencias. Es justo lo que esperábamos.
+
+00:03:19 · ¿Basta con cambiar el nombre?
+Hagamos una última prueba. Dentro de otra carpeta, guardad una copia del candidato con el nombre del aprobado. Antes de ejecutar la última línea, pensad qué pasará. ¿Bastará con ponerle el mismo nombre? Ahora comprobadlo. La verificación falla porque los bytes siguen siendo los del candidato. El aprobado original sigue intacto en la carpeta anterior.
+
+00:03:45 · ¿Y si guardamos la huella demasiado tarde?
+¿Y si ahora generamos una referencia nueva a partir del candidato? La comprobación de esa copia podría salir bien, pero habríamos perdido la comparación con el cierre de Finanzas si sustituyésemos el manifiesto original. Por eso es tan importante conservar la referencia de confianza por separado. Anotad también cuándo se obtuvo y de dónde salió.
+
+00:04:08 · Preguntad al cliente de Hadoop
+Cambiemos de escala. Hasta ahora hemos usado ficheros locales dentro del contenedor. Vamos a preguntar al cliente de Hadoop qué sistema tiene configurado por defecto, cuántos bytes cubre cada suma de verificación y qué nodos de datos están activos. Ejecutad las tres órdenes y guardad vuestra propia salida.
+
+00:04:28 · ¿Qué significan estos números?
+Fijaos en la dirección. El puerto ocho mil veinte se utiliza aquí para hablar con el servicio de nombres. En cambio, el nueve mil ochocientos setenta es el que abrís en el navegador para explorar el sistema. Y si la segunda orden devuelve quinientos doce, hablamos de bytes por suma de verificación. No es el tamaño de un bloque entero.
+
+00:04:50 · ¿Quién entrega los bytes?
+Imaginad que queremos leer un fichero que ya está en el sistema distribuido. ¿Quién nos entrega sus bytes? Primero, el cliente pregunta al nodo de nombres dónde están los bloques. Después contacta directamente con un nodo de datos que tenga una copia. Al recibir los datos, el cliente comprueba las sumas de cada tramo. Dibujad esas dos conversaciones por separado.
+
+00:05:16 · ¿Podemos autorizar el panel?
+Volvamos a la pregunta del principio. Si el candidato se guardó ya con nueve noches, podríamos leerlo sin que el sistema detectase daños. Para decidir si corresponde al cierre necesitamos contrastarlo con la referencia de Finanzas. Guardad las dos huellas, la línea que cambió y vuestro dibujo. Y antes de pasar a mantenimiento, anotad la ruta y dejad abierta la terminal.
