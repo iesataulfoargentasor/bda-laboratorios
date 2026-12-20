@@ -1,0 +1,552 @@
+1
+00:00:00,100 --> 00:00:01,688
+Son las ocho de la mañana y en
+
+2
+00:00:01,700 --> 00:00:04,512
+recepción ya tenéis el parte de noches
+reservadas.
+
+3
+00:00:05,400 --> 00:00:08,588
+Justo cuando vais a enviarlo, os llama
+vuestra compañera.
+
+4
+00:00:09,450 --> 00:00:10,812
+Mañana me toca a mí.
+
+5
+00:00:11,712 --> 00:00:14,150
+¿Me enseñas cómo has sacado esas cifras?
+
+6
+00:00:15,012 --> 00:00:16,900
+Podríais mandarle una captura.
+
+7
+00:00:17,762 --> 00:00:19,338
+Pero, si mañana cambian las
+
+8
+00:00:19,350 --> 00:00:21,412
+reservas, ¿cómo va a actualizarla?
+
+9
+00:00:22,288 --> 00:00:24,062
+Vamos a compartir un cuaderno.
+
+10
+00:00:24,988 --> 00:00:27,825
+Dentro dejaremos la consulta, el resultado y
+
+11
+00:00:27,838 --> 00:00:30,238
+una explicación de cómo lo hemos comprobado.
+
+12
+00:00:31,100 --> 00:00:34,275
+Para ello, escribiremos unas pocas líneas de
+Python.
+
+13
+00:00:35,162 --> 00:00:37,112
+La biblioteca que veis en el centro se
+
+14
+00:00:37,125 --> 00:00:39,500
+encarga de comunicarse con la base de datos.
+
+15
+00:00:40,362 --> 00:00:41,625
+Y será el servidor el que
+
+16
+00:00:41,638 --> 00:00:43,300
+sume las noches de cada hotel.
+
+17
+00:00:44,162 --> 00:00:46,825
+Si venís de la práctica de particiones,
+guardad
+
+18
+00:00:46,838 --> 00:00:49,275
+las evidencias y salid de la consola de
+Mongo.
+
+19
+00:00:50,138 --> 00:00:53,150
+Después, desde la terminal del ordenador,
+detened el
+
+20
+00:00:53,162 --> 00:00:55,538
+perfil anterior e iniciad el que aparece
+aquí.
+
+21
+00:00:56,412 --> 00:00:58,438
+Elegid el bloque de vuestro sistema.
+
+22
+00:00:59,288 --> 00:01:00,762
+Si no había ningún perfil en
+
+23
+00:01:00,775 --> 00:01:02,912
+marcha, basta con la orden de inicio.
+
+24
+00:01:03,775 --> 00:01:06,238
+Cuando el laboratorio esté listo, ejecutad
+
+25
+00:01:06,250 --> 00:01:07,938
+la primera línea en la terminal.
+
+26
+00:01:08,788 --> 00:01:11,800
+Veréis una dirección que incluye una clave
+de acceso.
+
+27
+00:01:12,662 --> 00:01:14,588
+Si el navegador os la pide, copiad
+
+28
+00:01:14,600 --> 00:01:16,612
+solamente el valor que aparece después de
+
+29
+00:01:16,625 --> 00:01:18,588
+la palabra token y del signo igual.
+
+30
+00:01:19,512 --> 00:01:21,625
+Utilizad la dirección que aparece abajo
+
+31
+00:01:21,638 --> 00:01:23,438
+para entrar desde vuestro ordenador.
+
+32
+00:01:24,300 --> 00:01:26,400
+Esa clave queda fuera de las capturas.
+
+33
+00:01:27,362 --> 00:01:28,838
+En la página de la práctica
+
+34
+00:01:28,850 --> 00:01:30,750
+os he dejado un cuaderno de partida.
+
+35
+00:01:31,738 --> 00:01:33,775
+Podéis descargarlo y subirlo desde el
+
+36
+00:01:33,788 --> 00:01:35,712
+explorador de archivos de Jupyter.
+
+37
+00:01:36,588 --> 00:01:38,875
+Si preferís escribir el código vosotros,
+
+38
+00:01:39,062 --> 00:01:40,688
+cread un cuaderno de Python.
+
+39
+00:01:41,562 --> 00:01:43,775
+Para ejecutar cada celda, pulsad a la
+
+40
+00:01:43,788 --> 00:01:45,738
+vez la tecla de mayúsculas e intro.
+
+41
+00:01:46,625 --> 00:01:47,912
+Vamos con la primera.
+
+42
+00:01:48,788 --> 00:01:50,450
+Aquí suele surgir una duda.
+
+43
+00:01:51,325 --> 00:01:53,088
+Si he abierto el cuaderno desde mi
+
+44
+00:01:53,100 --> 00:01:55,450
+ordenador, ¿por qué escribo el nombre del
+
+45
+00:01:55,462 --> 00:01:57,500
+servicio en lugar de la dirección local?
+
+46
+00:01:58,388 --> 00:01:59,300
+Porque lo que veis en
+
+47
+00:01:59,312 --> 00:02:00,825
+el navegador es la interfaz.
+
+48
+00:02:01,712 --> 00:02:03,075
+El código de Python se
+
+49
+00:02:03,088 --> 00:02:04,875
+ejecuta dentro de un contenedor.
+
+50
+00:02:05,725 --> 00:02:07,362
+Y, desde allí, la dirección
+
+51
+00:02:07,375 --> 00:02:09,225
+local apunta al propio cuaderno.
+
+52
+00:02:10,100 --> 00:02:11,175
+Para llegar a la base de
+
+53
+00:02:11,188 --> 00:02:13,462
+datos, usamos el nombre del servicio.
+
+54
+00:02:14,338 --> 00:02:17,488
+Importad el cliente y guardad la dirección
+de conexión.
+
+55
+00:02:18,362 --> 00:02:20,512
+Fijaos en las dos últimas líneas.
+
+56
+00:02:21,388 --> 00:02:24,275
+La primera pregunta al servidor si está
+disponible.
+
+57
+00:02:25,150 --> 00:02:26,838
+La segunda cuenta los documentos
+
+58
+00:02:26,850 --> 00:02:28,388
+de la colección de reservas.
+
+59
+00:02:29,288 --> 00:02:30,500
+Esperamos quince.
+
+60
+00:02:31,388 --> 00:02:34,275
+Si el servidor responde, pero el recuento es
+cero,
+
+61
+00:02:34,400 --> 00:02:37,112
+revisad la base y la colección antes de
+continuar.
+
+62
+00:02:37,988 --> 00:02:39,450
+¿Os suena esta consulta?
+
+63
+00:02:40,312 --> 00:02:42,575
+Ya la utilizamos en la consola de Mongo.
+
+64
+00:02:43,475 --> 00:02:45,488
+La primera etapa reúne las reservas
+
+65
+00:02:45,500 --> 00:02:47,388
+del mismo hotel y suma las noches.
+
+66
+00:02:48,288 --> 00:02:51,075
+La segunda coloca los nombres en orden
+alfabético.
+
+67
+00:02:51,938 --> 00:02:53,562
+Al ejecutar esta celda puede
+
+68
+00:02:53,575 --> 00:02:54,988
+que no veáis nada debajo.
+
+69
+00:02:55,850 --> 00:02:56,712
+Es normal.
+
+70
+00:02:57,638 --> 00:03:00,200
+De momento solo hemos preparado la consulta.
+
+71
+00:03:01,062 --> 00:03:04,425
+Ahora sí, abrimos la conexión y enviamos la
+consulta.
+
+72
+00:03:05,288 --> 00:03:07,100
+Fijaos en la palabra que convierte
+
+73
+00:03:07,112 --> 00:03:08,625
+el resultado en una lista.
+
+74
+00:03:09,500 --> 00:03:12,688
+Recogemos las filas mientras la conexión
+está abierta.
+
+75
+00:03:13,550 --> 00:03:16,288
+Después, al salir del bloque, el cliente se
+
+76
+00:03:16,300 --> 00:03:18,812
+cierra y podemos seguir trabajando con la
+lista.
+
+77
+00:03:19,675 --> 00:03:21,788
+¿Cuántas filas esperáis encontrar si hay
+
+78
+00:03:21,800 --> 00:03:24,438
+quince reservas repartidas entre seis
+hoteles?
+
+79
+00:03:25,312 --> 00:03:27,325
+Tenemos seis filas, una por hotel.
+
+80
+00:03:28,200 --> 00:03:30,538
+Vamos a convertirlas en un diccionario.
+
+81
+00:03:31,400 --> 00:03:33,325
+Cada nombre nos permitirá recuperar el
+
+82
+00:03:33,338 --> 00:03:35,112
+número de noches que le corresponde.
+
+83
+00:03:36,000 --> 00:03:38,112
+A continuación imprimimos el detalle y
+
+84
+00:03:38,125 --> 00:03:40,150
+sumamos los valores del diccionario.
+
+85
+00:03:41,012 --> 00:03:43,012
+Antes de pasar a la siguiente pantalla,
+
+86
+00:03:43,125 --> 00:03:45,150
+¿cuántas noches os han salido en total?
+
+87
+00:03:46,012 --> 00:03:47,925
+Aquí tenéis el parte del cuaderno a la
+
+88
+00:03:47,938 --> 00:03:50,025
+izquierda y el de gerencia a la derecha.
+
+89
+00:03:50,900 --> 00:03:52,350
+Mirad la primera fila.
+
+90
+00:03:53,212 --> 00:03:54,512
+Cuatro noches en un lado
+
+91
+00:03:54,525 --> 00:03:55,575
+y trece en el otro.
+
+92
+00:03:56,450 --> 00:03:57,850
+¿Hemos cometido un error?
+
+93
+00:03:58,725 --> 00:04:01,025
+Buscad Comillas en la columna de la derecha.
+
+94
+00:04:01,912 --> 00:04:04,075
+Ahí está, con sus cuatro noches.
+
+95
+00:04:04,950 --> 00:04:06,400
+Ha cambiado la posición.
+
+96
+00:04:07,262 --> 00:04:09,612
+Por eso comparamos cada hotel por su nombre.
+
+97
+00:04:10,500 --> 00:04:11,812
+Vamos a comprobar una de
+
+98
+00:04:11,825 --> 00:04:13,375
+esas cifras desde el origen.
+
+99
+00:04:14,262 --> 00:04:16,062
+Filtrad las reservas de Laredo y
+
+100
+00:04:16,075 --> 00:04:18,275
+fijaos en las noches de cada estancia.
+
+101
+00:04:19,188 --> 00:04:20,850
+Son tres, dos y seis.
+
+102
+00:04:21,738 --> 00:04:23,388
+En total, once noches.
+
+103
+00:04:24,250 --> 00:04:26,625
+Si habíais pensado en doce, recordad que
+
+104
+00:04:26,638 --> 00:04:28,988
+aquella cifra pertenecía al fichero de
+Hadoop.
+
+105
+00:04:29,875 --> 00:04:32,612
+Aquí estamos utilizando la muestra de
+recepción.
+
+106
+00:04:33,604 --> 00:04:35,516
+Dejad abierto el cuaderno y volved
+
+107
+00:04:35,529 --> 00:04:36,979
+a la terminal del ordenador.
+
+108
+00:04:37,842 --> 00:04:40,379
+Ejecutad la comprobación de vuestro sistema.
+
+109
+00:04:41,242 --> 00:04:43,279
+Buscad el apartado de noches por hotel.
+
+110
+00:04:44,142 --> 00:04:46,816
+El programa también muestra una media en
+euros.
+
+111
+00:04:47,679 --> 00:04:49,216
+Cuidado con las unidades.
+
+112
+00:04:50,079 --> 00:04:52,666
+Esa media corresponde al importe por
+reserva.
+
+113
+00:04:53,529 --> 00:04:55,079
+Para comparar con el cuaderno,
+
+114
+00:04:55,204 --> 00:04:56,679
+mirad la cifra de noches.
+
+115
+00:04:57,554 --> 00:05:00,942
+Imaginad que ayer ejecutasteis una celda,
+guardasteis una
+
+116
+00:05:00,954 --> 00:05:03,766
+variable en memoria y luego borrasteis esa
+celda.
+
+117
+00:05:04,642 --> 00:05:06,229
+Hoy todo parece funcionar.
+
+118
+00:05:07,104 --> 00:05:09,354
+Pero ¿qué ocurrirá cuando vuestra compañera
+
+119
+00:05:09,366 --> 00:05:10,842
+abra el cuaderno desde cero?
+
+120
+00:05:11,704 --> 00:05:15,042
+Para averiguarlo, guardad el trabajo,
+reiniciad el núcleo
+
+121
+00:05:15,054 --> 00:05:17,192
+y ejecutad todas las celdas en orden.
+
+122
+00:05:18,054 --> 00:05:19,192
+Es una buena forma de
+
+123
+00:05:19,204 --> 00:05:21,016
+descubrir si falta algún paso.
+
+124
+00:05:21,879 --> 00:05:23,742
+Por último, guardad el cuaderno
+
+125
+00:05:23,754 --> 00:05:25,404
+con las salidas y descargadlo.
+
+126
+00:05:26,266 --> 00:05:28,679
+Añadid una explicación breve de la muestra
+que
+
+127
+00:05:28,692 --> 00:05:31,679
+habéis utilizado y de cómo habéis comprobado
+las cifras.
+
+128
+00:05:32,579 --> 00:05:34,704
+Y ahora pensad en vuestra compañera.
+
+129
+00:05:35,566 --> 00:05:38,229
+Si mañana recibe una reserva nueva de dos
+noches
+
+130
+00:05:38,242 --> 00:05:41,166
+en Laredo, ¿qué dos cifras del parte
+deberían cambiar?
+
+131
+00:05:42,042 --> 00:05:44,766
+Dejadle vuestra respuesta al final del
+cuaderno.

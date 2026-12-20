@@ -1,0 +1,49 @@
+UT2 · 2.9 · EL PARTE DESDE JUPYTERLAB
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/pymongo/
+
+00:00:00 · ¿Podría repetirlo el siguiente turno?
+Son las ocho de la mañana y en recepción ya tenéis el parte de noches reservadas. Justo cuando vais a enviarlo, os llama vuestra compañera. Mañana me toca a mí. ¿Me enseñas cómo has sacado esas cifras? Podríais mandarle una captura. Pero, si mañana cambian las reservas, ¿cómo va a actualizarla?
+
+00:00:21 · Del dato al informe
+Vamos a compartir un cuaderno. Dentro dejaremos la consulta, el resultado y una explicación de cómo lo hemos comprobado. Para ello, escribiremos unas pocas líneas de Python. La biblioteca que veis en el centro se encarga de comunicarse con la base de datos. Y será el servidor el que sume las noches de cada hotel.
+
+00:00:43 · Volved al perfil de MongoDB
+Si venís de la práctica de particiones, guardad las evidencias y salid de la consola de Mongo. Después, desde la terminal del ordenador, detened el perfil anterior e iniciad el que aparece aquí. Elegid el bloque de vuestro sistema. Si no había ningún perfil en marcha, basta con la orden de inicio.
+
+00:01:03 · Abrid JupyterLab
+Cuando el laboratorio esté listo, ejecutad la primera línea en la terminal. Veréis una dirección que incluye una clave de acceso. Si el navegador os la pide, copiad solamente el valor que aparece después de la palabra token y del signo igual. Utilizad la dirección que aparece abajo para entrar desde vuestro ordenador. Esa clave queda fuera de las capturas.
+
+00:01:26 · Preparad el cuaderno del turno
+En la página de la práctica os he dejado un cuaderno de partida. Podéis descargarlo y subirlo desde el explorador de archivos de Jupyter. Si preferís escribir el código vosotros, cread un cuaderno de Python. Para ejecutar cada celda, pulsad a la vez la tecla de mayúsculas e intro. Vamos con la primera.
+
+00:01:48 · ¿Desde dónde se conecta Python?
+Aquí suele surgir una duda. Si he abierto el cuaderno desde mi ordenador, ¿por qué escribo el nombre del servicio en lugar de la dirección local? Porque lo que veis en el navegador es la interfaz. El código de Python se ejecuta dentro de un contenedor. Y, desde allí, la dirección local apunta al propio cuaderno. Para llegar a la base de datos, usamos el nombre del servicio.
+
+00:02:13 · Celda 1 · ¿Responde el servidor?
+Importad el cliente y guardad la dirección de conexión. Fijaos en las dos últimas líneas. La primera pregunta al servidor si está disponible. La segunda cuenta los documentos de la colección de reservas. Esperamos quince. Si el servidor responde, pero el recuento es cero, revisad la base y la colección antes de continuar.
+
+00:02:37 · Celda 2 · Preparad la consulta
+¿Os suena esta consulta? Ya la utilizamos en la consola de Mongo. La primera etapa reúne las reservas del mismo hotel y suma las noches. La segunda coloca los nombres en orden alfabético. Al ejecutar esta celda puede que no veáis nada debajo. Es normal. De momento solo hemos preparado la consulta.
+
+00:03:00 · Celda 3 · Ejecutad y recoged los datos
+Ahora sí, abrimos la conexión y enviamos la consulta. Fijaos en la palabra que convierte el resultado en una lista. Recogemos las filas mientras la conexión está abierta. Después, al salir del bloque, el cliente se cierra y podemos seguir trabajando con la lista. ¿Cuántas filas esperáis encontrar si hay quince reservas repartidas entre seis hoteles?
+
+00:03:24 · Celda 4 · Dad forma al parte
+Tenemos seis filas, una por hotel. Vamos a convertirlas en un diccionario. Cada nombre nos permitirá recuperar el número de noches que le corresponde. A continuación imprimimos el detalle y sumamos los valores del diccionario. Antes de pasar a la siguiente pantalla, ¿cuántas noches os han salido en total?
+
+00:03:45 · Dos informes, dos órdenes distintos
+Aquí tenéis el parte del cuaderno a la izquierda y el de gerencia a la derecha. Mirad la primera fila. Cuatro noches en un lado y trece en el otro. ¿Hemos cometido un error? Buscad Comillas en la columna de la derecha. Ahí está, con sus cuatro noches. Ha cambiado la posición. Por eso comparamos cada hotel por su nombre.
+
+00:04:10 · Celda 5 · Revisad Laredo a mano
+Vamos a comprobar una de esas cifras desde el origen. Filtrad las reservas de Laredo y fijaos en las noches de cada estancia. Son tres, dos y seis. En total, once noches. Si habíais pensado en doce, recordad que aquella cifra pertenecía al fichero de Hadoop. Aquí estamos utilizando la muestra de recepción.
+
+00:04:33 · Contrastad el informe desde el equipo
+Dejad abierto el cuaderno y volved a la terminal del ordenador. Ejecutad la comprobación de vuestro sistema. Buscad el apartado de noches por hotel. El programa también muestra una media en euros. Cuidado con las unidades. Esa media corresponde al importe por reserva. Para comparar con el cuaderno, mirad la cifra de noches.
+
+00:04:57 · ¿Funcionará mañana desde cero?
+Imaginad que ayer ejecutasteis una celda, guardasteis una variable en memoria y luego borrasteis esa celda. Hoy todo parece funcionar. Pero ¿qué ocurrirá cuando vuestra compañera abra el cuaderno desde cero? Para averiguarlo, guardad el trabajo, reiniciad el núcleo y ejecutad todas las celdas en orden. Es una buena forma de descubrir si falta algún paso.
+
+00:05:21 · Entregad un informe que se pueda repetir
+Por último, guardad el cuaderno con las salidas y descargadlo. Añadid una explicación breve de la muestra que habéis utilizado y de cómo habéis comprobado las cifras. Y ahora pensad en vuestra compañera. Si mañana recibe una reserva nueva de dos noches en Laredo, ¿qué dos cifras del parte deberían cambiar? Dejadle vuestra respuesta al final del cuaderno.
