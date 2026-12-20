@@ -1,0 +1,52 @@
+UT2 · 2.1–2.3 · HADOOP Y HDFS
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/hadoop/
+
+00:00:00 · ¿Dónde están las reservas de Laredo?
+Hoy vamos a resolver dos preguntas con el mismo fichero. Desde recepción nos piden que comprobemos las noches reservadas en Laredo. Y, mientras tanto, una compañera de informática nos pregunta dónde están guardados esos datos. ¿Podríais enseñarle la dirección del bloque que contiene las reservas? Vamos a buscarla juntos.
+
+00:00:21 · Arrancad solo el perfil de Hadoop
+Abrid la terminal en la carpeta del laboratorio. Si venís de otro perfil, guardad el trabajo y detenedlo antes de seguir. Ahora elegid la orden que corresponde a vuestro equipo. Fijaos en que, en Ubuntu, escribimos el tres después de Python. Esperad a que el laboratorio os indique que está listo.
+
+00:00:42 · Dos ventanas para dos preguntas
+Antes de seguir, abrid los dos enlaces del segundo paso. En el primero, buscad el nodo que almacena los datos. En el segundo, buscad el que se encarga de ejecutar las tareas. Aunque los nombres se parecen, sus funciones son distintas. Volveremos a esta segunda ventana cuando lancemos el cálculo de las noches.
+
+00:01:04 · Entrad en el contenedor
+Volved a la terminal del ordenador y copiad esta línea completa. Al pulsar intro, fijaos en cómo cambia el texto que aparece antes del cursor. Acabáis de abrir una consola dentro del contenedor. A partir de aquí, escribid las órdenes en esa misma ventana.
+
+00:01:22 · ¿A qué sistema estamos conectados?
+Con la primera orden, preguntamos al cliente de Hadoop qué sistema de ficheros utiliza por defecto. Comparad vuestra respuesta con la que veis en pantalla. Después, ejecutad la última línea y buscad cuántos nodos de datos hay activos. Si no aparece ninguno, revisad el arranque antes de continuar.
+
+00:01:42 · Cread una carpeta para este ensayo
+Para que cada ensayo tenga su propia carpeta, vamos a incluir la hora, expresada en segundos, en el nombre. La primera línea guarda esa ruta en una variable que llamamos erre. La segunda os la enseña. Anotadla, porque la necesitaréis en la entrega. Y ahora sí, con la tercera línea creamos la carpeta en el sistema distribuido.
+
+00:02:05 · Copiad el fichero de reservas
+Fijaos en las dos rutas de la primera orden. A la izquierda está el fichero que el contenedor puede leer en la carpeta de prácticas. A la derecha está la carpeta que acabáis de crear en el sistema distribuido. ¿Y si al copiar no aparece ningún mensaje? Probad la última orden para comprobar que el fichero está allí.
+
+00:02:26 · Buscad las filas de Laredo
+Ya podemos responder a recepción. La parte de la izquierda lee el fichero que acabamos de subir. La barra vertical pasa su contenido al filtro de la derecha, que conserva las líneas donde aparece Laredo. Ejecutad la orden. ¿Cuántas filas os han salido?
+
+00:02:45 · ¿Qué columna hay que sumar?
+Aquí tenéis las cinco filas. Os he puesto los nombres de las columnas para que sea más sencillo leerlas. Contad desde la izquierda. Primero aparece el identificador de la reserva, después el hotel, luego el canal y, en cuarto lugar, las noches. Pausad un momento el vídeo y sumad esa columna.
+
+00:03:05 · Cinco reservas y doce noches
+Vamos a comprobarlo. Tres más dos son cinco. Añadimos una noche, luego cuatro y, por último, dos. En total, doce noches. Ya tenemos la respuesta para recepción. Ahora bien, ¿estarán esas cinco reservas en cinco bloques distintos?
+
+00:03:25 · Localizad el bloque
+Para averiguarlo, ejecutad esta orden sin salir de la consola. Le pedimos a Hadoop que nos enseñe el fichero, los bloques que lo componen y dónde se encuentran. Recordad que antes filtramos lo que veíamos en pantalla. El fichero sigue teniendo las reservas de todos los hoteles.
+
+00:03:43 · Cómo interpretar el informe
+Mirad este ejemplo de una ejecución del laboratorio. El fichero ocupa quinientos veintidós bytes y cabe entero en un bloque. Hay una copia disponible y, justo debajo, os he señalado la dirección del nodo que la guarda. En vuestro ordenador puede aparecer otra dirección. Anotad la vuestra. ¿Veis por qué cinco reservas no implican cinco bloques?
+
+00:04:08 · ¿Quién guarda cada cosa?
+Quizás os estéis preguntando algo. Si hemos abierto la consola en el contenedor del primer servicio, ¿por qué se guardan los datos en el segundo? Pensad en un índice. El primero sabe qué bloques corresponden a la ruta y dónde encontrarlos. El segundo guarda el contenido. En este ensayo solo tenemos una copia del bloque.
+
+00:04:31 · Volved al equipo y lanzad el cálculo
+Antes de salir, guardad vuestra ruta y el informe del bloque. Ahora escribid exit. Ya en vuestro equipo, elegid la orden de comprobación que corresponda. Se va a ejecutar un cálculo para todos los hoteles. Mientras trabaja, volved a la ventana del puerto ocho mil ochenta y ocho y buscad la aplicación.
+
+00:04:52 · ¿Coincide el cálculo de Laredo?
+¿Os salen las mismas doce noches que habíamos sumado a mano? Estupendo. Ahora sumad los cinco subtotales. El grupo completo reúne sesenta y dos noches. Si alguna cifra no os coincide, empezad por revisar qué fichero habéis utilizado y qué columna habéis sumado.
+
+00:05:11 · Preparad vuestra evidencia
+Para terminar, reunid la ruta completa, el tamaño, el número de bloques y la ubicación que habéis observado. Añadid las cinco filas y vuestra suma. Y ahora intentad explicárselo a un compañero. Si solo le dieseis la ruta del fichero, ¿cómo podría averiguar dónde se guardan las reservas de Laredo?

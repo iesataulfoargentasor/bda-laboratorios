@@ -1,0 +1,533 @@
+1
+00:00:00,100 --> 00:00:01,525
+Hoy vamos a resolver dos
+
+2
+00:00:01,538 --> 00:00:03,225
+preguntas con el mismo fichero.
+
+3
+00:00:04,100 --> 00:00:06,350
+Desde recepción nos piden que comprobemos
+
+4
+00:00:06,362 --> 00:00:08,125
+las noches reservadas en Laredo.
+
+5
+00:00:09,000 --> 00:00:11,900
+Y, mientras tanto, una compañera de
+informática
+
+6
+00:00:11,912 --> 00:00:14,575
+nos pregunta dónde están guardados esos
+datos.
+
+7
+00:00:15,438 --> 00:00:17,350
+¿Podríais enseñarle la dirección del
+
+8
+00:00:17,362 --> 00:00:19,038
+bloque que contiene las reservas?
+
+9
+00:00:19,900 --> 00:00:21,512
+Vamos a buscarla juntos.
+
+10
+00:00:22,475 --> 00:00:25,050
+Abrid la terminal en la carpeta del
+laboratorio.
+
+11
+00:00:25,912 --> 00:00:27,812
+Si venís de otro perfil, guardad
+
+12
+00:00:27,825 --> 00:00:29,862
+el trabajo y detenedlo antes de seguir.
+
+13
+00:00:30,738 --> 00:00:33,775
+Ahora elegid la orden que corresponde a
+vuestro equipo.
+
+14
+00:00:34,638 --> 00:00:37,088
+Fijaos en que, en Ubuntu, escribimos
+
+15
+00:00:37,100 --> 00:00:38,600
+el tres después de Python.
+
+16
+00:00:39,462 --> 00:00:41,012
+Esperad a que el laboratorio
+
+17
+00:00:41,025 --> 00:00:42,425
+os indique que está listo.
+
+18
+00:00:43,288 --> 00:00:44,925
+Antes de seguir, abrid los
+
+19
+00:00:44,938 --> 00:00:46,675
+dos enlaces del segundo paso.
+
+20
+00:00:47,538 --> 00:00:48,950
+En el primero, buscad el
+
+21
+00:00:48,962 --> 00:00:50,538
+nodo que almacena los datos.
+
+22
+00:00:51,400 --> 00:00:53,012
+En el segundo, buscad el que
+
+23
+00:00:53,025 --> 00:00:54,950
+se encarga de ejecutar las tareas.
+
+24
+00:00:55,812 --> 00:00:59,200
+Aunque los nombres se parecen, sus funciones
+son distintas.
+
+25
+00:01:00,088 --> 00:01:02,288
+Volveremos a esta segunda ventana cuando
+
+26
+00:01:02,300 --> 00:01:04,250
+lancemos el cálculo de las noches.
+
+27
+00:01:05,150 --> 00:01:06,912
+Volved a la terminal del ordenador
+
+28
+00:01:06,925 --> 00:01:08,675
+y copiad esta línea completa.
+
+29
+00:01:09,550 --> 00:01:11,925
+Al pulsar intro, fijaos en cómo cambia
+
+30
+00:01:11,938 --> 00:01:14,025
+el texto que aparece antes del cursor.
+
+31
+00:01:14,912 --> 00:01:17,688
+Acabáis de abrir una consola dentro del
+contenedor.
+
+32
+00:01:18,550 --> 00:01:20,362
+A partir de aquí, escribid las
+
+33
+00:01:20,375 --> 00:01:21,988
+órdenes en esa misma ventana.
+
+34
+00:01:22,850 --> 00:01:25,488
+Con la primera orden, preguntamos al cliente
+de
+
+35
+00:01:25,500 --> 00:01:28,275
+Hadoop qué sistema de ficheros utiliza por
+defecto.
+
+36
+00:01:29,150 --> 00:01:31,988
+Comparad vuestra respuesta con la que veis
+en pantalla.
+
+37
+00:01:32,875 --> 00:01:35,250
+Después, ejecutad la última línea y
+
+38
+00:01:35,262 --> 00:01:37,675
+buscad cuántos nodos de datos hay activos.
+
+39
+00:01:38,562 --> 00:01:40,475
+Si no aparece ninguno, revisad
+
+40
+00:01:40,488 --> 00:01:42,038
+el arranque antes de continuar.
+
+41
+00:01:42,912 --> 00:01:44,450
+Para que cada ensayo tenga su
+
+42
+00:01:44,462 --> 00:01:46,950
+propia carpeta, vamos a incluir la hora,
+
+43
+00:01:47,112 --> 00:01:49,338
+expresada en segundos, en el nombre.
+
+44
+00:01:50,212 --> 00:01:52,125
+La primera línea guarda esa ruta
+
+45
+00:01:52,138 --> 00:01:53,900
+en una variable que llamamos erre.
+
+46
+00:01:54,788 --> 00:01:56,425
+La segunda os la enseña.
+
+47
+00:01:57,312 --> 00:02:00,050
+Anotadla, porque la necesitaréis en la
+entrega.
+
+48
+00:02:00,912 --> 00:02:03,012
+Y ahora sí, con la tercera línea
+
+49
+00:02:03,025 --> 00:02:05,538
+creamos la carpeta en el sistema
+distribuido.
+
+50
+00:02:06,412 --> 00:02:08,850
+Fijaos en las dos rutas de la primera orden.
+
+51
+00:02:09,738 --> 00:02:11,500
+A la izquierda está el fichero que el
+
+52
+00:02:11,512 --> 00:02:14,012
+contenedor puede leer en la carpeta de
+prácticas.
+
+53
+00:02:14,888 --> 00:02:16,550
+A la derecha está la carpeta que
+
+54
+00:02:16,562 --> 00:02:18,838
+acabáis de crear en el sistema distribuido.
+
+55
+00:02:19,725 --> 00:02:22,112
+¿Y si al copiar no aparece ningún mensaje?
+
+56
+00:02:22,975 --> 00:02:25,050
+Probad la última orden para comprobar
+
+57
+00:02:25,062 --> 00:02:26,325
+que el fichero está allí.
+
+58
+00:02:27,200 --> 00:02:29,162
+Ya podemos responder a recepción.
+
+59
+00:02:30,038 --> 00:02:31,562
+La parte de la izquierda lee
+
+60
+00:02:31,575 --> 00:02:33,325
+el fichero que acabamos de subir.
+
+61
+00:02:34,212 --> 00:02:36,775
+La barra vertical pasa su contenido al
+filtro de
+
+62
+00:02:36,788 --> 00:02:40,012
+la derecha, que conserva las líneas donde
+aparece Laredo.
+
+63
+00:02:40,900 --> 00:02:42,238
+Ejecutad la orden.
+
+64
+00:02:43,100 --> 00:02:44,725
+¿Cuántas filas os han salido?
+
+65
+00:02:45,600 --> 00:02:47,350
+Aquí tenéis las cinco filas.
+
+66
+00:02:48,212 --> 00:02:49,625
+Os he puesto los nombres de las
+
+67
+00:02:49,638 --> 00:02:52,012
+columnas para que sea más sencillo leerlas.
+
+68
+00:02:52,950 --> 00:02:54,375
+Contad desde la izquierda.
+
+69
+00:02:55,250 --> 00:02:57,175
+Primero aparece el identificador de la
+
+70
+00:02:57,188 --> 00:02:59,650
+reserva, después el hotel, luego el canal
+
+71
+00:02:59,662 --> 00:03:01,850
+y, en cuarto lugar, las noches.
+
+72
+00:03:02,712 --> 00:03:05,475
+Pausad un momento el vídeo y sumad esa
+columna.
+
+73
+00:03:06,350 --> 00:03:07,662
+Vamos a comprobarlo.
+
+74
+00:03:08,562 --> 00:03:10,112
+Tres más dos son cinco.
+
+75
+00:03:10,988 --> 00:03:14,475
+Añadimos una noche, luego cuatro y, por
+último, dos.
+
+76
+00:03:15,375 --> 00:03:17,025
+En total, doce noches.
+
+77
+00:03:17,900 --> 00:03:20,100
+Ya tenemos la respuesta para recepción.
+
+78
+00:03:20,975 --> 00:03:22,875
+Ahora bien, ¿estarán esas cinco
+
+79
+00:03:22,888 --> 00:03:24,938
+reservas en cinco bloques distintos?
+
+80
+00:03:25,800 --> 00:03:28,125
+Para averiguarlo, ejecutad esta orden
+
+81
+00:03:28,138 --> 00:03:29,525
+sin salir de la consola.
+
+82
+00:03:30,400 --> 00:03:32,875
+Le pedimos a Hadoop que nos enseñe el
+fichero,
+
+83
+00:03:33,062 --> 00:03:35,462
+los bloques que lo componen y dónde se
+encuentran.
+
+84
+00:03:36,338 --> 00:03:39,412
+Recordad que antes filtramos lo que veíamos
+en pantalla.
+
+85
+00:03:40,275 --> 00:03:41,862
+El fichero sigue teniendo las
+
+86
+00:03:41,875 --> 00:03:43,525
+reservas de todos los hoteles.
+
+87
+00:03:44,400 --> 00:03:47,400
+Mirad este ejemplo de una ejecución del
+laboratorio.
+
+88
+00:03:48,262 --> 00:03:50,638
+El fichero ocupa quinientos veintidós bytes
+
+89
+00:03:50,650 --> 00:03:52,075
+y cabe entero en un bloque.
+
+90
+00:03:52,962 --> 00:03:55,762
+Hay una copia disponible y, justo debajo, os
+
+91
+00:03:55,775 --> 00:03:58,188
+he señalado la dirección del nodo que la
+guarda.
+
+92
+00:03:59,150 --> 00:04:01,838
+En vuestro ordenador puede aparecer otra
+dirección.
+
+93
+00:04:02,700 --> 00:04:03,862
+Anotad la vuestra.
+
+94
+00:04:04,725 --> 00:04:07,788
+¿Veis por qué cinco reservas no implican
+cinco bloques?
+
+95
+00:04:08,650 --> 00:04:10,650
+Quizás os estéis preguntando algo.
+
+96
+00:04:11,525 --> 00:04:13,388
+Si hemos abierto la consola en el
+
+97
+00:04:13,400 --> 00:04:15,662
+contenedor del primer servicio, ¿por qué
+
+98
+00:04:15,675 --> 00:04:17,500
+se guardan los datos en el segundo?
+
+99
+00:04:18,362 --> 00:04:19,663
+Pensad en un índice.
+
+100
+00:04:20,550 --> 00:04:22,638
+El primero sabe qué bloques corresponden
+
+101
+00:04:22,650 --> 00:04:24,375
+a la ruta y dónde encontrarlos.
+
+102
+00:04:25,238 --> 00:04:27,100
+El segundo guarda el contenido.
+
+103
+00:04:27,975 --> 00:04:30,800
+En este ensayo solo tenemos una copia del
+bloque.
+
+104
+00:04:31,828 --> 00:04:34,016
+Antes de salir, guardad vuestra ruta
+
+105
+00:04:34,028 --> 00:04:35,316
+y el informe del bloque.
+
+106
+00:04:36,203 --> 00:04:37,578
+Ahora escribid exit.
+
+107
+00:04:38,440 --> 00:04:40,328
+Ya en vuestro equipo, elegid la
+
+108
+00:04:40,340 --> 00:04:42,353
+orden de comprobación que corresponda.
+
+109
+00:04:43,216 --> 00:04:44,316
+Se va a ejecutar un
+
+110
+00:04:44,328 --> 00:04:46,016
+cálculo para todos los hoteles.
+
+111
+00:04:46,890 --> 00:04:49,503
+Mientras trabaja, volved a la ventana del
+puerto
+
+112
+00:04:49,516 --> 00:04:52,090
+ocho mil ochenta y ocho y buscad la
+aplicación.
+
+113
+00:04:52,966 --> 00:04:54,740
+¿Os salen las mismas doce noches
+
+114
+00:04:54,753 --> 00:04:56,103
+que habíamos sumado a mano?
+
+115
+00:04:56,978 --> 00:04:57,840
+Estupendo.
+
+116
+00:04:58,716 --> 00:05:00,766
+Ahora sumad los cinco subtotales.
+
+117
+00:05:01,628 --> 00:05:04,566
+El grupo completo reúne sesenta y dos
+noches.
+
+118
+00:05:05,440 --> 00:05:08,490
+Si alguna cifra no os coincide, empezad por
+revisar
+
+119
+00:05:08,503 --> 00:05:11,353
+qué fichero habéis utilizado y qué columna
+habéis sumado.
+
+120
+00:05:12,228 --> 00:05:15,703
+Para terminar, reunid la ruta completa, el
+tamaño, el
+
+121
+00:05:15,716 --> 00:05:18,478
+número de bloques y la ubicación que habéis
+observado.
+
+122
+00:05:19,353 --> 00:05:21,703
+Añadid las cinco filas y vuestra suma.
+
+123
+00:05:22,566 --> 00:05:25,228
+Y ahora intentad explicárselo a un
+compañero.
+
+124
+00:05:26,090 --> 00:05:28,790
+Si solo le dieseis la ruta del fichero,
+¿cómo
+
+125
+00:05:28,803 --> 00:05:31,753
+podría averiguar dónde se guardan las
+reservas de Laredo?
