@@ -1,0 +1,55 @@
+UT2 · 2.5–2.7 · MONGODB Y MODELADO
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/mongo/
+
+00:00:00 · ¿Dónde está la noche que falta?
+¿Os acordáis de las doce noches que sumamos en Laredo? Pues hoy, al abrir el informe de recepción, aparecen once. Y enseguida alguien pregunta si se nos habrá perdido una noche. Antes de tocar los datos, ¿qué os parece si averiguamos de dónde sale cada cifra?
+
+00:00:17 · ¿Qué estamos leyendo?
+En la práctica anterior leíamos las filas de un fichero. Hoy vamos a trabajar con documentos. Pensad en dos tipos de ficha. En la de una reserva nos interesa cuántas noches se queda el cliente. En la de una opinión, en cambio, podemos tener un título, varias etiquetas y hasta una conversación entre huéspedes.
+
+00:00:39 · Arrancad el perfil de MongoDB
+Si venís del ejercicio de los dos trabajadores, guardad antes vuestras evidencias. Después, en la terminal del ordenador, detened el perfil anterior e iniciad el de Mongo. Elegid el bloque de vuestro sistema. Si es la primera vez que abrís el laboratorio y no hay otro perfil en marcha, basta con la orden de inicio.
+
+00:00:59 · Entrad en la base hotel
+Una vez que esté listo, copiad la primera línea. Al pulsar intro entraréis en la consola de Mongo. Aquí, la primera comprobación es muy sencilla. Preguntadle en qué base estáis y qué colecciones contiene. ¿Veis las reservas y las opiniones? El lanzador ya se ha ocupado de cargarlas. No hace falta volver a importarlas.
+
+00:01:23 · ¿Cuántos documentos hay?
+Empecemos contando. Las llaves vacías indican que queremos contar todos los documentos de la colección. Deberían salir quince reservas y seis opiniones. Y aquí tenemos una primera pista. ¿Cuántas reservas había en el fichero de Hadoop? Veinte. Así que ya sabemos que estamos trabajando con muestras diferentes.
+
+00:01:47 · ¿Es una fecha o parece una fecha?
+Imaginad que mañana nos piden las entradas de la próxima semana. Una fecha escrita como texto puede tener buen aspecto en pantalla. Pero, ¿la reconoce la base de datos como una fecha? Con esta consulta contamos las reservas cuyo campo de entrada tiene el tipo correcto. Comparad el resultado con el recuento anterior.
+
+00:02:08 · Buscad las reservas de Laredo
+Vamos a acercarnos a Laredo. Fijaos en los dos pares de llaves. Con el primero elegimos el hotel. Con el segundo pedimos que nos enseñe solamente el nombre y las noches. El cero que veis junto al identificador lo oculta en la respuesta. El documento original se queda tal y como estaba.
+
+00:02:29 · Las tres estancias de Laredo
+Aquí tenemos una estancia de tres noches, otra de dos y otra de seis. Si las sumamos, salen once. Ya podemos responder a la pregunta inicial. En el fichero anterior había cinco reservas de Laredo. Aquí hay tres. La diferencia entre los dos totales, por sí sola, no demuestra que se haya perdido una noche.
+
+00:02:52 · Calculad el parte de los seis hoteles
+Ahora bien, ¿vamos a repetir esa suma a mano para cada hotel? Podemos pedírsela a Mongo de una sola vez. Primero agrupamos las reservas por el nombre del hotel. Dentro de cada grupo, sumamos las noches. Y, por último, ordenamos los resultados alfabéticamente. Pausad el vídeo y probad la consulta.
+
+00:03:15 · ¿Coincide vuestro informe?
+¿Os aparecen los seis hoteles? En esta tabla he añadido cuántas reservas tiene cada uno para que podáis comprobar los dos recuentos. Fijaos en Potes y en Laredo. Los dos tienen tres reservas, pero en Potes suman trece noches y en Laredo, once. En total, el grupo reúne cuarenta y seis noches.
+
+00:03:35 · Del parte de reservas a las opiniones
+Mientras preparamos el informe, recepción nos pide leer las respuestas a una opinión que se titula Vistas al mar. Buscadla con esta consulta. ¿Veis que debajo del título aparecen dos comentarios? Los dos están guardados dentro de la propia opinión. Y eso nos lleva a una decisión de diseño.
+
+00:03:56 · ¿Juntos o por separado?
+Si casi siempre leemos la opinión con sus dos o tres respuestas, guardarlo todo junto resulta cómodo. Pero imaginad que una publicación recibe miles de comentarios y que un equipo tiene que revisarlos por separado. Ahí podría interesarnos otra colección, con una referencia a la opinión de origen. ¿Qué elegiríais para el hotel y por qué?
+
+00:04:18 · Contrastad los resultados
+Guardad la consulta y su resultado. Después escribid exit y, ya en la terminal del equipo, lanzad la prueba de vuestro sistema. El laboratorio realiza treinta comprobaciones y genera el parte de gerencia. Si alguna falla, guardad el mensaje y revisad qué esperaba encontrar antes de repetir la carga.
+
+00:04:38 · Cambiad a la base de modelado
+Para la última parte vamos a cambiar de base. Así dejamos intactos los datos de recepción. Entrad con la primera orden y comprobad que estáis en la base de modelado. Si es la primera vez y está vacía, ejecutad la última línea. Si ya preparasteis los ejemplos, pasad directamente a consultar las medidas.
+
+00:05:00 · El sensor de la habitación 214
+En la habitación doscientos catorce de Laredo hay un sensor que registra la temperatura cada minuto. Tenemos dos horas de lecturas, pero han llegado en orden inverso. ¿Cómo sabemos a qué hora pertenece cada una? Mirad el instante que lleva guardado cada dato. Ese es el que utilizaremos para formar los dos grupos.
+
+00:05:21 · Primero agrupad, después comprobad
+Abrid el cálculo que tenéis enlazado en el cuarto paso y ejecutadlo en la consola de modelado. Cuando aparezcan los dos grupos horarios, usad el comprobador. ¿Por qué no basta con contar sesenta medidas por hora? Porque podríamos repetir una y perder otra sin que cambiase el recuento. Por eso revisamos también los identificadores.
+
+00:05:43 · ¿Qué vais a entregar?
+Para terminar, guardad el resultado por hotel, la comprobación de las fechas y la verificación del sensor. Añadid vuestra decisión sobre los comentarios con una razón concreta. Y ahora sí, si recepción volviese a preguntar por esa noche que parecía faltar, ¿qué dos consultas le enseñaríais para explicar la diferencia?

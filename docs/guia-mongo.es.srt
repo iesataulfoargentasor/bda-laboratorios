@@ -1,0 +1,566 @@
+1
+00:00:00,100 --> 00:00:01,375
+¿Os acordáis de las doce
+
+2
+00:00:01,388 --> 00:00:02,950
+noches que sumamos en Laredo?
+
+3
+00:00:03,812 --> 00:00:05,012
+Pues hoy, al abrir el
+
+4
+00:00:05,025 --> 00:00:07,238
+informe de recepción, aparecen once.
+
+5
+00:00:08,100 --> 00:00:09,950
+Y enseguida alguien pregunta si se
+
+6
+00:00:09,962 --> 00:00:11,475
+nos habrá perdido una noche.
+
+7
+00:00:12,362 --> 00:00:14,625
+Antes de tocar los datos, ¿qué os parece
+
+8
+00:00:14,638 --> 00:00:16,875
+si averiguamos de dónde sale cada cifra?
+
+9
+00:00:17,738 --> 00:00:19,512
+En la práctica anterior leíamos
+
+10
+00:00:19,525 --> 00:00:20,888
+las filas de un fichero.
+
+11
+00:00:21,750 --> 00:00:23,838
+Hoy vamos a trabajar con documentos.
+
+12
+00:00:24,700 --> 00:00:26,438
+Pensad en dos tipos de ficha.
+
+13
+00:00:27,325 --> 00:00:28,688
+En la de una reserva nos
+
+14
+00:00:28,700 --> 00:00:31,162
+interesa cuántas noches se queda el cliente.
+
+15
+00:00:32,075 --> 00:00:33,512
+En la de una opinión, en
+
+16
+00:00:33,525 --> 00:00:36,700
+cambio, podemos tener un título, varias
+etiquetas
+
+17
+00:00:36,712 --> 00:00:38,962
+y hasta una conversación entre huéspedes.
+
+18
+00:00:39,838 --> 00:00:41,338
+Si venís del ejercicio de los
+
+19
+00:00:41,350 --> 00:00:44,462
+dos trabajadores, guardad antes vuestras
+evidencias.
+
+20
+00:00:45,325 --> 00:00:48,125
+Después, en la terminal del ordenador,
+detened el
+
+21
+00:00:48,138 --> 00:00:50,125
+perfil anterior e iniciad el de Mongo.
+
+22
+00:00:50,988 --> 00:00:53,012
+Elegid el bloque de vuestro sistema.
+
+23
+00:00:53,862 --> 00:00:55,412
+Si es la primera vez que abrís
+
+24
+00:00:55,425 --> 00:00:57,300
+el laboratorio y no hay otro perfil en
+
+25
+00:00:57,312 --> 00:00:59,512
+marcha, basta con la orden de inicio.
+
+26
+00:01:00,375 --> 00:01:03,100
+Una vez que esté listo, copiad la primera
+línea.
+
+27
+00:01:03,988 --> 00:01:06,712
+Al pulsar intro entraréis en la consola de
+Mongo.
+
+28
+00:01:07,588 --> 00:01:10,288
+Aquí, la primera comprobación es muy
+sencilla.
+
+29
+00:01:11,150 --> 00:01:14,312
+Preguntadle en qué base estáis y qué
+colecciones contiene.
+
+30
+00:01:15,188 --> 00:01:17,250
+¿Veis las reservas y las opiniones?
+
+31
+00:01:18,112 --> 00:01:20,588
+El lanzador ya se ha ocupado de cargarlas.
+
+32
+00:01:21,462 --> 00:01:23,475
+No hace falta volver a importarlas.
+
+33
+00:01:24,350 --> 00:01:25,675
+Empecemos contando.
+
+34
+00:01:26,538 --> 00:01:28,588
+Las llaves vacías indican que queremos
+
+35
+00:01:28,600 --> 00:01:30,988
+contar todos los documentos de la colección.
+
+36
+00:01:31,900 --> 00:01:34,900
+Deberían salir quince reservas y seis
+opiniones.
+
+37
+00:01:35,762 --> 00:01:37,662
+Y aquí tenemos una primera pista.
+
+38
+00:01:38,525 --> 00:01:40,875
+¿Cuántas reservas había en el fichero de
+Hadoop?
+
+39
+00:01:41,762 --> 00:01:42,375
+Veinte.
+
+40
+00:01:43,250 --> 00:01:44,412
+Así que ya sabemos que
+
+41
+00:01:44,425 --> 00:01:46,775
+estamos trabajando con muestras diferentes.
+
+42
+00:01:47,650 --> 00:01:49,512
+Imaginad que mañana nos piden las
+
+43
+00:01:49,525 --> 00:01:51,200
+entradas de la próxima semana.
+
+44
+00:01:52,088 --> 00:01:54,050
+Una fecha escrita como texto puede
+
+45
+00:01:54,062 --> 00:01:55,688
+tener buen aspecto en pantalla.
+
+46
+00:01:56,600 --> 00:01:58,075
+Pero, ¿la reconoce la base
+
+47
+00:01:58,088 --> 00:01:59,450
+de datos como una fecha?
+
+48
+00:02:00,312 --> 00:02:02,775
+Con esta consulta contamos las reservas cuyo
+
+49
+00:02:02,788 --> 00:02:04,925
+campo de entrada tiene el tipo correcto.
+
+50
+00:02:05,775 --> 00:02:08,325
+Comparad el resultado con el recuento
+anterior.
+
+51
+00:02:09,188 --> 00:02:10,912
+Vamos a acercarnos a Laredo.
+
+52
+00:02:11,788 --> 00:02:13,800
+Fijaos en los dos pares de llaves.
+
+53
+00:02:14,675 --> 00:02:16,488
+Con el primero elegimos el hotel.
+
+54
+00:02:17,350 --> 00:02:18,875
+Con el segundo pedimos que nos
+
+55
+00:02:18,888 --> 00:02:21,300
+enseñe solamente el nombre y las noches.
+
+56
+00:02:22,162 --> 00:02:23,500
+El cero que veis junto al
+
+57
+00:02:23,512 --> 00:02:25,725
+identificador lo oculta en la respuesta.
+
+58
+00:02:26,588 --> 00:02:29,400
+El documento original se queda tal y como
+estaba.
+
+59
+00:02:30,262 --> 00:02:32,562
+Aquí tenemos una estancia de tres noches,
+
+60
+00:02:32,688 --> 00:02:34,250
+otra de dos y otra de seis.
+
+61
+00:02:35,112 --> 00:02:37,012
+Si las sumamos, salen once.
+
+62
+00:02:37,875 --> 00:02:40,275
+Ya podemos responder a la pregunta inicial.
+
+63
+00:02:41,175 --> 00:02:44,062
+En el fichero anterior había cinco reservas
+de Laredo.
+
+64
+00:02:44,938 --> 00:02:45,925
+Aquí hay tres.
+
+65
+00:02:46,788 --> 00:02:49,300
+La diferencia entre los dos totales, por sí
+
+66
+00:02:49,312 --> 00:02:52,112
+sola, no demuestra que se haya perdido una
+noche.
+
+67
+00:02:53,000 --> 00:02:54,925
+Ahora bien, ¿vamos a repetir esa
+
+68
+00:02:54,938 --> 00:02:56,500
+suma a mano para cada hotel?
+
+69
+00:02:57,362 --> 00:02:59,800
+Podemos pedírsela a Mongo de una sola vez.
+
+70
+00:03:00,662 --> 00:03:03,525
+Primero agrupamos las reservas por el nombre
+del hotel.
+
+71
+00:03:04,375 --> 00:03:06,925
+Dentro de cada grupo, sumamos las noches.
+
+72
+00:03:07,825 --> 00:03:11,425
+Y, por último, ordenamos los resultados
+alfabéticamente.
+
+73
+00:03:12,300 --> 00:03:14,588
+Pausad el vídeo y probad la consulta.
+
+74
+00:03:15,450 --> 00:03:17,075
+¿Os aparecen los seis hoteles?
+
+75
+00:03:17,938 --> 00:03:20,525
+En esta tabla he añadido cuántas reservas
+tiene
+
+76
+00:03:20,538 --> 00:03:23,312
+cada uno para que podáis comprobar los dos
+recuentos.
+
+77
+00:03:24,175 --> 00:03:25,988
+Fijaos en Potes y en Laredo.
+
+78
+00:03:26,850 --> 00:03:29,400
+Los dos tienen tres reservas, pero en Potes
+
+79
+00:03:29,412 --> 00:03:31,700
+suman trece noches y en Laredo, once.
+
+80
+00:03:32,562 --> 00:03:35,550
+En total, el grupo reúne cuarenta y seis
+noches.
+
+81
+00:03:36,412 --> 00:03:39,050
+Mientras preparamos el informe, recepción
+nos
+
+82
+00:03:39,062 --> 00:03:41,100
+pide leer las respuestas a una opinión
+
+83
+00:03:41,112 --> 00:03:42,500
+que se titula Vistas al mar.
+
+84
+00:03:43,412 --> 00:03:45,112
+Buscadla con esta consulta.
+
+85
+00:03:45,975 --> 00:03:48,912
+¿Veis que debajo del título aparecen dos
+comentarios?
+
+86
+00:03:49,788 --> 00:03:52,600
+Los dos están guardados dentro de la propia
+opinión.
+
+87
+00:03:53,475 --> 00:03:55,838
+Y eso nos lleva a una decisión de diseño.
+
+88
+00:03:56,700 --> 00:03:58,938
+Si casi siempre leemos la opinión con sus
+
+89
+00:03:58,950 --> 00:04:02,488
+dos o tres respuestas, guardarlo todo junto
+resulta cómodo.
+
+90
+00:04:03,362 --> 00:04:06,738
+Pero imaginad que una publicación recibe
+miles de comentarios
+
+91
+00:04:06,750 --> 00:04:09,350
+y que un equipo tiene que revisarlos por
+separado.
+
+92
+00:04:10,250 --> 00:04:12,900
+Ahí podría interesarnos otra colección, con
+
+93
+00:04:12,912 --> 00:04:14,950
+una referencia a la opinión de origen.
+
+94
+00:04:15,825 --> 00:04:17,837
+¿Qué elegiríais para el hotel y por qué?
+
+95
+00:04:18,725 --> 00:04:20,900
+Guardad la consulta y su resultado.
+
+96
+00:04:21,762 --> 00:04:24,288
+Después escribid exit y, ya en la terminal
+
+97
+00:04:24,300 --> 00:04:26,862
+del equipo, lanzad la prueba de vuestro
+sistema.
+
+98
+00:04:27,800 --> 00:04:30,525
+El laboratorio realiza treinta
+comprobaciones y
+
+99
+00:04:30,538 --> 00:04:32,138
+genera el parte de gerencia.
+
+100
+00:04:33,012 --> 00:04:35,688
+Si alguna falla, guardad el mensaje y
+revisad
+
+101
+00:04:35,700 --> 00:04:38,250
+qué esperaba encontrar antes de repetir la
+carga.
+
+102
+00:04:39,220 --> 00:04:41,695
+Para la última parte vamos a cambiar de
+base.
+
+103
+00:04:42,558 --> 00:04:45,145
+Así dejamos intactos los datos de recepción.
+
+104
+00:04:46,008 --> 00:04:48,145
+Entrad con la primera orden y comprobad
+
+105
+00:04:48,158 --> 00:04:49,858
+que estáis en la base de modelado.
+
+106
+00:04:50,732 --> 00:04:51,958
+Si es la primera vez y
+
+107
+00:04:51,970 --> 00:04:54,420
+está vacía, ejecutad la última línea.
+
+108
+00:04:55,295 --> 00:04:57,595
+Si ya preparasteis los ejemplos, pasad
+
+109
+00:04:57,608 --> 00:04:59,670
+directamente a consultar las medidas.
+
+110
+00:05:00,545 --> 00:05:03,070
+En la habitación doscientos catorce de
+Laredo hay
+
+111
+00:05:03,082 --> 00:05:05,820
+un sensor que registra la temperatura cada
+minuto.
+
+112
+00:05:06,695 --> 00:05:08,770
+Tenemos dos horas de lecturas, pero
+
+113
+00:05:08,782 --> 00:05:10,308
+han llegado en orden inverso.
+
+114
+00:05:11,158 --> 00:05:13,520
+¿Cómo sabemos a qué hora pertenece cada una?
+
+115
+00:05:14,395 --> 00:05:16,982
+Mirad el instante que lleva guardado cada
+dato.
+
+116
+00:05:17,845 --> 00:05:19,382
+Ese es el que utilizaremos
+
+117
+00:05:19,395 --> 00:05:20,895
+para formar los dos grupos.
+
+118
+00:05:21,758 --> 00:05:23,982
+Abrid el cálculo que tenéis enlazado en el
+
+119
+00:05:23,995 --> 00:05:26,845
+cuarto paso y ejecutadlo en la consola de
+modelado.
+
+120
+00:05:27,708 --> 00:05:31,132
+Cuando aparezcan los dos grupos horarios,
+usad el comprobador.
+
+121
+00:05:31,995 --> 00:05:32,970
+¿Por qué no basta con
+
+122
+00:05:32,982 --> 00:05:34,708
+contar sesenta medidas por hora?
+
+123
+00:05:35,582 --> 00:05:37,558
+Porque podríamos repetir una y perder
+
+124
+00:05:37,570 --> 00:05:39,370
+otra sin que cambiase el recuento.
+
+125
+00:05:40,232 --> 00:05:42,845
+Por eso revisamos también los
+identificadores.
+
+126
+00:05:43,720 --> 00:05:46,570
+Para terminar, guardad el resultado por
+hotel, la
+
+127
+00:05:46,582 --> 00:05:49,558
+comprobación de las fechas y la verificación
+del sensor.
+
+128
+00:05:50,432 --> 00:05:52,232
+Añadid vuestra decisión sobre los
+
+129
+00:05:52,245 --> 00:05:54,345
+comentarios con una razón concreta.
+
+130
+00:05:55,208 --> 00:05:57,920
+Y ahora sí, si recepción volviese a
+preguntar
+
+131
+00:05:57,932 --> 00:06:00,132
+por esa noche que parecía faltar, ¿qué
+
+132
+00:06:00,145 --> 00:06:03,295
+dos consultas le enseñaríais para explicar
+la diferencia?
