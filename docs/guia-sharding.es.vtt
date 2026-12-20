@@ -1,0 +1,554 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.900
+Imaginaos que Ana llama al hotel
+
+2
+00:00:01.912 --> 00:00:04.150
+de Santander para confirmar su estancia.
+
+3
+00:00:05.050 --> 00:00:08.725
+Reservó cinco noches en recepción por
+cuatrocientos diez euros.
+
+4
+00:00:09.588 --> 00:00:12.262
+Justo hoy, el equipo de informática ha
+repartido
+
+5
+00:00:12.275 --> 00:00:14.750
+las reservas entre dos grupos de servidores.
+
+6
+00:00:15.612 --> 00:00:17.500
+¿A cuál le preguntamos por la de Ana?
+
+7
+00:00:18.362 --> 00:00:20.088
+¿Y cómo sabemos que sigue teniendo
+
+8
+00:00:20.100 --> 00:00:21.725
+las cinco noches que contrató?
+
+9
+00:00:22.588 --> 00:00:25.125
+En la práctica anterior, cuando se detenía
+el
+
+10
+00:00:25.138 --> 00:00:27.738
+primario, otro miembro podía tomar el
+relevo.
+
+11
+00:00:28.600 --> 00:00:30.300
+Hoy vamos a dar un paso más.
+
+12
+00:00:31.175 --> 00:00:32.862
+Queremos que cada grupo se encargue
+
+13
+00:00:32.875 --> 00:00:34.450
+de una parte de las reservas.
+
+14
+00:00:35.312 --> 00:00:38.550
+Y, dentro de cada grupo, seguiremos teniendo
+réplicas.
+
+15
+00:00:39.412 --> 00:00:41.725
+Así que las dos ideas se pueden combinar.
+
+16
+00:00:42.588 --> 00:00:44.288
+Volvamos a la llamada de Ana.
+
+17
+00:00:45.162 --> 00:00:46.825
+Quien atiende el teléfono no tiene
+
+18
+00:00:46.838 --> 00:00:48.862
+que memorizar dónde está cada reserva.
+
+19
+00:00:49.725 --> 00:00:52.388
+La consulta se envía al servicio de
+recepción.
+
+20
+00:00:53.262 --> 00:00:55.612
+Este utiliza la información del servidor de
+
+21
+00:00:55.625 --> 00:00:58.175
+configuración para decidir a qué grupo
+preguntar.
+
+22
+00:00:59.050 --> 00:01:01.512
+Según los datos que le demos, puede
+necesitar
+
+23
+00:01:01.525 --> 00:01:03.188
+consultar a uno o a los dos.
+
+24
+00:01:04.075 --> 00:01:07.062
+Si venís del ejercicio anterior, comprobad
+que habéis
+
+25
+00:01:07.075 --> 00:01:10.575
+recuperado el servidor que detuvisteis y
+guardad las evidencias.
+
+26
+00:01:11.438 --> 00:01:13.788
+Cerrad las consolas de los contenedores.
+
+27
+00:01:14.675 --> 00:01:16.612
+A continuación, en la terminal del
+
+28
+00:01:16.625 --> 00:01:19.138
+ordenador, elegid el bloque de vuestro
+sistema.
+
+29
+00:01:20.000 --> 00:01:22.000
+Si no teníais ningún perfil activo,
+
+30
+00:01:22.150 --> 00:01:23.775
+basta con la orden de inicio.
+
+31
+00:01:24.638 --> 00:01:27.062
+Durante el primer arranque, fijaos en la
+lista
+
+32
+00:01:27.075 --> 00:01:29.562
+de grupos que conoce el servicio de
+recepción.
+
+33
+00:01:30.425 --> 00:01:32.975
+En un entorno recién preparado está vacía.
+
+34
+00:01:33.850 --> 00:01:37.362
+Después se incorpora Trasmiera y, a
+continuación, Liébana.
+
+35
+00:01:38.238 --> 00:01:39.450
+Guardad la salida.
+
+36
+00:01:40.338 --> 00:01:42.900
+Si ya habíais hecho la práctica, es normal
+
+37
+00:01:42.912 --> 00:01:45.725
+que los dos aparezcan registrados desde el
+principio.
+
+38
+00:01:46.600 --> 00:01:48.700
+Ejecutad esta orden y localizad los
+
+39
+00:01:48.712 --> 00:01:50.200
+nombres de los dos grupos.
+
+40
+00:01:51.075 --> 00:01:53.812
+¿Podemos afirmar ya que cada uno guarda
+reservas?
+
+41
+00:01:54.675 --> 00:01:55.588
+Todavía no.
+
+42
+00:01:56.450 --> 00:01:59.050
+De momento sabemos que el sistema los
+reconoce.
+
+43
+00:01:59.912 --> 00:02:01.912
+Nos falta decidir cómo repartir los
+
+44
+00:02:01.925 --> 00:02:04.375
+documentos y comprobar dónde acaba cada
+parte.
+
+45
+00:02:05.262 --> 00:02:06.762
+Antes de lanzar la prueba,
+
+46
+00:02:06.988 --> 00:02:09.312
+ordenad los seis hoteles alfabéticamente.
+
+47
+00:02:10.188 --> 00:02:12.325
+Vamos a poner la frontera en Potes.
+
+48
+00:02:13.212 --> 00:02:15.625
+Comillas, Laredo y Noja quedan antes.
+
+49
+00:02:16.488 --> 00:02:18.488
+Ahora viene la pregunta interesante.
+
+50
+00:02:19.375 --> 00:02:21.475
+¿Dónde colocaríais el propio Potes?
+
+51
+00:02:22.350 --> 00:02:24.162
+¿Y dónde buscaríais la reserva de
+
+52
+00:02:24.175 --> 00:02:25.825
+Ana, que está en Santander?
+
+53
+00:02:26.725 --> 00:02:29.438
+Pausad el vídeo y dibujad los dos
+intervalos.
+
+54
+00:02:30.288 --> 00:02:32.200
+Fijaos en lo que hace el programa.
+
+55
+00:02:33.062 --> 00:02:36.125
+Primero divide el espacio de nombres en dos
+intervalos.
+
+56
+00:02:37.000 --> 00:02:38.712
+En ese momento, ambos pueden
+
+57
+00:02:38.725 --> 00:02:40.038
+seguir en el mismo grupo.
+
+58
+00:02:40.900 --> 00:02:42.538
+Después traslada a Liébana el
+
+59
+00:02:42.550 --> 00:02:44.312
+intervalo que empieza en Potes.
+
+60
+00:02:45.188 --> 00:02:46.450
+Y aquí está la clave.
+
+61
+00:02:47.325 --> 00:02:50.325
+El primer nombre del segundo intervalo está
+incluido.
+
+62
+00:02:51.225 --> 00:02:54.088
+Por tanto, Potes se mueve con Reinosa y
+Santander.
+
+63
+00:02:54.962 --> 00:02:57.050
+Ahora sí, ejecutad la prueba.
+
+64
+00:02:57.925 --> 00:03:00.188
+El laboratorio parte de quince reservas
+
+65
+00:03:00.200 --> 00:03:02.525
+y prepara dos colecciones para compararlas.
+
+66
+00:03:03.400 --> 00:03:05.275
+Una utiliza el nombre del hotel y la
+
+67
+00:03:05.288 --> 00:03:07.938
+otra utiliza el identificador de cada
+documento.
+
+68
+00:03:08.812 --> 00:03:12.300
+Guardad la salida del primer ensayo,
+especialmente la línea
+
+69
+00:03:12.312 --> 00:03:15.050
+que indica dónde estaba el rango antes del
+traslado.
+
+70
+00:03:15.912 --> 00:03:18.362
+Entrad en la consola a través de recepción.
+
+71
+00:03:19.238 --> 00:03:21.325
+La primera consulta permite comprobar
+
+72
+00:03:21.338 --> 00:03:23.038
+que estáis conectados al router.
+
+73
+00:03:23.912 --> 00:03:26.338
+Después, buscad la colección de reservas
+
+74
+00:03:26.350 --> 00:03:28.162
+por rango en el informe de estado.
+
+75
+00:03:29.025 --> 00:03:30.700
+Leed los límites y el nombre
+
+76
+00:03:30.712 --> 00:03:32.750
+del grupo encargado de cada intervalo.
+
+77
+00:03:33.612 --> 00:03:35.075
+Con la última orden podéis
+
+78
+00:03:35.088 --> 00:03:37.062
+consultar el reparto de documentos.
+
+79
+00:03:37.912 --> 00:03:39.575
+¿Coincide con vuestro dibujo?
+
+80
+00:03:40.438 --> 00:03:43.575
+En Trasmiera quedan siete reservas y en
+Liébana, ocho.
+
+81
+00:03:44.450 --> 00:03:45.788
+Fijaos en Santander.
+
+82
+00:03:46.662 --> 00:03:48.562
+Lo encontramos en Liébana porque la
+
+83
+00:03:48.575 --> 00:03:49.850
+ese va después de la pe.
+
+84
+00:03:50.762 --> 00:03:53.112
+Los nombres de los grupos pueden despistar.
+
+85
+00:03:53.975 --> 00:03:56.512
+Aquí manda el orden alfabético del hotel, no
+
+86
+00:03:56.525 --> 00:03:58.212
+la comarca en la que se encuentra.
+
+87
+00:03:59.075 --> 00:04:00.900
+Ahora vamos a responder a Ana.
+
+88
+00:04:01.775 --> 00:04:03.088
+Copiad la consulta.
+
+89
+00:04:03.950 --> 00:04:06.325
+Le indicamos al router el hotel y, además,
+
+90
+00:04:06.475 --> 00:04:09.012
+buscamos el nombre dentro de la lista de
+huéspedes.
+
+91
+00:04:09.888 --> 00:04:12.600
+Como conocemos el hotel, el router puede
+dirigir
+
+92
+00:04:12.612 --> 00:04:14.788
+la petición al grupo que tiene ese rango.
+
+93
+00:04:15.650 --> 00:04:17.262
+¿Os aparecen las cinco noches
+
+94
+00:04:17.275 --> 00:04:18.950
+y los cuatrocientos diez euros?
+
+95
+00:04:19.924 --> 00:04:22.012
+Comparad ahora las dos colecciones.
+
+96
+00:04:22.874 --> 00:04:25.336
+En la segunda, Mongo calcula un valor
+
+97
+00:04:25.349 --> 00:04:27.012
+a partir del identificador de cada
+
+98
+00:04:27.024 --> 00:04:29.662
+reserva y utiliza ese valor para repartirla.
+
+99
+00:04:30.536 --> 00:04:32.674
+Así, dos reservas del mismo hotel
+
+100
+00:04:32.686 --> 00:04:34.549
+pueden acabar en grupos distintos.
+
+101
+00:04:35.412 --> 00:04:36.912
+Si buscamos solo por hotel,
+
+102
+00:04:37.074 --> 00:04:38.824
+habrá que consultar ambos grupos.
+
+103
+00:04:39.749 --> 00:04:41.962
+Y con tan pocos documentos, tampoco
+
+104
+00:04:41.974 --> 00:04:44.249
+esperéis un reparto exacto por mitades.
+
+105
+00:04:45.124 --> 00:04:48.462
+Para terminar la comprobación, ejecutad la
+primera línea.
+
+106
+00:04:49.349 --> 00:04:51.762
+Deberíais ver tres resultados correctos.
+
+107
+00:04:52.636 --> 00:04:53.486
+¿Por qué tres?
+
+108
+00:04:54.386 --> 00:04:56.636
+Porque comparamos la colección original con
+
+109
+00:04:56.649 --> 00:04:58.262
+las dos formas de repartirla.
+
+110
+00:04:59.136 --> 00:05:01.786
+Son las mismas quince reservas en cada caso.
+
+111
+00:05:02.662 --> 00:05:04.286
+No suméis las tres filas.
+
+112
+00:05:05.162 --> 00:05:08.199
+Y recordad que, aunque coincida el total,
+también
+
+113
+00:05:08.212 --> 00:05:10.849
+importa que cada reserva conserve su
+contenido.
+
+114
+00:05:11.712 --> 00:05:13.262
+Guardad el mapa del reparto y
+
+115
+00:05:13.274 --> 00:05:15.199
+la respuesta a la consulta de Ana.
+
+116
+00:05:16.136 --> 00:05:18.062
+Añadid la salida del comprobador.
+
+117
+00:05:18.936 --> 00:05:21.549
+Con esas evidencias podéis explicar dónde
+están
+
+118
+00:05:21.562 --> 00:05:23.374
+los datos y si se han conservado.
+
+119
+00:05:24.236 --> 00:05:25.874
+¿Podemos decir también que ahora
+
+120
+00:05:25.886 --> 00:05:27.586
+las consultas son más rápidas?
+
+121
+00:05:28.449 --> 00:05:30.962
+Para responder a eso tendríamos que
+medirlas.
+
+122
+00:05:31.836 --> 00:05:33.599
+Os dejo una última pregunta.
+
+123
+00:05:34.462 --> 00:05:37.012
+Si recepción siempre conoce el nombre del
+hotel,
+
+124
+00:05:37.224 --> 00:05:39.874
+parece cómodo tener juntas todas sus
+reservas.
+
+125
+00:05:40.736 --> 00:05:42.286
+Pero imaginad que nueve de cada
+
+126
+00:05:42.299 --> 00:05:45.149
+diez reservas pertenecen al mismo
+establecimiento.
+
+127
+00:05:46.024 --> 00:05:48.062
+¿Qué pasaría con el grupo que las recibe?
+
+128
+00:05:48.936 --> 00:05:51.249
+Comentadlo con vuestro compañero y decidid
+
+129
+00:05:51.262 --> 00:05:53.799
+qué ventaja estaríais dispuestos a
+sacrificar.

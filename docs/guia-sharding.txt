@@ -1,0 +1,52 @@
+UT2 · 2.8 · PARTICIONES EN TRASMIERA Y LIÉBANA
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/sharding/
+
+00:00:00 · ¿Dónde está la reserva de Ana?
+Imaginaos que Ana llama al hotel de Santander para confirmar su estancia. Reservó cinco noches en recepción por cuatrocientos diez euros. Justo hoy, el equipo de informática ha repartido las reservas entre dos grupos de servidores. ¿A cuál le preguntamos por la de Ana? ¿Y cómo sabemos que sigue teniendo las cinco noches que contrató?
+
+00:00:22 · ¿Copiar o repartir?
+En la práctica anterior, cuando se detenía el primario, otro miembro podía tomar el relevo. Hoy vamos a dar un paso más. Queremos que cada grupo se encargue de una parte de las reservas. Y, dentro de cada grupo, seguiremos teniendo réplicas. Así que las dos ideas se pueden combinar.
+
+00:00:42 · ¿A quién le pregunta recepción?
+Volvamos a la llamada de Ana. Quien atiende el teléfono no tiene que memorizar dónde está cada reserva. La consulta se envía al servicio de recepción. Este utiliza la información del servidor de configuración para decidir a qué grupo preguntar. Según los datos que le demos, puede necesitar consultar a uno o a los dos.
+
+00:01:03 · Iniciad el perfil de particiones
+Si venís del ejercicio anterior, comprobad que habéis recuperado el servidor que detuvisteis y guardad las evidencias. Cerrad las consolas de los contenedores. A continuación, en la terminal del ordenador, elegid el bloque de vuestro sistema. Si no teníais ningún perfil activo, basta con la orden de inicio.
+
+00:01:24 · ¿Qué grupos reconoce el router?
+Durante el primer arranque, fijaos en la lista de grupos que conoce el servicio de recepción. En un entorno recién preparado está vacía. Después se incorpora Trasmiera y, a continuación, Liébana. Guardad la salida. Si ya habíais hecho la práctica, es normal que los dos aparezcan registrados desde el principio.
+
+00:01:46 · Consultad el estado inicial
+Ejecutad esta orden y localizad los nombres de los dos grupos. ¿Podemos afirmar ya que cada uno guarda reservas? Todavía no. De momento sabemos que el sistema los reconoce. Nos falta decidir cómo repartir los documentos y comprobar dónde acaba cada parte.
+
+00:02:04 · Antes de ejecutar, haced una predicción
+Antes de lanzar la prueba, ordenad los seis hoteles alfabéticamente. Vamos a poner la frontera en Potes. Comillas, Laredo y Noja quedan antes. Ahora viene la pregunta interesante. ¿Dónde colocaríais el propio Potes? ¿Y dónde buscaríais la reserva de Ana, que está en Santander? Pausad el vídeo y dibujad los dos intervalos.
+
+00:02:29 · Dividir y trasladar son dos pasos
+Fijaos en lo que hace el programa. Primero divide el espacio de nombres en dos intervalos. En ese momento, ambos pueden seguir en el mismo grupo. Después traslada a Liébana el intervalo que empieza en Potes. Y aquí está la clave. El primer nombre del segundo intervalo está incluido. Por tanto, Potes se mueve con Reinosa y Santander.
+
+00:02:54 · Ejecutad el reparto
+Ahora sí, ejecutad la prueba. El laboratorio parte de quince reservas y prepara dos colecciones para compararlas. Una utiliza el nombre del hotel y la otra utiliza el identificador de cada documento. Guardad la salida del primer ensayo, especialmente la línea que indica dónde estaba el rango antes del traslado.
+
+00:03:15 · Leed el mapa de reservas_rango
+Entrad en la consola a través de recepción. La primera consulta permite comprobar que estáis conectados al router. Después, buscad la colección de reservas por rango en el informe de estado. Leed los límites y el nombre del grupo encargado de cada intervalo. Con la última orden podéis consultar el reparto de documentos.
+
+00:03:37 · ¿Dónde queda Santander?
+¿Coincide con vuestro dibujo? En Trasmiera quedan siete reservas y en Liébana, ocho. Fijaos en Santander. Lo encontramos en Liébana porque la ese va después de la pe. Los nombres de los grupos pueden despistar. Aquí manda el orden alfabético del hotel, no la comarca en la que se encuentra.
+
+00:03:58 · Recuperad la reserva de Ana
+Ahora vamos a responder a Ana. Copiad la consulta. Le indicamos al router el hotel y, además, buscamos el nombre dentro de la lista de huéspedes. Como conocemos el hotel, el router puede dirigir la petición al grupo que tiene ese rango. ¿Os aparecen las cinco noches y los cuatrocientos diez euros?
+
+00:04:19 · ¿Y si la clave es el identificador?
+Comparad ahora las dos colecciones. En la segunda, Mongo calcula un valor a partir del identificador de cada reserva y utiliza ese valor para repartirla. Así, dos reservas del mismo hotel pueden acabar en grupos distintos. Si buscamos solo por hotel, habrá que consultar ambos grupos. Y con tan pocos documentos, tampoco esperéis un reparto exacto por mitades.
+
+00:04:44 · ¿Se ha conservado el contenido?
+Para terminar la comprobación, ejecutad la primera línea. Deberíais ver tres resultados correctos. ¿Por qué tres? Porque comparamos la colección original con las dos formas de repartirla. Son las mismas quince reservas en cada caso. No suméis las tres filas. Y recordad que, aunque coincida el total, también importa que cada reserva conserve su contenido.
+
+00:05:11 · ¿Qué demuestra cada prueba?
+Guardad el mapa del reparto y la respuesta a la consulta de Ana. Añadid la salida del comprobador. Con esas evidencias podéis explicar dónde están los datos y si se han conservado. ¿Podemos decir también que ahora las consultas son más rápidas? Para responder a eso tendríamos que medirlas.
+
+00:05:31 · ¿Qué clave elegiríais para el hotel?
+Os dejo una última pregunta. Si recepción siempre conoce el nombre del hotel, parece cómodo tener juntas todas sus reservas. Pero imaginad que nueve de cada diez reservas pertenecen al mismo establecimiento. ¿Qué pasaría con el grupo que las recibe? Comentadlo con vuestro compañero y decidid qué ventaja estaríais dispuestos a sacrificar.
