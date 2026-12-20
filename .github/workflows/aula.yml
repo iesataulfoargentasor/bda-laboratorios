@@ -1,7 +1,7 @@
 name: Prácticas del grupo hotelero
 on:
   push:
-    paths-ignore: ['**.md']
+    paths-ignore: ['**.md', 'docs/**', 'mkdocs.yml', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
