@@ -1,5 +1,7 @@
 # Big Data Aplicado · Laboratorios del grupo hotelero
 
+**[Abrir la guía de prácticas](https://iesataulfoargentasor.github.io/bda-laboratorios/)** · [Primeros pasos](https://iesataulfoargentasor.github.io/bda-laboratorios/empezar/) · [UT2](https://iesataulfoargentasor.github.io/bda-laboratorios/ut2/) · [UT3](https://iesataulfoargentasor.github.io/bda-laboratorios/ut3/)
+
 **IES Ataúlfo Argenta · Curso de especialización en IA y Big Data · 2026/27**
 
 [UT2 · Almacenamiento y procesamiento](https://iesataulfoargentasor.github.io/bda_2026_2027/ut2/) · [UT3 · Integridad y mantenimiento](https://iesataulfoargentasor.github.io/bda_2026_2027/ut3/) · [Pruebas automáticas](https://github.com/iesataulfoargentasor/bda-laboratorios/actions/workflows/aula.yml)
