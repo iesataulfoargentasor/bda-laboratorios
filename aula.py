@@ -62,12 +62,13 @@ def script(n, archivo, db="admin"):
     ejecutar(n,"mongosh","--quiet",db,"/practicas/"+archivo+".js")
 
 def replicar(n, archivo):
-    if mongo(n,'db.adminCommand({replSetGetStatus:1}).ok') != "1":
+    if mongo(n,'db.hello().setName || "sin-configurar"') == "sin-configurar":
         script(n,archivo)
     esperar(n,["mongosh","--quiet","--eval","db.hello().primary"],":27017")
 
 def inicio(servicios):
     if "namenode" in servicios:
+        dc("build","namenode")
         iniciar_hdfs("namenode",sorted(n for n in servicios if n.startswith("datanode")))
         if "destino" in servicios:
             iniciar_hdfs("destino",["archivo"])

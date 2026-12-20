@@ -7,7 +7,11 @@ services:
     - ut3-integridad
     - ut3-migracion
     hostname: namenode
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - hdfs
     - namenode
@@ -26,7 +30,11 @@ services:
     - ut3-integridad
     - ut3-migracion
     hostname: datanode
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - hdfs
     - datanode
@@ -41,7 +49,11 @@ services:
     - ut3-integridad
     - ut3-migracion
     hostname: resourcemanager
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - yarn
     - resourcemanager
@@ -56,7 +68,11 @@ services:
     - ut3-integridad
     - ut3-migracion
     hostname: nodemanager
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - yarn
     - nodemanager
@@ -66,7 +82,11 @@ services:
     profiles:
     - ut2-distribuido
     hostname: nodemanager2
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - yarn
     - nodemanager
@@ -76,7 +96,11 @@ services:
     profiles:
     - ut3-integridad
     hostname: datanode2
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - hdfs
     - datanode
@@ -88,7 +112,11 @@ services:
     profiles:
     - ut3-integridad
     hostname: datanode3
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - hdfs
     - datanode
@@ -100,7 +128,11 @@ services:
     profiles:
     - ut3-migracion
     hostname: destino
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - hdfs
     - namenode
@@ -116,7 +148,11 @@ services:
     profiles:
     - ut3-migracion
     hostname: archivo
-    image: apache/hadoop:3.4.1
+    build:
+      context: .
+      dockerfile: Hadoop.Dockerfile
+    image: bda-laboratorios-hadoop:3.4.1
+    pull_policy: never
     command:
     - hdfs
     - datanode
