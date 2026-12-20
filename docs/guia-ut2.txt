@@ -1,0 +1,43 @@
+UT2 · DEL ALMACENAMIENTO AL CIERRE POR HOTEL
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/ut2/
+
+00:00:00 · ¿Cinco reservas o doce noches?
+Imaginaos que os llama la encargada del hotel de Laredo. Os dice que tiene cinco reservas, pero en el informe que acabáis de preparar aparecen doce noches. ¿Se habrá colado algún error? Antes de contestarle, vamos a abrir el fichero y a comprobarlo juntos.
+
+00:00:16 · Empezad por la primera tarjeta
+En la página de la unidad dos, abrid la primera tarjeta. Si ya tenéis el equipo preparado, elegid la pestaña de vuestro sistema y arrancad el perfil que indica la guía. Después, entrad en la consola del contenedor. Ahí vais a copiar el fichero de reservas al sistema de almacenamiento distribuido.
+
+00:00:36 · Leed la columna «noches»
+Ahora buscad las filas de Laredo. Mirad la tabla. Por la web entraron dos reservas, una de tres noches y otra de cuatro. La agencia añadió dos estancias de dos noches cada una. Y en recepción se registró una noche más. Si queréis, pausad el vídeo y haced la suma. ¿Veis? Cinco reservas y doce noches. Las dos cifras eran correctas.
+
+00:01:04 · ¿Dónde está guardado el fichero?
+Bien, ya sabemos qué contiene el fichero. Pero, ¿dónde se guarda? Buscad en la guía la orden que muestra los bloques y sus ubicaciones. En esta práctica, el fichero cabe en un solo bloque. Anotad dónde está. Así podréis explicar tanto el resultado del hotel como el lugar del que habéis leído los datos.
+
+00:01:26 · ¿Qué pasa con dos trabajadores?
+Vamos a ampliar la mirada a todos los hoteles. En la siguiente práctica, repetiréis el cálculo, primero con un trabajador y después con dos. Con el fichero pequeño, en ambos casos deben salir sesenta y dos noches. Ahora bien, que haya dos trabajadores disponibles, ¿significa que los dos han participado? Comprobad a quién se asignó cada tarea.
+
+00:01:50 · ¿Ha merecido la pena el cambio?
+Para comparar los tiempos, usad la misma entrada grande en los dos ensayos. Haced una ejecución de calentamiento y, a continuación, medid otras tres. Ordenad los tiempos y quedaos con el del medio. Esa es la mediana. Si el segundo ensayo tarda más, investigad por qué. Es un resultado que también merece la pena explicar.
+
+00:02:14 · ¿Dónde están las dieciséis noches?
+Y ahora viene una sorpresa. Al pasar a la práctica de documentos, el total baja a cuarenta y seis noches. ¿Hemos perdido dieciséis por el camino? Fijaos en cuántas reservas hay a cada lado. Hemos cambiado de muestra. Aquí trabajamos con quince reservas y, además, disponemos de seis opiniones para estudiar cómo organizar la información.
+
+00:02:38 · ¿Quién confirma la siguiente reserva?
+En el apartado de réplicas, imaginad que recepción está atendiendo a un cliente y el servidor que acepta las escrituras deja de estar disponible. ¿Cuándo podrá confirmar otra reserva? Seguid el ensayo guiado, identificad qué servidor toma el relevo y, al final, comprobad que podéis leer las dos reservas.
+
+00:02:57 · ¿En qué grupo queda Santander?
+La segunda tarjeta del mismo apartado plantea otra pregunta. ¿Cómo repartimos las reservas entre dos grupos de servidores? En este ejemplo, ordenamos los nombres alfabéticamente y ponemos la frontera en Potes. ¿A qué lado queda Santander? Exacto, en el grupo de Liébana. Ha cambiado la ubicación, pero los totales por hotel tienen que mantenerse.
+
+00:03:22 · Un parte que se pueda repetir
+Con todo esto, ya podéis preparar el parte para gerencia. Guardad primero las evidencias y volved al perfil que indica la guía. Abrid el cuaderno, ejecutad la consulta y comprobad los subtotales. Pensad en la persona que os sustituirá mañana. ¿Podría abrir vuestro cuaderno y obtener el mismo informe sin tener que preguntaros nada?
+
+00:03:44 · El cierre de las ocho
+Y llegamos al cierre de las ocho. Esta vez recibiréis un histórico nuevo. Como cambian las columnas, revisad primero qué datos necesita vuestro programa. Ensayad con tres mil reservas y, cuando hayáis comprobado que funciona, preparad los tres millones de la entrega. ¿Qué cifras esperáis ahora? Consultad la referencia de esta práctica.
+
+00:04:08 · ¿Qué vais a presentar a gerencia?
+A la hora de presentar el informe, empezad por el periodo que habéis analizado. Después, enseñad cómo habéis comprobado las cifras de cada hotel. Y, por último, contad si os ha compensado ampliar los recursos. ¿Qué haríais si el informe estuviera listo antes, pero faltaran las reservas de un hotel?
+
+00:04:28 · Ahora os toca a vosotros
+De momento, vamos paso a paso. Volved a la primera tarjeta y buscad las cinco reservas de Laredo. Guardad la salida que demuestra vuestra suma y localizad el bloque del fichero. Y ahora sí, si os volviera a llamar la encargada, ¿cómo le explicaríais de dónde salen esas doce noches?

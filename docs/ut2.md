@@ -4,6 +4,22 @@ Empieza por el CSV de veinte reservas. Cambia a la muestra documental al llegar 
 
 [Preparar el equipo](empezar.md) · [Apuntes de la unidad](https://iesataulfoargentasor.github.io/bda_2026_2027/ut2/)
 
+## ¿Cinco reservas o doce noches?
+
+Recepción cuenta cinco reservas en Laredo y gerencia ve doce noches en su informe. ¿Pueden tener razón las dos? Sigue el recorrido de las siete prácticas en **4 minutos y 49 segundos**.
+
+<video controls playsinline preload="none" poster="../guia-ut2-portada.jpg" aria-label="Videoguía de la UT2 del almacenamiento al cierre por hotel" style="display:block;width:100%;max-width:900px;margin:1rem auto;border-radius:12px">
+  <source src="../guia-ut2.mp4" type="video/mp4">
+  <track kind="captions" src="../guia-ut2.es.vtt" srclang="es" label="Español">
+  Puedes descargar el vídeo en el enlace siguiente.
+</video>
+
+[Descargar vídeo](guia-ut2.mp4) · [Transcripción con tiempos](guia-ut2.txt) · [Subtítulos](guia-ut2.es.srt)
+
+**Para empezar**, pausa el vídeo en el minuto 0:37 y suma las noches por canal. Después, [abre la primera práctica](hadoop.md) y comprueba el resultado en el fichero de reservas.
+
+## Elige tu práctica
+
 <div class="grid cards" markdown>
 
 -   **2.1–2.3 · Hadoop y HDFS**

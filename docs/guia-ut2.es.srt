@@ -1,0 +1,451 @@
+1
+00:00:00,100 --> 00:00:01,525
+Imaginaos que os llama la
+
+2
+00:00:01,538 --> 00:00:03,075
+encargada del hotel de Laredo.
+
+3
+00:00:03,975 --> 00:00:06,288
+Os dice que tiene cinco reservas, pero en
+
+4
+00:00:06,300 --> 00:00:09,225
+el informe que acabáis de preparar aparecen
+doce noches.
+
+5
+00:00:10,088 --> 00:00:11,588
+¿Se habrá colado algún error?
+
+6
+00:00:12,462 --> 00:00:14,562
+Antes de contestarle, vamos a abrir
+
+7
+00:00:14,575 --> 00:00:16,550
+el fichero y a comprobarlo juntos.
+
+8
+00:00:17,412 --> 00:00:18,725
+En la página de la unidad
+
+9
+00:00:18,738 --> 00:00:20,700
+dos, abrid la primera tarjeta.
+
+10
+00:00:21,562 --> 00:00:23,975
+Si ya tenéis el equipo preparado, elegid
+
+11
+00:00:23,988 --> 00:00:25,662
+la pestaña de vuestro sistema y
+
+12
+00:00:25,675 --> 00:00:27,700
+arrancad el perfil que indica la guía.
+
+13
+00:00:28,562 --> 00:00:31,262
+Después, entrad en la consola del
+contenedor.
+
+14
+00:00:32,125 --> 00:00:33,675
+Ahí vais a copiar el fichero
+
+15
+00:00:33,688 --> 00:00:36,550
+de reservas al sistema de almacenamiento
+distribuido.
+
+16
+00:00:37,438 --> 00:00:39,375
+Ahora buscad las filas de Laredo.
+
+17
+00:00:40,238 --> 00:00:41,288
+Mirad la tabla.
+
+18
+00:00:42,150 --> 00:00:44,288
+Por la web entraron dos reservas, una
+
+19
+00:00:44,300 --> 00:00:46,100
+de tres noches y otra de cuatro.
+
+20
+00:00:46,975 --> 00:00:48,925
+La agencia añadió dos estancias
+
+21
+00:00:48,938 --> 00:00:50,288
+de dos noches cada una.
+
+22
+00:00:51,175 --> 00:00:53,638
+Y en recepción se registró una noche más.
+
+23
+00:00:54,525 --> 00:00:57,175
+Si queréis, pausad el vídeo y haced la suma.
+
+24
+00:00:58,038 --> 00:00:58,550
+¿Veis?
+
+25
+00:00:59,412 --> 00:01:01,400
+Cinco reservas y doce noches.
+
+26
+00:01:02,275 --> 00:01:04,213
+Las dos cifras eran correctas.
+
+27
+00:01:05,088 --> 00:01:07,488
+Bien, ya sabemos qué contiene el fichero.
+
+28
+00:01:08,362 --> 00:01:09,750
+Pero, ¿dónde se guarda?
+
+29
+00:01:10,638 --> 00:01:12,112
+Buscad en la guía la orden
+
+30
+00:01:12,125 --> 00:01:14,388
+que muestra los bloques y sus ubicaciones.
+
+31
+00:01:15,250 --> 00:01:17,000
+En esta práctica, el fichero
+
+32
+00:01:17,012 --> 00:01:18,325
+cabe en un solo bloque.
+
+33
+00:01:19,200 --> 00:01:20,450
+Anotad dónde está.
+
+34
+00:01:21,312 --> 00:01:24,012
+Así podréis explicar tanto el resultado del
+hotel
+
+35
+00:01:24,025 --> 00:01:26,375
+como el lugar del que habéis leído los
+datos.
+
+36
+00:01:27,238 --> 00:01:29,912
+Vamos a ampliar la mirada a todos los
+hoteles.
+
+37
+00:01:30,788 --> 00:01:34,175
+En la siguiente práctica, repetiréis el
+cálculo, primero
+
+38
+00:01:34,188 --> 00:01:36,125
+con un trabajador y después con dos.
+
+39
+00:01:37,000 --> 00:01:38,862
+Con el fichero pequeño, en ambos
+
+40
+00:01:38,875 --> 00:01:41,212
+casos deben salir sesenta y dos noches.
+
+41
+00:01:42,075 --> 00:01:44,275
+Ahora bien, que haya dos trabajadores
+
+42
+00:01:44,288 --> 00:01:47,250
+disponibles, ¿significa que los dos han
+participado?
+
+43
+00:01:48,112 --> 00:01:50,288
+Comprobad a quién se asignó cada tarea.
+
+44
+00:01:51,162 --> 00:01:53,012
+Para comparar los tiempos, usad la
+
+45
+00:01:53,025 --> 00:01:55,312
+misma entrada grande en los dos ensayos.
+
+46
+00:01:56,200 --> 00:01:58,288
+Haced una ejecución de calentamiento y,
+
+47
+00:01:58,438 --> 00:02:00,475
+a continuación, medid otras tres.
+
+48
+00:02:01,338 --> 00:02:03,875
+Ordenad los tiempos y quedaos con el del
+medio.
+
+49
+00:02:04,738 --> 00:02:06,000
+Esa es la mediana.
+
+50
+00:02:06,888 --> 00:02:10,075
+Si el segundo ensayo tarda más, investigad
+por qué.
+
+51
+00:02:10,962 --> 00:02:13,738
+Es un resultado que también merece la pena
+explicar.
+
+52
+00:02:14,612 --> 00:02:16,225
+Y ahora viene una sorpresa.
+
+53
+00:02:17,100 --> 00:02:19,362
+Al pasar a la práctica de documentos, el
+
+54
+00:02:19,375 --> 00:02:21,450
+total baja a cuarenta y seis noches.
+
+55
+00:02:22,312 --> 00:02:24,388
+¿Hemos perdido dieciséis por el camino?
+
+56
+00:02:25,288 --> 00:02:27,812
+Fijaos en cuántas reservas hay a cada lado.
+
+57
+00:02:28,688 --> 00:02:30,212
+Hemos cambiado de muestra.
+
+58
+00:02:31,100 --> 00:02:34,738
+Aquí trabajamos con quince reservas y,
+además, disponemos
+
+59
+00:02:34,750 --> 00:02:38,050
+de seis opiniones para estudiar cómo
+organizar la información.
+
+60
+00:02:38,912 --> 00:02:41,962
+En el apartado de réplicas, imaginad que
+recepción
+
+61
+00:02:41,975 --> 00:02:44,250
+está atendiendo a un cliente y el servidor
+
+62
+00:02:44,262 --> 00:02:47,050
+que acepta las escrituras deja de estar
+disponible.
+
+63
+00:02:47,238 --> 00:02:49,288
+¿Cuándo podrá confirmar otra reserva?
+
+64
+00:02:50,150 --> 00:02:53,075
+Seguid el ensayo guiado, identificad qué
+servidor
+
+65
+00:02:53,088 --> 00:02:54,662
+toma el relevo y, al final,
+
+66
+00:02:54,850 --> 00:02:57,300
+comprobad que podéis leer las dos reservas.
+
+67
+00:02:58,162 --> 00:03:01,475
+La segunda tarjeta del mismo apartado
+plantea otra pregunta.
+
+68
+00:03:02,362 --> 00:03:05,688
+¿Cómo repartimos las reservas entre dos
+grupos de servidores?
+
+69
+00:03:06,562 --> 00:03:08,900
+En este ejemplo, ordenamos los nombres
+
+70
+00:03:08,912 --> 00:03:11,675
+alfabéticamente y ponemos la frontera en
+Potes.
+
+71
+00:03:12,538 --> 00:03:13,975
+¿A qué lado queda Santander?
+
+72
+00:03:14,850 --> 00:03:16,862
+Exacto, en el grupo de Liébana.
+
+73
+00:03:17,725 --> 00:03:19,675
+Ha cambiado la ubicación, pero los
+
+74
+00:03:19,688 --> 00:03:21,762
+totales por hotel tienen que mantenerse.
+
+75
+00:03:22,638 --> 00:03:24,150
+Con todo esto, ya podéis
+
+76
+00:03:24,162 --> 00:03:25,825
+preparar el parte para gerencia.
+
+77
+00:03:26,700 --> 00:03:28,850
+Guardad primero las evidencias y volved
+
+78
+00:03:28,862 --> 00:03:30,438
+al perfil que indica la guía.
+
+79
+00:03:31,350 --> 00:03:33,312
+Abrid el cuaderno, ejecutad la
+
+80
+00:03:33,325 --> 00:03:35,375
+consulta y comprobad los subtotales.
+
+81
+00:03:36,238 --> 00:03:38,812
+Pensad en la persona que os sustituirá
+mañana.
+
+82
+00:03:39,688 --> 00:03:41,975
+¿Podría abrir vuestro cuaderno y obtener el
+
+83
+00:03:41,988 --> 00:03:44,388
+mismo informe sin tener que preguntaros
+nada?
+
+84
+00:03:45,262 --> 00:03:47,050
+Y llegamos al cierre de las ocho.
+
+85
+00:03:47,925 --> 00:03:50,238
+Esta vez recibiréis un histórico nuevo.
+
+86
+00:03:51,100 --> 00:03:53,575
+Como cambian las columnas, revisad primero
+
+87
+00:03:53,588 --> 00:03:55,538
+qué datos necesita vuestro programa.
+
+88
+00:03:56,412 --> 00:03:59,750
+Ensayad con tres mil reservas y, cuando
+hayáis comprobado
+
+89
+00:03:59,762 --> 00:04:02,725
+que funciona, preparad los tres millones de
+la entrega.
+
+90
+00:04:03,600 --> 00:04:05,150
+¿Qué cifras esperáis ahora?
+
+91
+00:04:06,025 --> 00:04:08,400
+Consultad la referencia de esta práctica.
+
+92
+00:04:09,275 --> 00:04:11,050
+A la hora de presentar el informe,
+
+93
+00:04:11,262 --> 00:04:13,475
+empezad por el periodo que habéis analizado.
+
+94
+00:04:14,338 --> 00:04:16,700
+Después, enseñad cómo habéis comprobado
+
+95
+00:04:16,712 --> 00:04:18,075
+las cifras de cada hotel.
+
+96
+00:04:18,950 --> 00:04:20,725
+Y, por último, contad si os
+
+97
+00:04:20,738 --> 00:04:22,738
+ha compensado ampliar los recursos.
+
+98
+00:04:23,600 --> 00:04:26,112
+¿Qué haríais si el informe estuviera listo
+antes,
+
+99
+00:04:26,338 --> 00:04:28,262
+pero faltaran las reservas de un hotel?
+
+100
+00:04:29,236 --> 00:04:31,336
+De momento, vamos paso a paso.
+
+101
+00:04:32,198 --> 00:04:33,724
+Volved a la primera tarjeta y
+
+102
+00:04:33,736 --> 00:04:35,786
+buscad las cinco reservas de Laredo.
+
+103
+00:04:36,674 --> 00:04:38,711
+Guardad la salida que demuestra vuestra
+
+104
+00:04:38,724 --> 00:04:40,848
+suma y localizad el bloque del fichero.
+
+105
+00:04:41,724 --> 00:04:43,398
+Y ahora sí, si os volviera
+
+106
+00:04:43,411 --> 00:04:45,936
+a llamar la encargada, ¿cómo le explicaríais
+
+107
+00:04:45,948 --> 00:04:47,886
+de dónde salen esas doce noches?
