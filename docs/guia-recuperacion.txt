@@ -1,0 +1,49 @@
+UT3 · PRÁCTICA INTEGRADORA · AUTORIZAR EL PANEL
+BDA · IES Ataúlfo Argenta
+Reservas ficticias y supuesto de planificación de la UT3.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/recuperacion/
+
+00:00:00 · ¿Autorizamos el panel de las ocho?
+Son las siete y cuarenta. En recepción están a punto de empezar el turno y nos preguntan si pueden abrir el panel de las ocho. Finanzas cerró con sesenta y dos noches, pero en pantalla aparecen sesenta y ocho. Hoy os toca tomar la decisión. Y, para poder defenderla, vais a necesitar algo más que una captura en verde.
+
+00:00:21 · ¿Qué necesita el siguiente turno?
+Pensad en la persona que os va a relevar. ¿Qué tendría que encontrar para repetir vuestro trabajo? Una ruta que pueda leer, un procedimiento que pueda ejecutar desde cero y una explicación breve para dirección. Abrid el parte antes de empezar. En cada paso anotad qué hicisteis, qué resultado obtuvisteis y qué os falta por demostrar.
+
+00:00:43 · Primero, guardad la referencia
+Empezamos con el perfil de Hadoop de la unidad dos. Entrad en la consola del contenedor y seguid el primer paso de los apuntes de huellas. Aquí importa el orden. Primero guardamos la referencia del aprobado y después creamos el candidato. Conservad las dos versiones y mantened abierta esa misma consola hasta terminar la recuperación manual.
+
+00:01:06 · Fase 1 · Reconstruid el cierre
+Vamos a reconstruir el cierre de las once de la noche. Comprobad que están todos los identificadores del uno al veinte, sin repetir ninguno. Después sumad las noches por hotel. ¿Dónde aparece la diferencia? En Laredo. Buscad la primera reserva y explicad cómo su cambio de tres a nueve noches afecta al hotel y al grupo.
+
+00:01:29 · ¿Y si dos cambios se compensan?
+Pero queda una prueba. En otra copia del aprobado, imaginad que una reserva gana una noche y otra del mismo hotel pierde una. ¿Qué ocurrirá con el total? Haced una predicción antes de probarlo. Después enseñad un control que siga pasando y otro que descubra el cambio. Guardad esta copia aparte para no confundirla con el candidato.
+
+00:01:52 · Fase 2 · Dibujad la escritura
+Antes de subir los ficheros, dibujad dos recorridos. En el primero, el cliente pide crear el fichero y el nodo de nombres decide si admite la petición y dónde colocar los bloques. En el segundo, el cliente calcula las sumas por tramos y envía los datos con sus sumas al nodo de datos. ¿Por cuál de esos caminos viajan las reservas?
+
+00:02:14 · Predicción · Un único DataNode
+Ahora consultad la configuración y contad los nodos de datos que están vivos. Si solo hay uno y solicitamos dos copias del candidato, ¿qué esperáis encontrar? Escribidlo antes de lanzar la prueba. Guardad el informe del mismo bloque antes, durante y después del cambio. Al terminar, comprobad que el candidato vuelve al factor inicial de uno.
+
+00:02:38 · Fase 3 · ¿Qué demuestra cada control?
+Supongamos que las dos descargas se leen sin errores. ¿Podemos elegir cualquiera? Recordad que en este ensayo cambiamos la reserva antes de subirla. Por eso podemos recuperar perfectamente los bytes de una versión incorrecta. Registrad la suma que devuelve Hadoop y, por separado, comparad cada descarga con la huella original de Finanzas.
+
+00:03:01 · Restaurad en una ruta nueva
+Ya podemos recuperar el cierre. Sin cambiar de perfil, comprobad las dos rutas. La te señala la carpeta local del contenedor y la erre, el directorio de vuestro ensayo en el sistema distribuido. Dejad el candidato donde está y restaurad el aprobado en una carpeta nueva. En vuestro parte escribid la ruta completa que os ha salido.
+
+00:03:24 · ¿Cuándo se detiene el reloj?
+¿Cuándo paramos el reloj? Si acabamos de copiar el fichero, aún nos queda descargarlo, contrastar la huella y comprobar las cifras. Seguid la secuencia cronometrada de los apuntes hasta que termine la conciliación. Después pedidle a un compañero que repita el procedimiento con carpetas nuevas. Así descubriréis si habéis dado algún paso por supuesto.
+
+00:03:47 · Guardad las evidencias antes de parar
+Antes de cerrar la consola, abrid otra terminal en vuestro equipo. Sustituid la ruta de ejemplo por el valor de la variable te y elegid una carpeta nueva. Abrid la copia y comprobad que contiene el manifiesto y las versiones de trabajo. Guardad aparte las salidas de la terminal. Las ampliaciones con otros perfiles tendrán sus propias rutas.
+
+00:04:10 · Fase 4 · Medid el coste local
+Nos falta presupuestar la comprobación. En vuestro equipo, repetid la medición con los dos tamaños. Guardad todas las pasadas y comparad las medianas de tiempo real y de procesador. Separad el tiempo que cuesta calcular la huella del espacio que ocupan las sumas y las réplicas. Son costes distintos y se expresan en unidades diferentes.
+
+00:04:33 · ¿Llegamos a las ocho?
+Volvamos al reloj. Tenemos dos lotes de doscientos cincuenta gigabytes. El primero quedó validado e inmutable a medianoche. El segundo termina a las siete y cuarenta. Si el panel necesita cuatro minutos para recalcularse, ¿cuántos minutos quedan realmente para leer? Haced una pausa y comparad ese margen con el tiempo de releer un lote y los dos.
+
+00:04:58 · Preparad una alternativa
+Una pista para revisar vuestro cálculo. Usad las mismas unidades y recordad que la velocidad indicada se reparte entre las lecturas. Si no llegáis a tiempo, proponed un cambio de planificación. Justificad qué comprobación anterior podéis aprovechar, qué falta verificar y cómo afectan las transferencias adicionales al riesgo de error. Si falta una prueba, indicad qué informe provisional ofreceríais.
+
+00:05:24 · Cinco líneas para dirección
+Por último, resumid la decisión en cinco líneas. Indicad qué cifra está afectada, hasta dónde llega el problema, qué prueba explica la diferencia, qué ruta proponéis y a qué hora estaría disponible. Distinguid lo que habéis medido de lo que habéis estimado. Y ahora sí, si dirección os pregunta si abrimos el panel, ¿qué responderíais y qué evidencia enseñaríais primero?
