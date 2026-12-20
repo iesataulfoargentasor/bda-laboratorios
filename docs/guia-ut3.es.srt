@@ -1,0 +1,540 @@
+1
+00:00:00,100 --> 00:00:01,500
+Son las ocho de la mañana
+
+2
+00:00:01,512 --> 00:00:02,700
+y nos llaman de Laredo.
+
+3
+00:00:03,575 --> 00:00:05,125
+Oye, ¿de dónde han salido
+
+4
+00:00:05,138 --> 00:00:06,500
+esas seis noches de más?
+
+5
+00:00:07,388 --> 00:00:09,938
+Finanzas nos había confirmado sesenta y dos
+
+6
+00:00:09,950 --> 00:00:11,288
+para todo el grupo y, sin
+
+7
+00:00:11,300 --> 00:00:13,650
+embargo, el panel muestra sesenta y ocho.
+
+8
+00:00:14,500 --> 00:00:16,262
+Bueno, pues en esta unidad os
+
+9
+00:00:16,275 --> 00:00:18,362
+toca investigar qué ha pasado y decidir
+
+10
+00:00:18,375 --> 00:00:20,300
+qué fichero podemos volver a publicar.
+
+11
+00:00:21,175 --> 00:00:24,150
+Para empezar, todavía no hace falta arrancar
+Docker.
+
+12
+00:00:25,075 --> 00:00:27,162
+Dentro de la carpeta de prácticas tenéis
+
+13
+00:00:27,175 --> 00:00:29,650
+dos ficheros, el aprobado y el candidato.
+
+14
+00:00:30,512 --> 00:00:33,412
+Si contáis las reservas, hay veinte en cada
+uno.
+
+15
+00:00:34,288 --> 00:00:37,388
+Y si contáis los identificadores distintos,
+también.
+
+16
+00:00:38,262 --> 00:00:40,750
+Así que, antes de seguir, parad un momento
+
+17
+00:00:40,762 --> 00:00:43,200
+el vídeo y buscad la primera reserva de
+Laredo.
+
+18
+00:00:44,075 --> 00:00:45,000
+¿Qué ha cambiado?
+
+19
+00:00:45,862 --> 00:00:47,750
+Fijaos en la columna de noches.
+
+20
+00:00:48,625 --> 00:00:50,925
+Donde había un tres, ahora hay un nueve.
+
+21
+00:00:51,812 --> 00:00:54,188
+Por eso Laredo pasa de doce a dieciocho.
+
+22
+00:00:55,050 --> 00:00:56,512
+¿Y el resto de los hoteles?
+
+23
+00:00:57,375 --> 00:00:59,625
+Entre todos siguen sumando cincuenta.
+
+24
+00:01:00,488 --> 00:01:03,500
+Ya podemos explicar la diferencia, aunque
+todavía no
+
+25
+00:01:03,512 --> 00:01:05,525
+sabemos quién hizo el cambio ni por qué.
+
+26
+00:01:06,400 --> 00:01:09,175
+Claro, revisar una reserva a mano es fácil.
+
+27
+00:01:10,050 --> 00:01:13,138
+Pero, ¿cuánto tardaríamos en comprobar todo
+el histórico?
+
+28
+00:01:14,000 --> 00:01:15,650
+Ejecutad la orden de vuestro
+
+29
+00:01:15,662 --> 00:01:17,538
+sistema y comparad dos tareas.
+
+30
+00:01:18,412 --> 00:01:19,688
+Una se limita a leer y
+
+31
+00:01:19,700 --> 00:01:21,650
+la otra calcula además una huella.
+
+32
+00:01:22,525 --> 00:01:24,262
+Ordenad los cinco tiempos de cada
+
+33
+00:01:24,275 --> 00:01:26,025
+prueba y quedaos con el central.
+
+34
+00:01:26,888 --> 00:01:28,462
+Recordad que aquí todavía no
+
+35
+00:01:28,475 --> 00:01:30,025
+interviene la red del clúster.
+
+36
+00:01:30,900 --> 00:01:32,612
+Ahora sí, vamos a Docker.
+
+37
+00:01:33,500 --> 00:01:36,125
+Aunque estemos en la unidad tres, el perfil
+que
+
+38
+00:01:36,138 --> 00:01:39,025
+necesitamos al principio se llama u te dos,
+Hadoop.
+
+39
+00:01:39,900 --> 00:01:41,862
+Y aquí hay una elección importante.
+
+40
+00:01:42,738 --> 00:01:44,612
+Si solo queréis ver la diferencia,
+
+41
+00:01:44,762 --> 00:01:46,338
+podéis hacer el ensayo breve.
+
+42
+00:01:47,225 --> 00:01:49,012
+Si vais a entregar la integradora,
+
+43
+00:01:49,188 --> 00:01:51,025
+id directamente al primer paso de los
+
+44
+00:01:51,038 --> 00:01:53,200
+apuntes del apartado tres punto tres.
+
+45
+00:01:54,075 --> 00:01:56,650
+Desde la carpeta del laboratorio, arrancad
+el
+
+46
+00:01:56,662 --> 00:01:58,512
+perfil y esperad a que esté listo.
+
+47
+00:01:59,375 --> 00:02:02,712
+Después, la segunda orden os deja dentro del
+contenedor.
+
+48
+00:02:03,588 --> 00:02:06,375
+A partir de aquí, mantened abierta esa
+terminal.
+
+49
+00:02:07,250 --> 00:02:07,825
+¿Por qué?
+
+50
+00:02:08,762 --> 00:02:10,500
+Porque las rutas que vais a crear se
+
+51
+00:02:10,512 --> 00:02:12,400
+guardan en variables de esa sesión y
+
+52
+00:02:12,412 --> 00:02:15,512
+las volveréis a necesitar al recuperar el
+cierre.
+
+53
+00:02:16,388 --> 00:02:18,588
+Imaginad que calculamos la primera huella
+
+54
+00:02:18,600 --> 00:02:20,825
+cuando la reserva ya tiene nueve noches.
+
+55
+00:02:21,700 --> 00:02:25,300
+Mañana podríamos repetir la comprobación y
+todo coincidiría.
+
+56
+00:02:26,200 --> 00:02:29,112
+¿Significaría eso que las nueve noches eran
+correctas?
+
+57
+00:02:29,988 --> 00:02:30,812
+Claro que no.
+
+58
+00:02:31,688 --> 00:02:33,438
+Por eso guardamos primero la huella
+
+59
+00:02:33,450 --> 00:02:35,288
+de la versión que validó Finanzas.
+
+60
+00:02:36,212 --> 00:02:39,600
+Y para averiguar qué campo cambió,
+comparamos los contenidos.
+
+61
+00:02:40,450 --> 00:02:42,975
+Al leer el fichero, fijaos en un detalle.
+
+62
+00:02:43,862 --> 00:02:46,550
+Aunque la consola esté dentro del contenedor
+del nodo
+
+63
+00:02:46,562 --> 00:02:49,775
+de nombres, la orden que ejecutáis actúa
+como cliente.
+
+64
+00:02:50,638 --> 00:02:52,912
+Primero pregunta dónde están los bloques.
+
+65
+00:02:53,800 --> 00:02:56,500
+Después recibe los datos del nodo que los
+guarda.
+
+66
+00:02:57,425 --> 00:02:58,725
+Y aquí viene la clave.
+
+67
+00:02:59,612 --> 00:03:01,688
+Podemos leer perfectamente un fichero
+
+68
+00:03:01,700 --> 00:03:03,050
+que tenga mal las noches.
+
+69
+00:03:03,925 --> 00:03:06,112
+Vamos a comprobarlo con el candidato.
+
+70
+00:03:06,988 --> 00:03:10,225
+Pedid dos réplicas y consultad las
+ubicaciones del bloque.
+
+71
+00:03:11,125 --> 00:03:11,838
+¿Veis dos?
+
+72
+00:03:12,700 --> 00:03:13,738
+Con un único nodo de
+
+73
+00:03:13,750 --> 00:03:15,412
+datos solo podemos tener una.
+
+74
+00:03:16,300 --> 00:03:18,825
+Por eso, aquí evitamos la opción de esperar.
+
+75
+00:03:19,700 --> 00:03:21,200
+Devolved el factor a uno y,
+
+76
+00:03:21,375 --> 00:03:23,400
+aunque ya veáis el siguiente escenario en
+
+77
+00:03:23,412 --> 00:03:25,638
+la página, quedaos en esta terminal.
+
+78
+00:03:26,512 --> 00:03:28,912
+Antes de cambiar de perfil, completad la
+
+79
+00:03:28,925 --> 00:03:31,225
+recuperación manual del apartado tres punto
+
+80
+00:03:31,238 --> 00:03:33,250
+seis en el mismo sistema de ficheros.
+
+81
+00:03:34,150 --> 00:03:36,375
+Estas órdenes os ayudan a situaros.
+
+82
+00:03:37,288 --> 00:03:39,288
+La te identifica la carpeta temporal
+
+83
+00:03:39,300 --> 00:03:41,512
+del contenedor y la erre, vuestra ruta
+
+84
+00:03:41,525 --> 00:03:43,512
+de trabajo en el sistema distribuido.
+
+85
+00:03:44,400 --> 00:03:46,412
+Anotad la ruta exacta del fichero
+
+86
+00:03:46,425 --> 00:03:49,300
+restaurado y contrastadlo con la referencia
+inicial.
+
+87
+00:03:50,188 --> 00:03:52,600
+Ahora abrid otra terminal en vuestro equipo.
+
+88
+00:03:53,462 --> 00:03:55,275
+¿Veis esas equis en la pantalla?
+
+89
+00:03:56,150 --> 00:03:58,312
+Sustituid toda la ruta de ejemplo por la
+
+90
+00:03:58,325 --> 00:04:00,138
+que acaba de mostrar la variable te.
+
+91
+00:04:01,025 --> 00:04:03,675
+Copiad la carpeta y abridla en vuestro
+ordenador.
+
+92
+00:04:04,538 --> 00:04:06,612
+Aseguraos de que habéis guardado también
+
+93
+00:04:06,625 --> 00:04:08,550
+las salidas y la ruta recuperada.
+
+94
+00:04:09,425 --> 00:04:11,588
+Solo entonces podéis parar el perfil.
+
+95
+00:04:12,462 --> 00:04:14,050
+Con las pruebas a salvo, ya
+
+96
+00:04:14,062 --> 00:04:16,788
+podéis volver al segundo escenario de
+mantenimiento.
+
+97
+00:04:17,650 --> 00:04:19,575
+Esta vez hay tres nodos de datos.
+
+98
+00:04:20,462 --> 00:04:23,625
+Buscad dos ubicaciones diferentes del bloque
+del aprobado.
+
+99
+00:04:24,500 --> 00:04:27,800
+Después, en el perfil de migración, la
+pregunta cambia.
+
+100
+00:04:28,662 --> 00:04:30,875
+Si enviamos el cierre a otro sistema y
+
+101
+00:04:30,888 --> 00:04:34,588
+lo traemos de vuelta, ¿recuperamos
+exactamente los mismos datos?
+
+102
+00:04:35,548 --> 00:04:38,436
+Para seguir el viaje, abrid los dos
+exploradores.
+
+103
+00:04:39,298 --> 00:04:41,436
+En el de origen localizad el aprobado.
+
+104
+00:04:42,298 --> 00:04:44,398
+En el de destino comprobad la copia.
+
+105
+00:04:45,273 --> 00:04:47,398
+Y, al regresar, buscad la carpeta
+
+106
+00:04:47,410 --> 00:04:49,048
+llamada recuperado en el primero.
+
+107
+00:04:49,910 --> 00:04:51,786
+Guardad las dos comparaciones.
+
+108
+00:04:52,660 --> 00:04:54,460
+Así podréis explicar en qué tramo
+
+109
+00:04:54,473 --> 00:04:56,623
+apareció una diferencia si algo falló.
+
+110
+00:04:57,498 --> 00:04:59,498
+Y si mañana nos llevamos el cierre a la
+
+111
+00:04:59,510 --> 00:05:02,386
+nube, ¿podemos dar por hecho que todo
+funciona igual?
+
+112
+00:05:03,248 --> 00:05:04,873
+En el taller vais a contrastar
+
+113
+00:05:04,886 --> 00:05:06,923
+la configuración con lo que observáis.
+
+114
+00:05:07,798 --> 00:05:10,460
+Empezad por averiguar si la ruta apunta al
+sistema
+
+115
+00:05:10,473 --> 00:05:13,136
+distribuido de Hadoop o a un almacén de
+objetos.
+
+116
+00:05:13,998 --> 00:05:15,936
+Si no tenéis una sesión autorizada
+
+117
+00:05:15,948 --> 00:05:18,186
+en Amazon, dejad esa parte pendiente.
+
+118
+00:05:19,060 --> 00:05:20,836
+Volvamos a la llamada de Laredo.
+
+119
+00:05:21,723 --> 00:05:24,636
+Ya podéis explicar de dónde salen las seis
+noches.
+
+120
+00:05:25,498 --> 00:05:27,336
+Pero antes de colgar, dirección os
+
+121
+00:05:27,348 --> 00:05:29,410
+pregunta qué fichero debe abrir el panel.
+
+122
+00:05:30,298 --> 00:05:33,448
+Dad la ruta de vuestra recuperación manual,
+enseñad la
+
+123
+00:05:33,460 --> 00:05:36,248
+comprobación de la huella y justificad las
+doce noches
+
+124
+00:05:36,260 --> 00:05:38,386
+de Laredo y las sesenta y dos del grupo.
+
+125
+00:05:39,260 --> 00:05:42,460
+Si falta alguna prueba, explicad qué queda
+por comprobar.
+
+126
+00:05:43,336 --> 00:05:44,973
+Y ahora sí, abrid los dos
+
+127
+00:05:44,986 --> 00:05:47,273
+ficheros y empezad por la primera reserva.

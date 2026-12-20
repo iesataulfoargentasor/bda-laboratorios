@@ -1,0 +1,49 @@
+UT3 · INTEGRIDAD Y RECUPERACIÓN DEL CIERRE
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/ut3/
+
+00:00:00 · ¿De dónde salen seis noches más?
+Son las ocho de la mañana y nos llaman de Laredo. Oye, ¿de dónde han salido esas seis noches de más? Finanzas nos había confirmado sesenta y dos para todo el grupo y, sin embargo, el panel muestra sesenta y ocho. Bueno, pues en esta unidad os toca investigar qué ha pasado y decidir qué fichero podemos volver a publicar.
+
+00:00:20 · ¿Basta con contar las reservas?
+Para empezar, todavía no hace falta arrancar Docker. Dentro de la carpeta de prácticas tenéis dos ficheros, el aprobado y el candidato. Si contáis las reservas, hay veinte en cada uno. Y si contáis los identificadores distintos, también. Así que, antes de seguir, parad un momento el vídeo y buscad la primera reserva de Laredo. ¿Qué ha cambiado?
+
+00:00:45 · Una reserva explica toda la diferencia
+Fijaos en la columna de noches. Donde había un tres, ahora hay un nueve. Por eso Laredo pasa de doce a dieciocho. ¿Y el resto de los hoteles? Entre todos siguen sumando cincuenta. Ya podemos explicar la diferencia, aunque todavía no sabemos quién hizo el cambio ni por qué.
+
+00:01:05 · ¿Cuánto cuesta comprobar los datos?
+Claro, revisar una reserva a mano es fácil. Pero, ¿cuánto tardaríamos en comprobar todo el histórico? Ejecutad la orden de vuestro sistema y comparad dos tareas. Una se limita a leer y la otra calcula además una huella. Ordenad los cinco tiempos de cada prueba y quedaos con el central. Recordad que aquí todavía no interviene la red del clúster.
+
+00:01:30 · Elegid el recorrido antes de empezar
+Ahora sí, vamos a Docker. Aunque estemos en la unidad tres, el perfil que necesitamos al principio se llama u te dos, Hadoop. Y aquí hay una elección importante. Si solo queréis ver la diferencia, podéis hacer el ensayo breve. Si vais a entregar la integradora, id directamente al primer paso de los apuntes del apartado tres punto tres.
+
+00:01:53 · ¿En qué terminal estoy?
+Desde la carpeta del laboratorio, arrancad el perfil y esperad a que esté listo. Después, la segunda orden os deja dentro del contenedor. A partir de aquí, mantened abierta esa terminal. ¿Por qué? Porque las rutas que vais a crear se guardan en variables de esa sesión y las volveréis a necesitar al recuperar el cierre.
+
+00:02:15 · ¿Cuándo guardamos la huella?
+Imaginad que calculamos la primera huella cuando la reserva ya tiene nueve noches. Mañana podríamos repetir la comprobación y todo coincidiría. ¿Significaría eso que las nueve noches eran correctas? Claro que no. Por eso guardamos primero la huella de la versión que validó Finanzas. Y para averiguar qué campo cambió, comparamos los contenidos.
+
+00:02:40 · ¿Quién entrega los datos?
+Al leer el fichero, fijaos en un detalle. Aunque la consola esté dentro del contenedor del nodo de nombres, la orden que ejecutáis actúa como cliente. Primero pregunta dónde están los bloques. Después recibe los datos del nodo que los guarda. Y aquí viene la clave. Podemos leer perfectamente un fichero que tenga mal las noches.
+
+00:03:03 · Pedimos dos copias. ¿Cuántas hay?
+Vamos a comprobarlo con el candidato. Pedid dos réplicas y consultad las ubicaciones del bloque. ¿Veis dos? Con un único nodo de datos solo podemos tener una. Por eso, aquí evitamos la opción de esperar. Devolved el factor a uno y, aunque ya veáis el siguiente escenario en la página, quedaos en esta terminal.
+
+00:03:26 · Primero, recuperad el cierre manual
+Antes de cambiar de perfil, completad la recuperación manual del apartado tres punto seis en el mismo sistema de ficheros. Estas órdenes os ayudan a situaros. La te identifica la carpeta temporal del contenedor y la erre, vuestra ruta de trabajo en el sistema distribuido. Anotad la ruta exacta del fichero restaurado y contrastadlo con la referencia inicial.
+
+00:03:49 · Guardad las pruebas antes de parar
+Ahora abrid otra terminal en vuestro equipo. ¿Veis esas equis en la pantalla? Sustituid toda la ruta de ejemplo por la que acaba de mostrar la variable te. Copiad la carpeta y abridla en vuestro ordenador. Aseguraos de que habéis guardado también las salidas y la ruta recuperada. Solo entonces podéis parar el perfil.
+
+00:04:12 · Dos ensayos independientes
+Con las pruebas a salvo, ya podéis volver al segundo escenario de mantenimiento. Esta vez hay tres nodos de datos. Buscad dos ubicaciones diferentes del bloque del aprobado. Después, en el perfil de migración, la pregunta cambia. Si enviamos el cierre a otro sistema y lo traemos de vuelta, ¿recuperamos exactamente los mismos datos?
+
+00:04:35 · Comprobad la ida y la vuelta
+Para seguir el viaje, abrid los dos exploradores. En el de origen localizad el aprobado. En el de destino comprobad la copia. Y, al regresar, buscad la carpeta llamada recuperado en el primero. Guardad las dos comparaciones. Así podréis explicar en qué tramo apareció una diferencia si algo falló.
+
+00:04:57 · ¿Qué cambiaría en la nube?
+Y si mañana nos llevamos el cierre a la nube, ¿podemos dar por hecho que todo funciona igual? En el taller vais a contrastar la configuración con lo que observáis. Empezad por averiguar si la ruta apunta al sistema distribuido de Hadoop o a un almacén de objetos. Si no tenéis una sesión autorizada en Amazon, dejad esa parte pendiente.
+
+00:05:18 · ¿Qué ruta puede leer el panel?
+Volvamos a la llamada de Laredo. Ya podéis explicar de dónde salen las seis noches. Pero antes de colgar, dirección os pregunta qué fichero debe abrir el panel. Dad la ruta de vuestra recuperación manual, enseñad la comprobación de la huella y justificad las doce noches de Laredo y las sesenta y dos del grupo. Si falta alguna prueba, explicad qué queda por comprobar. Y ahora sí, abrid los dos ficheros y empezad por la primera reserva.
