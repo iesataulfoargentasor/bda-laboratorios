@@ -1,0 +1,49 @@
+UT3 · 3.6 · RECUPERACIÓN CON DISTCP
+BDA · IES Ataúlfo Argenta
+Reservas ficticias. Ejemplo: https://github.com/iesataulfoargentasor/bda-laboratorios/actions/runs/50615728346/job/156181966240
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/migracion/
+
+00:00:00 · ¿Podemos recuperar el cierre de las ocho?
+Imaginad que mañana, justo antes de abrir el panel, nos llaman de recepción. Necesitamos recuperar el cierre que aprobó Finanzas. ¿Podéis traerlo de vuelta? En la práctica anterior comprobamos dónde estaban las réplicas. Hoy vamos a dar un paso más. Vamos a enviar el cierre a otro sistema de ficheros, recuperarlo y demostrar que ha vuelto intacto.
+
+00:00:24 · ¿Qué fichero debe viajar?
+Antes de mover nada, decidme qué fichero elegiríais. ¿El aprobado o el candidato? Acordaos de Laredo. Si copiásemos las nueve noches de la reserva número uno, podríamos hacer el viaje de ida y vuelta sin perder un solo byte y seguiríamos teniendo seis noches de más. Por eso partimos del aprobado.
+
+00:00:45 · Dos recuperaciones, dos rutas
+Ahora bien, en el apartado tres punto seis hay dos recorridos. Si venís de mantenimiento con la terminal abierta y estáis haciendo la integradora, completad primero la restauración manual de los apuntes. Anotad vuestra ruta y guardad las evidencias en el equipo. El ensayo que vamos a ver ahora crea otra ruta y utiliza un segundo sistema de ficheros.
+
+00:01:08 · Preparad el perfil de migración
+Cuando tengáis las pruebas a salvo, salid de la consola del contenedor. Desde la carpeta del laboratorio, en vuestro equipo, parad el perfil anterior. Esperad a que termine y arrancad el de migración. En pantalla tenéis las órdenes para los dos sistemas. Elegid solo las que os correspondan.
+
+00:01:28 · Abrid dos pestañas
+Mientras se prepara el entorno, vamos a situarnos. En vuestro navegador, abrid los dos enlaces de la práctica y dejad una pestaña para cada uno. En la primera veremos el origen y, más adelante, el fichero recuperado. En la segunda buscaremos la copia de archivo. Como las páginas se parecen mucho, fijaos en el puerto de cada pestaña.
+
+00:01:51 · ¿La misma carpeta en dos sistemas?
+Dentro de Docker, en cambio, vamos a distinguir los dos sistemas por su nombre. Mirad estas direcciones. Las dos acaban en el mismo puerto, pero una apunta al origen y la otra al destino. Incluso si la carpeta se llama igual en ambos, estamos consultando dos lugares distintos.
+
+00:02:11 · Ejecutad el viaje completo
+En cuanto el lanzador indique que está listo, ejecutad la prueba desde vuestro equipo. El programa se encarga de hacer los dos viajes con la herramienta de copia distribuida de Hadoop. Fijaos en la primera ruta que aparece y guardadla. Si repetís el ensayo, se creará otra carpeta. Utilizad siempre la de vuestra propia ejecución.
+
+00:02:33 · Ida · Del origen al archivo
+Vamos con la ida. El programa sube el aprobado al sistema de origen y copia la carpeta al de destino. Aquí tenéis una ruta de una ejecución real del laboratorio. Buscad la vuestra en la segunda pestaña. ¿Veis el aprobado? Bien. Ahora, ¿cómo demostraríais que su contenido coincide con el original?
+
+00:02:56 · ¿Basta con comparar tamaños?
+En nuestra prueba, el primer trabajo informa de que ha copiado quinientos veintidós bytes. Pero pensad un momento en la reserva de Laredo. Al sustituir un tres por un nueve, ¿cambia el tamaño del fichero? No. Por eso, además de mirar el contador, el programa lee la copia de destino y la compara byte a byte con el aprobado.
+
+00:03:18 · Vuelta · ¿En qué pestaña lo buscaríais?
+Y ahora viene la vuelta. Antes de seguir, ¿en qué pestaña buscaríais la carpeta llamada recuperado? Volved a la primera. Esta vez leemos desde el archivo y escribimos en el sistema de origen, dentro de una carpeta nueva. Así podemos examinar el fichero que acaba de volver sin confundirlo con el que salió.
+
+00:03:39 · Localizad el fichero recuperado
+Al terminar, el programa vuelve a comparar los bytes, esta vez leyendo el fichero recuperado. Si todo ha ido bien, veréis el mensaje de comprobación correcta junto a la ruta del ensayo. Guardad esa línea. Después completad la ruta con la carpeta recuperado y el nombre del fichero. Esa es la ubicación que queremos comprobar.
+
+00:04:02 · Dos aplicaciones en YARN
+Vamos a buscar otra pista en el historial de trabajos. Abrid el enlace de Yarn y localizad las dos aplicaciones de vuestra prueba. En el ejemplo, la primera corresponde a la ida y la segunda a la vuelta. Relacionad los identificadores con la salida de la terminal. Los vuestros pueden ser distintos.
+
+00:04:22 · Revisad las rutas desde Bash
+Si preferís comprobarlo desde la consola, abrid Bash con la primera orden. Una vez dentro, ejecutad las otras dos. En la salida del destino buscad el aprobado. En la del origen deberían aparecer tanto el original como el recuperado. Si veis carpetas de otros ensayos, volved a la ruta que anotasteis al empezar.
+
+00:04:44 · ¿Qué ocurre si falla el ordenador?
+Y ahora os propongo una pregunta para dirección. Si mañana se avería el ordenador del aula, ¿podemos asegurar que recuperaremos el cierre? Tenemos dos sistemas y volúmenes distintos, pero ambos están en el mismo equipo. Para cubrir esa avería tendríamos que conservar otra copia fuera de él y probar que podemos restaurarla.
+
+00:05:06 · ¿Puede volver a abrirse el panel?
+Para terminar, enseñad las dos aplicaciones, las rutas y el resultado de las comparaciones. Contrastad también las sesenta y dos noches con Finanzas. Y antes de autorizar el panel, comprobad que puede leer el fichero recuperado con sus propios permisos. Si todavía no habéis hecho esa última prueba, dejadla pendiente en el informe. Así quedará claro qué habéis demostrado y qué falta por verificar.

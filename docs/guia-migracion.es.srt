@@ -1,0 +1,520 @@
+1
+00:00:00,100 --> 00:00:02,200
+Imaginad que mañana, justo antes de
+
+2
+00:00:02,212 --> 00:00:04,450
+abrir el panel, nos llaman de recepción.
+
+3
+00:00:05,312 --> 00:00:08,288
+Necesitamos recuperar el cierre que aprobó
+Finanzas.
+
+4
+00:00:09,162 --> 00:00:10,625
+¿Podéis traerlo de vuelta?
+
+5
+00:00:11,488 --> 00:00:14,925
+En la práctica anterior comprobamos dónde
+estaban las réplicas.
+
+6
+00:00:15,800 --> 00:00:17,500
+Hoy vamos a dar un paso más.
+
+7
+00:00:18,375 --> 00:00:20,538
+Vamos a enviar el cierre a otro sistema
+
+8
+00:00:20,550 --> 00:00:23,812
+de ficheros, recuperarlo y demostrar que ha
+vuelto intacto.
+
+9
+00:00:24,688 --> 00:00:27,750
+Antes de mover nada, decidme qué fichero
+elegiríais.
+
+10
+00:00:28,612 --> 00:00:30,262
+¿El aprobado o el candidato?
+
+11
+00:00:31,125 --> 00:00:32,438
+Acordaos de Laredo.
+
+12
+00:00:33,300 --> 00:00:35,625
+Si copiásemos las nueve noches de la reserva
+
+13
+00:00:35,638 --> 00:00:38,088
+número uno, podríamos hacer el viaje de
+
+14
+00:00:38,100 --> 00:00:39,712
+ida y vuelta sin perder un solo
+
+15
+00:00:39,725 --> 00:00:42,362
+byte y seguiríamos teniendo seis noches de
+más.
+
+16
+00:00:43,262 --> 00:00:44,925
+Por eso partimos del aprobado.
+
+17
+00:00:45,788 --> 00:00:47,625
+Ahora bien, en el apartado tres
+
+18
+00:00:47,638 --> 00:00:49,338
+punto seis hay dos recorridos.
+
+19
+00:00:50,200 --> 00:00:52,312
+Si venís de mantenimiento con la terminal
+
+20
+00:00:52,325 --> 00:00:55,350
+abierta y estáis haciendo la integradora,
+completad
+
+21
+00:00:55,362 --> 00:00:57,862
+primero la restauración manual de los
+apuntes.
+
+22
+00:00:58,738 --> 00:01:00,412
+Anotad vuestra ruta y guardad
+
+23
+00:01:00,425 --> 00:01:01,912
+las evidencias en el equipo.
+
+24
+00:01:02,775 --> 00:01:04,713
+El ensayo que vamos a ver ahora crea
+
+25
+00:01:04,725 --> 00:01:07,638
+otra ruta y utiliza un segundo sistema de
+ficheros.
+
+26
+00:01:08,575 --> 00:01:10,475
+Cuando tengáis las pruebas a salvo,
+
+27
+00:01:10,625 --> 00:01:12,450
+salid de la consola del contenedor.
+
+28
+00:01:13,325 --> 00:01:15,450
+Desde la carpeta del laboratorio, en
+
+29
+00:01:15,462 --> 00:01:17,725
+vuestro equipo, parad el perfil anterior.
+
+30
+00:01:18,600 --> 00:01:21,225
+Esperad a que termine y arrancad el de
+migración.
+
+31
+00:01:22,088 --> 00:01:25,012
+En pantalla tenéis las órdenes para los dos
+sistemas.
+
+32
+00:01:25,875 --> 00:01:28,025
+Elegid solo las que os correspondan.
+
+33
+00:01:28,888 --> 00:01:31,825
+Mientras se prepara el entorno, vamos a
+situarnos.
+
+34
+00:01:32,725 --> 00:01:35,275
+En vuestro navegador, abrid los dos enlaces
+de
+
+35
+00:01:35,288 --> 00:01:37,850
+la práctica y dejad una pestaña para cada
+uno.
+
+36
+00:01:38,725 --> 00:01:40,350
+En la primera veremos el origen
+
+37
+00:01:40,362 --> 00:01:42,850
+y, más adelante, el fichero recuperado.
+
+38
+00:01:43,725 --> 00:01:46,225
+En la segunda buscaremos la copia de
+archivo.
+
+39
+00:01:47,088 --> 00:01:48,975
+Como las páginas se parecen mucho,
+
+40
+00:01:49,112 --> 00:01:51,100
+fijaos en el puerto de cada pestaña.
+
+41
+00:01:52,012 --> 00:01:54,212
+Dentro de Docker, en cambio, vamos a
+
+42
+00:01:54,225 --> 00:01:56,462
+distinguir los dos sistemas por su nombre.
+
+43
+00:01:57,375 --> 00:01:59,000
+Mirad estas direcciones.
+
+44
+00:01:59,875 --> 00:02:02,162
+Las dos acaban en el mismo puerto, pero
+
+45
+00:02:02,175 --> 00:02:04,512
+una apunta al origen y la otra al destino.
+
+46
+00:02:05,375 --> 00:02:07,412
+Incluso si la carpeta se llama igual
+
+47
+00:02:07,425 --> 00:02:10,650
+en ambos, estamos consultando dos lugares
+distintos.
+
+48
+00:02:11,512 --> 00:02:13,388
+En cuanto el lanzador indique que está
+
+49
+00:02:13,400 --> 00:02:16,225
+listo, ejecutad la prueba desde vuestro
+equipo.
+
+50
+00:02:17,088 --> 00:02:19,075
+El programa se encarga de hacer los dos
+
+51
+00:02:19,088 --> 00:02:21,975
+viajes con la herramienta de copia
+distribuida de Hadoop.
+
+52
+00:02:22,850 --> 00:02:25,662
+Fijaos en la primera ruta que aparece y
+guardadla.
+
+53
+00:02:26,525 --> 00:02:29,512
+Si repetís el ensayo, se creará otra
+carpeta.
+
+54
+00:02:30,388 --> 00:02:33,025
+Utilizad siempre la de vuestra propia
+ejecución.
+
+55
+00:02:33,888 --> 00:02:35,038
+Vamos con la ida.
+
+56
+00:02:35,950 --> 00:02:38,138
+El programa sube el aprobado al sistema de
+
+57
+00:02:38,150 --> 00:02:40,375
+origen y copia la carpeta al de destino.
+
+58
+00:02:41,262 --> 00:02:42,550
+Aquí tenéis una ruta de
+
+59
+00:02:42,562 --> 00:02:44,625
+una ejecución real del laboratorio.
+
+60
+00:02:45,488 --> 00:02:47,762
+Buscad la vuestra en la segunda pestaña.
+
+61
+00:02:48,638 --> 00:02:49,700
+¿Veis el aprobado?
+
+62
+00:02:50,575 --> 00:02:51,100
+Bien.
+
+63
+00:02:51,975 --> 00:02:53,975
+Ahora, ¿cómo demostraríais que su
+
+64
+00:02:53,988 --> 00:02:55,950
+contenido coincide con el original?
+
+65
+00:02:56,825 --> 00:02:59,350
+En nuestra prueba, el primer trabajo informa
+
+66
+00:02:59,362 --> 00:03:01,638
+de que ha copiado quinientos veintidós
+bytes.
+
+67
+00:03:02,500 --> 00:03:04,962
+Pero pensad un momento en la reserva de
+Laredo.
+
+68
+00:03:05,900 --> 00:03:07,375
+Al sustituir un tres por un
+
+69
+00:03:07,388 --> 00:03:09,400
+nueve, ¿cambia el tamaño del fichero?
+
+70
+00:03:10,262 --> 00:03:10,775
+No.
+
+71
+00:03:11,638 --> 00:03:14,200
+Por eso, además de mirar el contador, el
+
+72
+00:03:14,212 --> 00:03:16,062
+programa lee la copia de destino y
+
+73
+00:03:16,075 --> 00:03:18,050
+la compara byte a byte con el aprobado.
+
+74
+00:03:18,925 --> 00:03:20,288
+Y ahora viene la vuelta.
+
+75
+00:03:21,150 --> 00:03:22,912
+Antes de seguir, ¿en qué pestaña
+
+76
+00:03:22,925 --> 00:03:25,238
+buscaríais la carpeta llamada recuperado?
+
+77
+00:03:26,100 --> 00:03:27,275
+Volved a la primera.
+
+78
+00:03:28,138 --> 00:03:30,850
+Esta vez leemos desde el archivo y
+escribimos en
+
+79
+00:03:30,862 --> 00:03:33,738
+el sistema de origen, dentro de una carpeta
+nueva.
+
+80
+00:03:34,612 --> 00:03:37,038
+Así podemos examinar el fichero que acaba de
+
+81
+00:03:37,050 --> 00:03:39,162
+volver sin confundirlo con el que salió.
+
+82
+00:03:40,038 --> 00:03:42,600
+Al terminar, el programa vuelve a comparar
+los
+
+83
+00:03:42,612 --> 00:03:45,288
+bytes, esta vez leyendo el fichero
+recuperado.
+
+84
+00:03:46,150 --> 00:03:48,438
+Si todo ha ido bien, veréis el mensaje
+
+85
+00:03:48,450 --> 00:03:51,200
+de comprobación correcta junto a la ruta del
+ensayo.
+
+86
+00:03:52,075 --> 00:03:53,350
+Guardad esa línea.
+
+87
+00:03:54,275 --> 00:03:56,062
+Después completad la ruta con la
+
+88
+00:03:56,075 --> 00:03:58,450
+carpeta recuperado y el nombre del fichero.
+
+89
+00:03:59,312 --> 00:04:01,688
+Esa es la ubicación que queremos comprobar.
+
+90
+00:04:02,550 --> 00:04:04,038
+Vamos a buscar otra pista
+
+91
+00:04:04,050 --> 00:04:05,562
+en el historial de trabajos.
+
+92
+00:04:06,462 --> 00:04:07,875
+Abrid el enlace de Yarn y
+
+93
+00:04:07,888 --> 00:04:10,562
+localizad las dos aplicaciones de vuestra
+prueba.
+
+94
+00:04:11,438 --> 00:04:13,712
+En el ejemplo, la primera corresponde a la
+
+95
+00:04:13,725 --> 00:04:15,312
+ida y la segunda a la vuelta.
+
+96
+00:04:16,175 --> 00:04:19,475
+Relacionad los identificadores con la salida
+de la terminal.
+
+97
+00:04:20,350 --> 00:04:22,462
+Los vuestros pueden ser distintos.
+
+98
+00:04:23,428 --> 00:04:25,653
+Si preferís comprobarlo desde la consola,
+
+99
+00:04:25,803 --> 00:04:27,578
+abrid Bash con la primera orden.
+
+100
+00:04:28,428 --> 00:04:30,916
+Una vez dentro, ejecutad las otras dos.
+
+101
+00:04:31,778 --> 00:04:34,278
+En la salida del destino buscad el aprobado.
+
+102
+00:04:35,153 --> 00:04:37,003
+En la del origen deberían aparecer
+
+103
+00:04:37,016 --> 00:04:39,053
+tanto el original como el recuperado.
+
+104
+00:04:39,916 --> 00:04:42,403
+Si veis carpetas de otros ensayos, volved
+
+105
+00:04:42,416 --> 00:04:44,316
+a la ruta que anotasteis al empezar.
+
+106
+00:04:45,190 --> 00:04:47,866
+Y ahora os propongo una pregunta para
+dirección.
+
+107
+00:04:48,728 --> 00:04:50,716
+Si mañana se avería el ordenador del
+
+108
+00:04:50,728 --> 00:04:53,828
+aula, ¿podemos asegurar que recuperaremos el
+cierre?
+
+109
+00:04:54,703 --> 00:04:57,166
+Tenemos dos sistemas y volúmenes distintos,
+
+110
+00:04:57,416 --> 00:04:59,303
+pero ambos están en el mismo equipo.
+
+111
+00:05:00,153 --> 00:05:02,890
+Para cubrir esa avería tendríamos que
+conservar otra
+
+112
+00:05:02,903 --> 00:05:05,590
+copia fuera de él y probar que podemos
+restaurarla.
+
+113
+00:05:06,466 --> 00:05:09,490
+Para terminar, enseñad las dos aplicaciones,
+las
+
+114
+00:05:09,503 --> 00:05:11,853
+rutas y el resultado de las comparaciones.
+
+115
+00:05:12,740 --> 00:05:15,940
+Contrastad también las sesenta y dos noches
+con Finanzas.
+
+116
+00:05:16,816 --> 00:05:19,290
+Y antes de autorizar el panel, comprobad que
+
+117
+00:05:19,303 --> 00:05:22,366
+puede leer el fichero recuperado con sus
+propios permisos.
+
+118
+00:05:23,253 --> 00:05:24,966
+Si todavía no habéis hecho esa
+
+119
+00:05:24,978 --> 00:05:27,778
+última prueba, dejadla pendiente en el
+informe.
+
+120
+00:05:28,666 --> 00:05:30,766
+Así quedará claro qué habéis demostrado
+
+121
+00:05:30,778 --> 00:05:32,103
+y qué falta por verificar.
