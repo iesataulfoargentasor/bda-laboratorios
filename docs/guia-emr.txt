@@ -1,0 +1,49 @@
+UT3 · TALLER · COMPARAR DOCKER Y AWS EMR
+BDA · IES Ataúlfo Argenta
+Caso simulado de EMR. Valores de referencia del aula.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/emr/
+
+00:00:00 · ¿Qué fichero lee el panel de las ocho?
+Son las siete y cuarenta de la mañana. Ayer recuperamos el cierre de Finanzas y comprobamos las sesenta y dos noches. Sin embargo, hoy el panel vuelve a mostrar sesenta y ocho. Y tenemos veinte minutos para decidir si lo abrimos. Antes de repetir la copia, ¿qué os parece si averiguamos qué fichero está leyendo realmente el panel?
+
+00:00:22 · ¿De dónde sale cada dato?
+En este taller vamos a trabajar con dos tipos de información. Por un lado, lo que podéis consultar en vuestro ordenador con Docker. Por otro, un caso simulado de Amazon que encontraréis en los apuntes. Si no tenéis una sesión de clase autorizada, podéis hacer la práctica igualmente. Dejad pendientes las medidas reales de la nube.
+
+00:00:44 · Volved al perfil del aula
+Si acabáis de terminar la migración, guardad primero las evidencias y salid de la consola del contenedor. Ya en vuestro equipo, desde la carpeta del laboratorio, parad el perfil anterior y arrancad el de Hadoop de la unidad dos. Si ese perfil ya está activo, podéis pasar directamente al siguiente paso.
+
+00:01:03 · ¿Qué sistema usa el cliente por defecto?
+En cuanto esté listo, abrid la consola con la orden que veis arriba. Ahora fijaos en la segunda línea. Vamos a preguntarle al cliente qué sistema de ficheros utiliza por defecto. Guardad la respuesta junto a la orden, porque dentro de un momento tendremos que explicar cuándo se aplica ese valor.
+
+00:01:23 · Tres rutas, una pregunta
+Vamos a probar con tres rutas. La primera empieza por una barra y no indica el sistema. Ahí sí necesitamos consultar el valor por defecto. La segunda apunta expresamente al sistema distribuido de Hadoop. ¿Y la tercera? Empieza por ese tres. Aunque el cliente tenga otro sistema por defecto, esa dirección apunta a un objeto de Amazon.
+
+00:01:48 · Recoged los valores del aula
+Seguid en la misma consola y consultad estas propiedades. Os recomiendo que guardéis cada resultado al lado de su nombre. Así, cuando veáis un uno, sabréis si estáis hablando del objetivo de réplicas o de cuántos nodos de datos hay vivos. Son preguntas diferentes, aunque en el aula nos salga el mismo número.
+
+00:02:09 · ¿Una réplica pedida o una observada?
+Vamos a completar una fila de la tabla. Abrid el archivo de configuración del laboratorio. Para las réplicas se ha pedido una. Ahora anotad qué devuelve la consulta en vuestra terminal. ¿Podemos asegurar con eso cuántas copias tiene un fichero concreto? Recordad la práctica de mantenimiento. Nos faltaría mirar las ubicaciones de su bloque.
+
+00:02:34 · Un CSV de 522 bytes
+Fijaos ahora en los tamaños. En el ejemplo del aula, un bloque admite ciento veintiocho mebibytes y cada suma cubre hasta quinientos doce bytes. Nuestro fichero ocupa quinientos veintidós. Parad un momento el vídeo. ¿Cuántos bloques necesitamos? ¿Y cuántos tramos vamos a comprobar?
+
+00:02:55 · Un bloque, dos tramos
+Cabe de sobra en un único bloque. Pero al separar los primeros quinientos doce bytes, todavía nos quedan diez. Así que tenemos dos tramos, cada uno con su suma. Y si queremos saber si el fichero entero coincide con el de Finanzas, recuperamos la huella que guardamos antes del incidente.
+
+00:03:14 · ¿Qué nodos guardan las réplicas?
+Ahora traslademos la pregunta al clúster del ejemplo. Tenemos un nodo principal, dos de datos y otros dos dedicados a tareas de cálculo. ¿En cuántos podríamos guardar réplicas de un bloque? En los dos nodos de datos. Añadir trabajadores dedicados al cálculo puede ayudarnos a procesar información, pero no añade ubicaciones para esas réplicas.
+
+00:03:38 · 07:40 · Leed la entrada del proceso
+Volvamos a la incidencia. En la primera fila tenéis el fichero recuperado, con dos copias y sesenta y dos noches. En la segunda, la entrada que recibe el proceso del panel. Mirad con calma cómo empieza y cómo termina esa ruta. ¿Veis por qué seguimos mostrando sesenta y ocho?
+
+00:03:58 · El panel sigue leyendo el candidato
+El proceso sigue leyendo el candidato en ese tres. Por eso, aunque aumentásemos las réplicas del aprobado en Hadoop, el panel seguiría mostrando la misma cifra. En vuestro informe, para esa entrada, escribid que el factor de replicación de Hadoop no se aplica. Reservad la palabra pendiente para una comprobación que sí tiene sentido, pero aún no habéis hecho.
+
+00:04:21 · ¿Qué hay que comprobar para abrir?
+¿Qué haríamos entonces? Localizar la versión protegida del lote de las once de la noche y probar la lectura con los permisos del proceso. Después compararíamos los bytes con la referencia de Finanzas y revisaríamos las cifras. Solo cuando hayamos validado la entrada y comprobado el resultado actualizado podremos proponer la apertura del panel.
+
+00:04:44 · 08:15 · Termina el clúster
+Y aún nos queda un detalle. En el supuesto del taller, el clúster termina a las ocho y cuarto. Si mañana nos piden repetir el cierre, ¿desde dónde lo recuperaríamos? Dejad identificada la versión que se conserva fuera del clúster, su manifiesto y la prueba de lectura que necesitaríais hacer desde el nuevo entorno.
+
+00:05:05 · ¿Qué le diríais a dirección?
+Para terminar, preparad cuatro fichas breves. Enseñad el entorno, una propiedad contrastada, la entrada del panel y el plan de recuperación. Ocultad los datos privados de las capturas. Y ahora sí, ¿qué le diríais a dirección a las siete y cuarenta? Con las pruebas disponibles, el panel queda en pausa hasta verificar la versión aprobada y comprobar que el proceso la utiliza.
