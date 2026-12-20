@@ -1,0 +1,530 @@
+1
+00:00:00,100 --> 00:00:03,412
+Ayer conseguimos calcular las noches de los
+cinco hoteles.
+
+2
+00:00:04,288 --> 00:00:05,675
+Y hoy, justo antes de la
+
+3
+00:00:05,688 --> 00:00:08,000
+reunión de las ocho, nos llama gerencia.
+
+4
+00:00:08,862 --> 00:00:10,925
+Si ponemos a trabajar a dos en lugar de
+
+5
+00:00:10,938 --> 00:00:13,600
+uno, ¿tendremos el informe en la mitad de
+tiempo?
+
+6
+00:00:14,462 --> 00:00:15,500
+¿Qué les diríais?
+
+7
+00:00:16,388 --> 00:00:18,162
+Vamos a probarlo, porque hay un
+
+8
+00:00:18,175 --> 00:00:20,175
+detalle que puede cambiar la respuesta.
+
+9
+00:00:21,038 --> 00:00:23,462
+¿Os acordáis de las cinco reservas de
+Laredo?
+
+10
+00:00:24,338 --> 00:00:26,012
+Pues fijaos en el recorrido.
+
+11
+00:00:26,888 --> 00:00:28,975
+Primero, de cada fila nos quedamos con
+
+12
+00:00:28,988 --> 00:00:30,700
+el nombre del hotel y las noches.
+
+13
+00:00:31,600 --> 00:00:34,438
+Después, se reúnen los valores del mismo
+hotel.
+
+14
+00:00:35,300 --> 00:00:36,988
+Y, al final, se suman.
+
+15
+00:00:37,850 --> 00:00:40,112
+Así obtenemos las doce noches de Laredo.
+
+16
+00:00:41,000 --> 00:00:42,150
+Eso es lo que vamos a
+
+17
+00:00:42,162 --> 00:00:43,700
+hacer con todos los hoteles.
+
+18
+00:00:44,562 --> 00:00:46,238
+Ahora bien, ¿quién se ocupa de
+
+19
+00:00:46,250 --> 00:00:48,688
+que haya recursos para ejecutar esas tareas?
+
+20
+00:00:49,588 --> 00:00:50,662
+Ahí entra YARN.
+
+21
+00:00:51,538 --> 00:00:52,825
+Pensad en la persona que
+
+22
+00:00:52,838 --> 00:00:54,700
+organiza los turnos de recepción.
+
+23
+00:00:55,575 --> 00:00:58,000
+Puede tener a dos personas disponibles y,
+aun
+
+24
+00:00:58,012 --> 00:01:00,550
+así, encargarle dos gestiones a la misma.
+
+25
+00:01:01,438 --> 00:01:04,262
+Quedaos con esa idea cuando leáis los
+resultados.
+
+26
+00:01:05,112 --> 00:01:07,725
+Empezamos con el perfil de la práctica
+anterior.
+
+27
+00:01:08,588 --> 00:01:10,688
+En la terminal del ordenador, elegid
+
+28
+00:01:10,700 --> 00:01:12,562
+las dos órdenes de vuestro sistema.
+
+29
+00:01:13,425 --> 00:01:14,688
+Si el perfil ya está en
+
+30
+00:01:14,700 --> 00:01:16,400
+marcha, basta con la segunda.
+
+31
+00:01:17,300 --> 00:01:20,062
+Mientras se calcula el informe, abrid el
+enlace
+
+32
+00:01:20,075 --> 00:01:21,550
+a YARN que tenéis en la guía.
+
+33
+00:01:22,425 --> 00:01:25,025
+Esta es una ejecución real del laboratorio.
+
+34
+00:01:25,888 --> 00:01:28,650
+Buscad en vuestra salida el identificador
+que empieza
+
+35
+00:01:28,662 --> 00:01:30,875
+por la palabra que veis en la segunda línea.
+
+36
+00:01:31,750 --> 00:01:32,875
+Copiad el vuestro.
+
+37
+00:01:33,750 --> 00:01:35,062
+Y mirad qué curioso.
+
+38
+00:01:35,938 --> 00:01:37,575
+Hay un solo trabajador y se han
+
+39
+00:01:37,588 --> 00:01:40,212
+lanzado dos tareas de lectura y
+transformación.
+
+40
+00:01:41,075 --> 00:01:42,700
+¿Veis por qué contar tareas no
+
+41
+00:01:42,712 --> 00:01:45,488
+basta para saber cuántos trabajadores han
+intervenido?
+
+42
+00:01:46,375 --> 00:01:48,525
+Antes de cambiar, guardad las salidas
+
+43
+00:01:48,538 --> 00:01:50,325
+y las capturas del primer ensayo.
+
+44
+00:01:51,188 --> 00:01:53,350
+Si tenéis alguna consola abierta dentro
+
+45
+00:01:53,362 --> 00:01:55,275
+de un contenedor, salid de ella.
+
+46
+00:01:56,150 --> 00:01:59,375
+Ahora, desde vuestro equipo, detened el
+perfil anterior
+
+47
+00:01:59,388 --> 00:02:01,738
+e iniciad el que añade el segundo
+trabajador.
+
+48
+00:02:02,600 --> 00:02:04,525
+Dadle tiempo para que se registre.
+
+49
+00:02:05,400 --> 00:02:07,950
+Cuando el laboratorio esté listo, ejecutad
+
+50
+00:02:07,962 --> 00:02:10,600
+la comprobación correspondiente a vuestro
+sistema.
+
+51
+00:02:11,462 --> 00:02:13,950
+Volved a la página de YARN, actualizadla y
+
+52
+00:02:13,962 --> 00:02:16,238
+buscad la aplicación que acaba de empezar.
+
+53
+00:02:17,112 --> 00:02:20,388
+Esta vez, además de guardar su
+identificador, queremos
+
+54
+00:02:20,400 --> 00:02:22,712
+averiguar en qué nodo se ejecuta cada tarea.
+
+55
+00:02:23,612 --> 00:02:25,212
+Pausad un momento el vídeo y
+
+56
+00:02:25,225 --> 00:02:26,988
+comparad los hoteles uno a uno.
+
+57
+00:02:27,862 --> 00:02:29,812
+¿Por qué os pido esto si ya sabemos
+
+58
+00:02:29,825 --> 00:02:31,900
+que el grupo suma sesenta y dos noches?
+
+59
+00:02:32,812 --> 00:02:34,688
+Imaginad que le quitamos una noche a
+
+60
+00:02:34,700 --> 00:02:36,688
+Noja y se la apuntamos a Potes.
+
+61
+00:02:37,550 --> 00:02:39,825
+El total seguiría cuadrando, pero los
+
+62
+00:02:39,838 --> 00:02:42,325
+dos hoteles recibirían un informe
+equivocado.
+
+63
+00:02:43,188 --> 00:02:45,038
+Aquí tenéis el segundo ensayo.
+
+64
+00:02:45,912 --> 00:02:48,962
+Los dos trabajadores están registrados y, de
+nuevo,
+
+65
+00:02:49,125 --> 00:02:51,550
+se han lanzado dos tareas de transformación.
+
+66
+00:02:52,425 --> 00:02:54,675
+Con estos datos, ¿podemos asegurar que
+
+67
+00:02:54,688 --> 00:02:56,488
+cada uno se ha encargado de una?
+
+68
+00:02:57,350 --> 00:02:58,262
+Todavía no.
+
+69
+00:02:59,125 --> 00:03:01,050
+Nos falta relacionar cada tarea con
+
+70
+00:03:01,062 --> 00:03:02,338
+el equipo que la ejecutó.
+
+71
+00:03:03,212 --> 00:03:04,862
+Mirad estos dos ejemplos.
+
+72
+00:03:05,725 --> 00:03:07,338
+En la primera fila, las dos
+
+73
+00:03:07,350 --> 00:03:09,188
+tareas han ido al mismo trabajador.
+
+74
+00:03:10,062 --> 00:03:11,638
+En la segunda, aparece un
+
+75
+00:03:11,650 --> 00:03:13,312
+nombre distinto para cada una.
+
+76
+00:03:14,175 --> 00:03:16,225
+Buscad ese detalle en los intentos de las
+
+77
+00:03:16,238 --> 00:03:18,888
+tareas de vuestra aplicación mientras se
+ejecuta.
+
+78
+00:03:19,812 --> 00:03:22,012
+Si el trabajo acaba demasiado deprisa,
+
+79
+00:03:22,162 --> 00:03:24,612
+repetid la observación con el fichero
+grande.
+
+80
+00:03:25,512 --> 00:03:27,288
+Y ahora sí, vamos a medir.
+
+81
+00:03:28,175 --> 00:03:29,975
+Para que el arranque del trabajo no se
+
+82
+00:03:29,988 --> 00:03:32,275
+lleve casi todo el tiempo, generad una
+
+83
+00:03:32,288 --> 00:03:34,688
+entrada mayor con la orden del cuarto paso.
+
+84
+00:03:35,550 --> 00:03:37,175
+Hacedlo una sola vez y subid
+
+85
+00:03:37,188 --> 00:03:39,062
+el fichero al sistema distribuido.
+
+86
+00:03:39,950 --> 00:03:42,000
+Comprobad que, al cambiar de perfil,
+
+87
+00:03:42,125 --> 00:03:44,725
+seguís leyendo exactamente los mismos datos.
+
+88
+00:03:45,588 --> 00:03:47,612
+Seguid el protocolo de los apuntes.
+
+89
+00:03:48,488 --> 00:03:50,662
+Haced una ejecución de calentamiento.
+
+90
+00:03:51,525 --> 00:03:55,025
+Después medid tres trabajos con cada
+configuración, usando
+
+91
+00:03:55,038 --> 00:03:57,025
+una carpeta de salida nueva cada vez.
+
+92
+00:03:57,900 --> 00:03:59,450
+Empezad a contar al enviar el
+
+93
+00:03:59,462 --> 00:04:01,200
+trabajo y parad cuando termine.
+
+94
+00:04:02,088 --> 00:04:04,012
+La comprobación de los resultados se
+
+95
+00:04:04,025 --> 00:04:06,025
+hace después, fuera de ese tiempo.
+
+96
+00:04:06,888 --> 00:04:09,512
+Vamos a practicar con unos tiempos
+inventados.
+
+97
+00:04:10,388 --> 00:04:12,575
+En el primer ensayo han salido cuarenta y
+
+98
+00:04:12,588 --> 00:04:15,012
+ocho, setenta y cuarenta y cinco segundos.
+
+99
+00:04:15,875 --> 00:04:17,413
+Ordenadlos de menor a mayor.
+
+100
+00:04:18,275 --> 00:04:19,800
+¿Qué valor queda en el centro?
+
+101
+00:04:20,663 --> 00:04:21,600
+Cuarenta y ocho.
+
+102
+00:04:22,475 --> 00:04:24,000
+En el segundo ensayo, la
+
+103
+00:04:24,012 --> 00:04:25,475
+mediana es cuarenta y tres.
+
+104
+00:04:26,338 --> 00:04:28,925
+En este ejemplo hemos ganado cinco segundos.
+
+105
+00:04:29,788 --> 00:04:31,112
+¿Y en vuestro ordenador?
+
+106
+00:04:32,092 --> 00:04:34,792
+Puede que a vosotros os ocurra justo lo
+contrario.
+
+107
+00:04:35,654 --> 00:04:37,992
+En ese caso, revisad si había trabajo
+
+108
+00:04:38,004 --> 00:04:40,542
+suficiente para los dos, si alguno estuvo
+
+109
+00:04:40,554 --> 00:04:43,317
+esperando y qué otros programas estaban
+abiertos.
+
+110
+00:04:44,192 --> 00:04:47,567
+Recordad que ambos trabajadores comparten el
+mismo ordenador.
+
+111
+00:04:48,430 --> 00:04:50,717
+Coordinar el trabajo también lleva tiempo.
+
+112
+00:04:51,580 --> 00:04:53,704
+Ya podéis preparar vuestra respuesta.
+
+113
+00:04:54,580 --> 00:04:56,092
+Empezad por enseñar si las
+
+114
+00:04:56,104 --> 00:04:57,817
+cifras de cada hotel coinciden.
+
+115
+00:04:58,692 --> 00:05:01,642
+Después, mostrad dónde se ejecutaron las
+tareas.
+
+116
+00:05:02,504 --> 00:05:04,892
+Y, por último, comparad las medianas.
+
+117
+00:05:05,754 --> 00:05:08,804
+Si no pudisteis observar el reparto,
+explicad qué os
+
+118
+00:05:08,817 --> 00:05:11,580
+faltó y cómo lo comprobaríais en una segunda
+prueba.
+
+119
+00:05:12,430 --> 00:05:14,742
+Así que volvamos a la pregunta de gerencia.
+
+120
+00:05:15,630 --> 00:05:18,230
+¿Nos compensa añadir un segundo trabajador
+para
+
+121
+00:05:18,242 --> 00:05:19,980
+tener listo el cierre de las ocho?
+
+122
+00:05:20,842 --> 00:05:22,967
+Ahora os toca decidirlo a vosotros.
+
+123
+00:05:23,842 --> 00:05:26,792
+Abrid la primera práctica de comparación,
+guardad el
+
+124
+00:05:26,804 --> 00:05:29,817
+resultado de referencia y, sobre todo, dejad
+que
+
+125
+00:05:29,830 --> 00:05:32,454
+sean vuestras mediciones las que den la
+respuesta.

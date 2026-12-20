@@ -1,0 +1,52 @@
+UT2 · 2.4 · MAPREDUCE Y YARN
+BDA · IES Ataúlfo Argenta
+Controles de aula de GitHub Actions. Reparto ilustrativo y tiempos ficticios para practicar.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/distribuido/
+
+00:00:00 · ¿Acabaremos antes con dos trabajadores?
+Ayer conseguimos calcular las noches de los cinco hoteles. Y hoy, justo antes de la reunión de las ocho, nos llama gerencia. Si ponemos a trabajar a dos en lugar de uno, ¿tendremos el informe en la mitad de tiempo? ¿Qué les diríais? Vamos a probarlo, porque hay un detalle que puede cambiar la respuesta.
+
+00:00:20 · ¿Qué trabajo vamos a repartir?
+¿Os acordáis de las cinco reservas de Laredo? Pues fijaos en el recorrido. Primero, de cada fila nos quedamos con el nombre del hotel y las noches. Después, se reúnen los valores del mismo hotel. Y, al final, se suman. Así obtenemos las doce noches de Laredo. Eso es lo que vamos a hacer con todos los hoteles.
+
+00:00:44 · ¿Quién decide dónde se ejecuta?
+Ahora bien, ¿quién se ocupa de que haya recursos para ejecutar esas tareas? Ahí entra Yarn. Pensad en la persona que organiza los turnos de recepción. Puede tener a dos personas disponibles y, aun así, encargarle dos gestiones a la misma. Quedaos con esa idea cuando leáis los resultados.
+
+00:01:04 · Ensayo A · Un trabajador
+Empezamos con el perfil de la práctica anterior. En la terminal del ordenador, elegid las dos órdenes de vuestro sistema. Si el perfil ya está en marcha, basta con la segunda. Mientras se calcula el informe, abrid el enlace a Yarn que tenéis en la guía.
+
+00:01:21 · Guardad el identificador de aplicación
+Esta es una ejecución real del laboratorio. Buscad en vuestra salida el identificador que empieza por la palabra que veis en la segunda línea. Copiad el vuestro. Y mirad qué curioso. Hay un solo trabajador y se han lanzado dos tareas de lectura y transformación. ¿Veis por qué contar tareas no basta para saber cuántos trabajadores han intervenido?
+
+00:01:45 · Guardad las evidencias y cambiad de perfil
+Antes de cambiar, guardad las salidas y las capturas del primer ensayo. Si tenéis alguna consola abierta dentro de un contenedor, salid de ella. Ahora, desde vuestro equipo, detened el perfil anterior e iniciad el que añade el segundo trabajador. Dadle tiempo para que se registre.
+
+00:02:04 · Ensayo B · Dos trabajadores
+Cuando el laboratorio esté listo, ejecutad la comprobación correspondiente a vuestro sistema. Volved a la página de Yarn, actualizadla y buscad la aplicación que acaba de empezar. Esta vez, además de guardar su identificador, queremos averiguar en qué nodo se ejecuta cada tarea.
+
+00:02:23 · ¿Coinciden los cinco hoteles?
+Pausad un momento el vídeo y comparad los hoteles uno a uno. ¿Por qué os pido esto si ya sabemos que el grupo suma sesenta y dos noches? Imaginad que le quitamos una noche a Noja y se la apuntamos a Potes. El total seguiría cuadrando, pero los dos hoteles recibirían un informe equivocado.
+
+00:02:42 · Dos nodos registrados, ¿dos nodos ocupados?
+Aquí tenéis el segundo ensayo. Los dos trabajadores están registrados y, de nuevo, se han lanzado dos tareas de transformación. Con estos datos, ¿podemos asegurar que cada uno se ha encargado de una? Todavía no. Nos falta relacionar cada tarea con el equipo que la ejecutó.
+
+00:03:02 · Buscad el nodo de cada tarea
+Mirad estos dos ejemplos. En la primera fila, las dos tareas han ido al mismo trabajador. En la segunda, aparece un nombre distinto para cada una. Buscad ese detalle en los intentos de las tareas de vuestra aplicación mientras se ejecuta. Si el trabajo acaba demasiado deprisa, repetid la observación con el fichero grande.
+
+00:03:25 · Preparad la entrada grande una sola vez
+Y ahora sí, vamos a medir. Para que el arranque del trabajo no se lleve casi todo el tiempo, generad una entrada mayor con la orden del cuarto paso. Hacedlo una sola vez y subid el fichero al sistema distribuido. Comprobad que, al cambiar de perfil, seguís leyendo exactamente los mismos datos.
+
+00:03:45 · ¿Cuándo arrancamos el cronómetro?
+Seguid el protocolo de los apuntes. Haced una ejecución de calentamiento. Después medid tres trabajos con cada configuración, usando una carpeta de salida nueva cada vez. Empezad a contar al enviar el trabajo y parad cuando termine. La comprobación de los resultados se hace después, fuera de ese tiempo.
+
+00:04:06 · ¿Qué tiempo representa cada ensayo?
+Vamos a practicar con unos tiempos inventados. En el primer ensayo han salido cuarenta y ocho, setenta y cuarenta y cinco segundos. Ordenadlos de menor a mayor. ¿Qué valor queda en el centro? Cuarenta y ocho. En el segundo ensayo, la mediana es cuarenta y tres. En este ejemplo hemos ganado cinco segundos. ¿Y en vuestro ordenador?
+
+00:04:31 · ¿Y si el segundo tarda más?
+Puede que a vosotros os ocurra justo lo contrario. En ese caso, revisad si había trabajo suficiente para los dos, si alguno estuvo esperando y qué otros programas estaban abiertos. Recordad que ambos trabajadores comparten el mismo ordenador. Coordinar el trabajo también lleva tiempo.
+
+00:04:51 · Preparad la respuesta a gerencia
+Ya podéis preparar vuestra respuesta. Empezad por enseñar si las cifras de cada hotel coinciden. Después, mostrad dónde se ejecutaron las tareas. Y, por último, comparad las medianas. Si no pudisteis observar el reparto, explicad qué os faltó y cómo lo comprobaríais en una segunda prueba.
+
+00:05:12 · Volvamos a la reunión de las ocho
+Así que volvamos a la pregunta de gerencia. ¿Nos compensa añadir un segundo trabajador para tener listo el cierre de las ocho? Ahora os toca decidirlo a vosotros. Abrid la primera práctica de comparación, guardad el resultado de referencia y, sobre todo, dejad que sean vuestras mediciones las que den la respuesta.
