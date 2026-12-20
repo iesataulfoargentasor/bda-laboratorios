@@ -1,0 +1,52 @@
+UT2 · 2.8 · ELECCIÓN DE UN PRIMARIO EN MONGODB
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/replicas/
+
+00:00:00 · ¿Podemos confirmar la siguiente reserva?
+Imaginaos que estáis en recepción. Acabáis de confirmar dos noches en Laredo por ciento veinticuatro euros. En ese momento, el servidor que guarda las nuevas reservas deja de estar disponible. Y justo entonces llama otra persona para reservar una noche en Potes. ¿Qué hacemos? ¿Seguimos teniendo la primera reserva? ¿Cuándo podremos confirmar la segunda?
+
+00:00:25 · Tres servidores para una misma base
+Para averiguarlo vamos a trabajar con tres servidores. En este ejemplo, Laredo acepta las escrituras y los otros dos van copiando los cambios. Pero cuidado con los nombres. El servidor de Laredo también puede guardar reservas de Potes. Los tres mantienen copias de la misma base y el papel de cada uno puede cambiar.
+
+00:00:47 · Arrancad el conjunto de réplicas
+Guardad el trabajo de la práctica anterior y cerrad las consolas que tengáis abiertas dentro de los contenedores. Después, en la terminal del ordenador, elegid el bloque de vuestro sistema. Si no teníais ningún perfil activo, basta con la orden de inicio. El laboratorio se encarga de preparar el conjunto.
+
+00:01:07 · ¿Quién es el primario ahora?
+Ejecutad esta orden y buscad la lista de miembros. Primero comprobamos que los tres están sanos. Después anotamos qué nombre aparece junto a la palabra que identifica al primario. Aunque hemos preguntado a Potes, eso no significa que Potes sea el elegido. Apuntad el nombre que os salga a vosotros.
+
+00:01:27 · Conectaos al primario observado
+Supongamos que en vuestra pantalla aparece Laredo como primario. Abrid su consola y comprobad que acepta escrituras. Si el elegido es otro, cambiad el nombre del servicio. Entrad en la base de prácticas y buscad el identificador de la primera reserva. Si ya existe, utilizad identificadores nuevos para todo el ensayo.
+
+00:01:50 · Confirmad dos noches en Laredo
+Ahora sí, vamos a registrar la reserva. En las primeras líneas tenéis el hotel, el canal, las noches y el importe. Fijaos en la última opción. Le pedimos a Mongo que nos confirme la escritura con el respaldo de la mayoría. En este conjunto de tres miembros, ¿cuántos necesitamos?
+
+00:02:10 · ¿Cuánto es una mayoría de tres?
+Necesitamos dos. Y esos cinco mil milisegundos que veis a la derecha son el tiempo de espera para esa confirmación. Si se agota el plazo, la reserva podría haberse guardado. Por eso, antes de volver a intentarlo, consultad el identificador y revisad el estado del conjunto. Si hay dudas, no provoquéis todavía la parada.
+
+00:02:33 · Buscad la primera reserva en otra copia
+Abrid una segunda terminal y conectaos a un secundario. En este ejemplo será Potes. Comprobad su papel, seleccionad la misma base y permitid la lectura desde el secundario. ¿Veis las dos noches y los ciento veinticuatro euros? Si todavía no aparecen, esperad un momento y repetid la consulta. La copia puede llevar algo de retraso.
+
+00:02:57 · Detened solo el primario del ensayo
+Ya tenemos la reserva confirmada. Salid de las consolas y revisad una vez más quién es el primario. Solo en vuestro laboratorio, detened ese servicio y anotad la hora. De las dos órdenes que veis, ejecutad ahora únicamente la primera. Guardad la segunda para recuperar ese mismo servidor dentro de un momento.
+
+00:03:18 · Observad la elección
+Volved a consultar el estado desde uno de los servidores que sigue en marcha. Puede que durante unos instantes no veáis ningún primario. Los dos miembros que quedan pueden formar mayoría y elegir a uno de ellos. Aquí hemos dibujado un posible resultado. En vuestro caso, ¿quién ha salido elegido? Anotad cuándo lo habéis visto por primera vez.
+
+00:03:42 · Antes de aceptar la segunda reserva
+Imaginad que ha salido elegido Noja. Entrad en su consola, comprobad que acepta escrituras y recuperad la primera reserva. ¿Coinciden el hotel, las dos noches y el importe? Entonces ya tenemos la respuesta para la primera persona que llamó a recepción. Su reserva sigue ahí.
+
+00:04:02 · Confirmad la noche de Potes
+Vamos con la segunda llamada. Comprobad que el nuevo identificador está libre y registrad una noche en Potes por noventa euros. Pedimos otra vez confirmación por mayoría. Como ahora quedan dos miembros disponibles, hacen falta los dos. Anotad la hora en la que recibís la confirmación y guardad la respuesta.
+
+00:04:23 · Recuperad el miembro detenido
+Volved a la terminal del equipo y arrancad el servicio que habíais detenido. Incluso si alguna comprobación anterior os ha fallado, recuperadlo antes de seguir. Esperad a que se sincronice y consultad de nuevo los tres papeles. Laredo tiene una prioridad mayor y podría volver a ser primario.
+
+00:04:42 · ¿Se ha puesto al día la copia?
+Entrad directamente en el servidor que acaba de volver. Si ahora es secundario, permitid la lectura como hicimos antes. Buscad las dos reservas por su identificador. Fijaos especialmente en la segunda. Este servidor estaba apagado cuando la escribimos. Encontrarla aquí, con el contenido correcto, es la evidencia que buscábamos.
+
+00:05:06 · La última plaza de aparcamiento
+Con los tres miembros sanos, salid de la consola y lanzad la prueba automática. Ahora solo queda una plaza de aparcamiento. La primera reserva se confirma y la siguiente se rechaza por falta de cupo. Además, el programa provoca un error después de descontar una plaza y comprueba que, al deshacer la operación, la plaza sigue libre.
+
+00:05:28 · ¿Qué le contamos a recepción?
+Para terminar, comparad los tres momentos que habéis apuntado. Una cosa es cuándo visteis al nuevo primario y otra cuándo conseguisteis confirmar la segunda reserva. Como habéis consultado el estado a intervalos y os habéis conectado a mano, explicadlo en el informe. Y os dejo una pregunta. ¿Qué pasaría si, en lugar de un contenedor, se apagara el ordenador entero?

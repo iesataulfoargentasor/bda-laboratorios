@@ -1,0 +1,541 @@
+1
+00:00:00,100 --> 00:00:02,225
+Imaginaos que estáis en recepción.
+
+2
+00:00:03,088 --> 00:00:05,012
+Acabáis de confirmar dos noches en
+
+3
+00:00:05,025 --> 00:00:07,062
+Laredo por ciento veinticuatro euros.
+
+4
+00:00:07,925 --> 00:00:10,162
+En ese momento, el servidor que guarda
+
+5
+00:00:10,175 --> 00:00:12,700
+las nuevas reservas deja de estar
+disponible.
+
+6
+00:00:13,562 --> 00:00:15,700
+Y justo entonces llama otra persona
+
+7
+00:00:15,712 --> 00:00:17,562
+para reservar una noche en Potes.
+
+8
+00:00:18,425 --> 00:00:19,200
+¿Qué hacemos?
+
+9
+00:00:20,088 --> 00:00:22,188
+¿Seguimos teniendo la primera reserva?
+
+10
+00:00:23,062 --> 00:00:25,150
+¿Cuándo podremos confirmar la segunda?
+
+11
+00:00:26,012 --> 00:00:28,950
+Para averiguarlo vamos a trabajar con tres
+servidores.
+
+12
+00:00:29,850 --> 00:00:32,675
+En este ejemplo, Laredo acepta las
+escrituras y
+
+13
+00:00:32,688 --> 00:00:34,812
+los otros dos van copiando los cambios.
+
+14
+00:00:35,662 --> 00:00:37,312
+Pero cuidado con los nombres.
+
+15
+00:00:38,175 --> 00:00:39,775
+El servidor de Laredo también
+
+16
+00:00:39,788 --> 00:00:41,612
+puede guardar reservas de Potes.
+
+17
+00:00:42,488 --> 00:00:44,800
+Los tres mantienen copias de la misma base
+
+18
+00:00:44,812 --> 00:00:46,700
+y el papel de cada uno puede cambiar.
+
+19
+00:00:47,562 --> 00:00:50,100
+Guardad el trabajo de la práctica anterior y
+cerrad
+
+20
+00:00:50,112 --> 00:00:53,375
+las consolas que tengáis abiertas dentro de
+los contenedores.
+
+21
+00:00:54,312 --> 00:00:56,488
+Después, en la terminal del ordenador,
+
+22
+00:00:56,675 --> 00:00:58,512
+elegid el bloque de vuestro sistema.
+
+23
+00:00:59,388 --> 00:01:01,388
+Si no teníais ningún perfil activo,
+
+24
+00:01:01,538 --> 00:01:03,162
+basta con la orden de inicio.
+
+25
+00:01:04,025 --> 00:01:06,825
+El laboratorio se encarga de preparar el
+conjunto.
+
+26
+00:01:07,700 --> 00:01:10,600
+Ejecutad esta orden y buscad la lista de
+miembros.
+
+27
+00:01:11,462 --> 00:01:13,950
+Primero comprobamos que los tres están
+sanos.
+
+28
+00:01:14,812 --> 00:01:17,075
+Después anotamos qué nombre aparece junto
+
+29
+00:01:17,088 --> 00:01:19,100
+a la palabra que identifica al primario.
+
+30
+00:01:19,950 --> 00:01:22,112
+Aunque hemos preguntado a Potes, eso
+
+31
+00:01:22,125 --> 00:01:24,300
+no significa que Potes sea el elegido.
+
+32
+00:01:25,175 --> 00:01:27,538
+Apuntad el nombre que os salga a vosotros.
+
+33
+00:01:28,400 --> 00:01:31,812
+Supongamos que en vuestra pantalla aparece
+Laredo como primario.
+
+34
+00:01:32,675 --> 00:01:35,625
+Abrid su consola y comprobad que acepta
+escrituras.
+
+35
+00:01:36,512 --> 00:01:37,875
+Si el elegido es otro,
+
+36
+00:01:37,988 --> 00:01:39,650
+cambiad el nombre del servicio.
+
+37
+00:01:40,525 --> 00:01:42,250
+Entrad en la base de prácticas y
+
+38
+00:01:42,262 --> 00:01:44,675
+buscad el identificador de la primera
+reserva.
+
+39
+00:01:45,575 --> 00:01:48,075
+Si ya existe, utilizad identificadores
+
+40
+00:01:48,088 --> 00:01:49,650
+nuevos para todo el ensayo.
+
+41
+00:01:50,525 --> 00:01:53,038
+Ahora sí, vamos a registrar la reserva.
+
+42
+00:01:53,900 --> 00:01:56,012
+En las primeras líneas tenéis el hotel,
+
+43
+00:01:56,150 --> 00:01:58,250
+el canal, las noches y el importe.
+
+44
+00:01:59,125 --> 00:02:00,888
+Fijaos en la última opción.
+
+45
+00:02:01,750 --> 00:02:03,712
+Le pedimos a Mongo que nos confirme la
+
+46
+00:02:03,725 --> 00:02:05,862
+escritura con el respaldo de la mayoría.
+
+47
+00:02:06,812 --> 00:02:10,113
+En este conjunto de tres miembros, ¿cuántos
+necesitamos?
+
+48
+00:02:10,988 --> 00:02:12,300
+Necesitamos dos.
+
+49
+00:02:13,162 --> 00:02:15,488
+Y esos cinco mil milisegundos que veis a la
+
+50
+00:02:15,500 --> 00:02:18,462
+derecha son el tiempo de espera para esa
+confirmación.
+
+51
+00:02:19,325 --> 00:02:20,588
+Si se agota el plazo,
+
+52
+00:02:20,738 --> 00:02:22,688
+la reserva podría haberse guardado.
+
+53
+00:02:23,562 --> 00:02:26,438
+Por eso, antes de volver a intentarlo,
+consultad
+
+54
+00:02:26,450 --> 00:02:29,162
+el identificador y revisad el estado del
+conjunto.
+
+55
+00:02:30,038 --> 00:02:32,700
+Si hay dudas, no provoquéis todavía la
+parada.
+
+56
+00:02:33,575 --> 00:02:36,762
+Abrid una segunda terminal y conectaos a un
+secundario.
+
+57
+00:02:37,625 --> 00:02:39,412
+En este ejemplo será Potes.
+
+58
+00:02:40,288 --> 00:02:42,912
+Comprobad su papel, seleccionad la misma
+base
+
+59
+00:02:42,925 --> 00:02:45,088
+y permitid la lectura desde el secundario.
+
+60
+00:02:45,962 --> 00:02:48,925
+¿Veis las dos noches y los ciento
+veinticuatro euros?
+
+61
+00:02:49,788 --> 00:02:51,875
+Si todavía no aparecen, esperad un
+
+62
+00:02:51,888 --> 00:02:53,650
+momento y repetid la consulta.
+
+63
+00:02:54,525 --> 00:02:56,650
+La copia puede llevar algo de retraso.
+
+64
+00:02:57,525 --> 00:02:59,512
+Ya tenemos la reserva confirmada.
+
+65
+00:03:00,388 --> 00:03:02,200
+Salid de las consolas y revisad
+
+66
+00:03:02,212 --> 00:03:03,862
+una vez más quién es el primario.
+
+67
+00:03:04,725 --> 00:03:07,025
+Solo en vuestro laboratorio, detened ese
+
+68
+00:03:07,038 --> 00:03:08,638
+servicio y anotad la hora.
+
+69
+00:03:09,500 --> 00:03:11,000
+De las dos órdenes que veis,
+
+70
+00:03:11,162 --> 00:03:13,350
+ejecutad ahora únicamente la primera.
+
+71
+00:03:14,212 --> 00:03:16,238
+Guardad la segunda para recuperar ese
+
+72
+00:03:16,250 --> 00:03:18,262
+mismo servidor dentro de un momento.
+
+73
+00:03:19,112 --> 00:03:21,100
+Volved a consultar el estado desde uno
+
+74
+00:03:21,112 --> 00:03:22,950
+de los servidores que sigue en marcha.
+
+75
+00:03:23,900 --> 00:03:27,100
+Puede que durante unos instantes no veáis
+ningún primario.
+
+76
+00:03:27,962 --> 00:03:30,050
+Los dos miembros que quedan pueden formar
+
+77
+00:03:30,062 --> 00:03:31,988
+mayoría y elegir a uno de ellos.
+
+78
+00:03:32,850 --> 00:03:35,275
+Aquí hemos dibujado un posible resultado.
+
+79
+00:03:36,150 --> 00:03:38,575
+En vuestro caso, ¿quién ha salido elegido?
+
+80
+00:03:39,450 --> 00:03:41,912
+Anotad cuándo lo habéis visto por primera
+vez.
+
+81
+00:03:42,775 --> 00:03:44,938
+Imaginad que ha salido elegido Noja.
+
+82
+00:03:45,812 --> 00:03:47,862
+Entrad en su consola, comprobad que
+
+83
+00:03:47,875 --> 00:03:50,612
+acepta escrituras y recuperad la primera
+reserva.
+
+84
+00:03:51,475 --> 00:03:54,300
+¿Coinciden el hotel, las dos noches y el
+importe?
+
+85
+00:03:55,162 --> 00:03:57,200
+Entonces ya tenemos la respuesta para
+
+86
+00:03:57,212 --> 00:03:59,338
+la primera persona que llamó a recepción.
+
+87
+00:04:00,200 --> 00:04:01,638
+Su reserva sigue ahí.
+
+88
+00:04:02,538 --> 00:04:04,238
+Vamos con la segunda llamada.
+
+89
+00:04:05,112 --> 00:04:07,625
+Comprobad que el nuevo identificador está
+libre y
+
+90
+00:04:07,638 --> 00:04:10,375
+registrad una noche en Potes por noventa
+euros.
+
+91
+00:04:11,250 --> 00:04:13,775
+Pedimos otra vez confirmación por mayoría.
+
+92
+00:04:14,662 --> 00:04:16,175
+Como ahora quedan dos miembros
+
+93
+00:04:16,188 --> 00:04:18,262
+disponibles, hacen falta los dos.
+
+94
+00:04:19,112 --> 00:04:20,362
+Anotad la hora en la que
+
+95
+00:04:20,375 --> 00:04:23,062
+recibís la confirmación y guardad la
+respuesta.
+
+96
+00:04:24,028 --> 00:04:25,628
+Volved a la terminal del equipo
+
+97
+00:04:25,640 --> 00:04:27,916
+y arrancad el servicio que habíais detenido.
+
+98
+00:04:28,790 --> 00:04:31,116
+Incluso si alguna comprobación anterior os
+
+99
+00:04:31,128 --> 00:04:33,340
+ha fallado, recuperadlo antes de seguir.
+
+100
+00:04:34,228 --> 00:04:35,803
+Esperad a que se sincronice y
+
+101
+00:04:35,816 --> 00:04:37,828
+consultad de nuevo los tres papeles.
+
+102
+00:04:38,690 --> 00:04:40,616
+Laredo tiene una prioridad mayor y
+
+103
+00:04:40,628 --> 00:04:42,266
+podría volver a ser primario.
+
+104
+00:04:43,128 --> 00:04:46,040
+Entrad directamente en el servidor que acaba
+de volver.
+
+105
+00:04:46,916 --> 00:04:48,866
+Si ahora es secundario, permitid
+
+106
+00:04:48,878 --> 00:04:50,628
+la lectura como hicimos antes.
+
+107
+00:04:51,503 --> 00:04:54,028
+Buscad las dos reservas por su
+identificador.
+
+108
+00:04:54,890 --> 00:04:57,028
+Fijaos especialmente en la segunda.
+
+109
+00:04:57,916 --> 00:05:00,816
+Este servidor estaba apagado cuando la
+escribimos.
+
+110
+00:05:01,703 --> 00:05:04,290
+Encontrarla aquí, con el contenido correcto,
+
+111
+00:05:04,416 --> 00:05:06,178
+es la evidencia que buscábamos.
+
+112
+00:05:07,078 --> 00:05:09,128
+Con los tres miembros sanos, salid de
+
+113
+00:05:09,140 --> 00:05:11,553
+la consola y lanzad la prueba automática.
+
+114
+00:05:12,428 --> 00:05:14,866
+Ahora solo queda una plaza de aparcamiento.
+
+115
+00:05:15,740 --> 00:05:17,716
+La primera reserva se confirma y la
+
+116
+00:05:17,728 --> 00:05:19,916
+siguiente se rechaza por falta de cupo.
+
+117
+00:05:20,778 --> 00:05:23,416
+Además, el programa provoca un error después
+
+118
+00:05:23,428 --> 00:05:25,728
+de descontar una plaza y comprueba que, al
+
+119
+00:05:25,740 --> 00:05:28,516
+deshacer la operación, la plaza sigue libre.
+
+120
+00:05:29,390 --> 00:05:32,828
+Para terminar, comparad los tres momentos
+que habéis apuntado.
+
+121
+00:05:33,703 --> 00:05:36,153
+Una cosa es cuándo visteis al nuevo primario
+
+122
+00:05:36,166 --> 00:05:39,278
+y otra cuándo conseguisteis confirmar la
+segunda reserva.
+
+123
+00:05:40,153 --> 00:05:42,703
+Como habéis consultado el estado a
+intervalos y
+
+124
+00:05:42,716 --> 00:05:45,740
+os habéis conectado a mano, explicadlo en el
+informe.
+
+125
+00:05:46,603 --> 00:05:48,090
+Y os dejo una pregunta.
+
+126
+00:05:48,953 --> 00:05:50,566
+¿Qué pasaría si, en lugar de
+
+127
+00:05:50,578 --> 00:05:53,178
+un contenedor, se apagara el ordenador
+entero?
