@@ -17,6 +17,20 @@ Finanzas cerró el día con **62 noches**. El panel del grupo hotelero muestra *
 
 </div>
 
+## ¿Es tu primera vez en el laboratorio?
+
+En **3 minutos y 15 segundos** descubrirás cómo preparar el equipo, abrir tu primera práctica y demostrar por qué cinco reservas de Laredo suman doce noches.
+
+<video controls playsinline preload="none" poster="laboratorios-portada.jpg" aria-label="Guía de inicio de los laboratorios de Big Data Aplicado" style="display:block;width:100%;max-width:900px;margin:1rem auto;border-radius:12px">
+  <source src="laboratorios.mp4" type="video/mp4">
+  <track kind="captions" src="laboratorios.es.vtt" srclang="es" label="Español">
+  Puedes descargar el vídeo en el enlace siguiente.
+</video>
+
+[Descargar vídeo](laboratorios.mp4) · [Leer la transcripción](laboratorios.txt) · [Subtítulos](laboratorios.es.srt)
+
+**Tu primer reto** · [Prepara el equipo](empezar.md) y abre [Hadoop y HDFS](hadoop.md). Guarda el resultado y explica qué estás contando en cada caso.
+
 ## Elige la unidad de hoy
 
 <div class="grid cards" markdown>

@@ -1,0 +1,34 @@
+GUÍA DE INICIO · LABORATORIOS DE BIG DATA APLICADO
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/
+
+00:00:00 · ¿Qué cifra llevaríais a la reunión?
+Imaginaos que son las ocho de la mañana y estáis a punto de presentar el informe del grupo hotelero. Finanzas ha contado sesenta y dos noches. Sin embargo, en vuestro panel aparecen sesenta y ocho. Y, si os fijáis, hay veinte reservas en los dos casos. Entonces, ¿de dónde han salido esas seis noches de más?
+
+00:00:21 · ¿Para qué sirve el laboratorio?
+Pues bien, esa es la idea de estos laboratorios. En los apuntes veis cómo funciona el sistema y aquí podéis ponerlo a prueba en vuestro ordenador. Por ejemplo, si pensáis que se ha duplicado una reserva, ¿qué miraríais para comprobarlo?
+
+00:00:36 · Primera visita a la web
+Para empezar, pulsad en Preparar mi equipo. ¿Estáis en Windows? Entonces abrid Docker Desktop y elegid la pestaña de PowerShell. Si trabajáis en Ubuntu, seleccionad la otra pestaña. Así veréis las órdenes que corresponden a vuestro equipo.
+
+00:00:54 · ¿Está listo el equipo?
+Primero, seguid las comprobaciones de la página. Fijaos especialmente en la respuesta de Docker. ¿Veis los apartados de cliente y servidor? Si solo aparece el cliente, parad un momento y abrid la sección de ayuda. Necesitamos que el motor esté en marcha.
+
+00:01:13 · La descarga se hace una vez
+A continuación, copiad de la guía la orden de descarga y entrad en la carpeta del laboratorio. Para saber si estáis en el sitio correcto, buscad el archivo aula.py. Y aquí va un pequeño consejo. El próximo día, con abrir la terminal en esa misma carpeta, ya podéis continuar.
+
+00:01:32 · UT2 · Seguid las reservas de Laredo
+Vamos a probarlo. Entrad en la unidad dos y abrid la primera práctica. Allí os espera una pregunta. ¿Dónde se guardan las cinco reservas de Laredo? Copiad la orden de inicio completa. El perfil que aparece al final le indica a Docker qué servicios tiene que poner en marcha.
+
+00:01:53 · ¿Dónde escribo cada orden?
+Ahora fijaos en un detalle que suele dar lugar a dudas. Empezáis en la terminal del ordenador. Pero, al abrir la consola del contenedor, ya estáis dentro de otro entorno. Ahí podéis consultar el fichero y localizar las reservas. Cuando terminéis, escribid exit para volver a vuestro equipo.
+
+00:02:13 · Cinco reservas, ¿cinco noches?
+Y ahora, ¿cinco reservas significan cinco noches? Claro que no. Una familia puede quedarse varios días. Al sumar las estancias de Laredo salen doce noches. Ejecutad la comprobación de la guía y guardad el resultado. Explicad también qué habéis sumado y por qué.
+
+00:02:32 · UT3 · ¿Qué ha cambiado?
+Y así volvemos al misterio del principio. En la unidad tres vais a comparar dos versiones del mismo fichero, localizar la reserva que cambió y recuperar la versión aprobada. Eso sí, dejad aparte las reservas de MongoDB. Son una muestra distinta y mezclar las dos os llevaría a una conclusión equivocada.
+
+00:02:53 · Ahora os toca a vosotros
+Antes de cambiar de práctica, guardad las evidencias y, si vais a usar otro perfil, detened el anterior desde vuestro equipo. ¿Por dónde empezamos, entonces? Volved a la portada, preparad el equipo y abrid la primera práctica de la unidad dos. A ver si sois capaces de demostrar de dónde salen esas doce noches de Laredo.

@@ -1,0 +1,299 @@
+1
+00:00:00,100 --> 00:00:01,675
+Imaginaos que son las ocho de
+
+2
+00:00:01,688 --> 00:00:03,238
+la mañana y estáis a punto de
+
+3
+00:00:03,250 --> 00:00:05,338
+presentar el informe del grupo hotelero.
+
+4
+00:00:06,200 --> 00:00:08,700
+Finanzas ha contado sesenta y dos noches.
+
+5
+00:00:09,562 --> 00:00:12,675
+Sin embargo, en vuestro panel aparecen
+sesenta y ocho.
+
+6
+00:00:13,538 --> 00:00:15,250
+Y, si os fijáis, hay veinte
+
+7
+00:00:15,262 --> 00:00:16,825
+reservas en los dos casos.
+
+8
+00:00:17,688 --> 00:00:19,575
+Entonces, ¿de dónde han salido
+
+9
+00:00:19,588 --> 00:00:20,925
+esas seis noches de más?
+
+10
+00:00:21,800 --> 00:00:24,625
+Pues bien, esa es la idea de estos
+laboratorios.
+
+11
+00:00:25,500 --> 00:00:27,988
+En los apuntes veis cómo funciona el sistema
+
+12
+00:00:28,000 --> 00:00:30,638
+y aquí podéis ponerlo a prueba en vuestro
+ordenador.
+
+13
+00:00:31,500 --> 00:00:33,275
+Por ejemplo, si pensáis que se ha
+
+14
+00:00:33,288 --> 00:00:36,375
+duplicado una reserva, ¿qué miraríais para
+comprobarlo?
+
+15
+00:00:37,238 --> 00:00:39,675
+Para empezar, pulsad en Preparar mi equipo.
+
+16
+00:00:40,550 --> 00:00:41,775
+¿Estáis en Windows?
+
+17
+00:00:42,650 --> 00:00:44,512
+Entonces abrid Docker Desktop y
+
+18
+00:00:44,525 --> 00:00:46,300
+elegid la pestaña de PowerShell.
+
+19
+00:00:47,175 --> 00:00:50,312
+Si trabajáis en Ubuntu, seleccionad la otra
+pestaña.
+
+20
+00:00:51,188 --> 00:00:54,262
+Así veréis las órdenes que corresponden a
+vuestro equipo.
+
+21
+00:00:55,125 --> 00:00:57,875
+Primero, seguid las comprobaciones de la
+página.
+
+22
+00:00:58,750 --> 00:01:01,338
+Fijaos especialmente en la respuesta de
+Docker.
+
+23
+00:01:02,262 --> 00:01:04,662
+¿Veis los apartados de cliente y servidor?
+
+24
+00:01:05,538 --> 00:01:07,662
+Si solo aparece el cliente, parad un
+
+25
+00:01:07,675 --> 00:01:09,638
+momento y abrid la sección de ayuda.
+
+26
+00:01:10,525 --> 00:01:12,812
+Necesitamos que el motor esté en marcha.
+
+27
+00:01:13,700 --> 00:01:16,175
+A continuación, copiad de la guía la orden
+
+28
+00:01:16,188 --> 00:01:18,912
+de descarga y entrad en la carpeta del
+laboratorio.
+
+29
+00:01:19,788 --> 00:01:21,900
+Para saber si estáis en el sitio correcto,
+
+30
+00:01:22,050 --> 00:01:23,950
+buscad el archivo aula.py.
+
+31
+00:01:24,825 --> 00:01:26,675
+Y aquí va un pequeño consejo.
+
+32
+00:01:27,538 --> 00:01:29,912
+El próximo día, con abrir la terminal
+
+33
+00:01:29,925 --> 00:01:32,412
+en esa misma carpeta, ya podéis continuar.
+
+34
+00:01:33,288 --> 00:01:34,438
+Vamos a probarlo.
+
+35
+00:01:35,325 --> 00:01:36,688
+Entrad en la unidad dos
+
+36
+00:01:36,700 --> 00:01:38,275
+y abrid la primera práctica.
+
+37
+00:01:39,162 --> 00:01:40,912
+Allí os espera una pregunta.
+
+38
+00:01:41,775 --> 00:01:44,300
+¿Dónde se guardan las cinco reservas de
+Laredo?
+
+39
+00:01:45,175 --> 00:01:47,300
+Copiad la orden de inicio completa.
+
+40
+00:01:48,162 --> 00:01:50,288
+El perfil que aparece al final le indica
+
+41
+00:01:50,300 --> 00:01:52,612
+a Docker qué servicios tiene que poner en
+marcha.
+
+42
+00:01:53,538 --> 00:01:55,212
+Ahora fijaos en un detalle que
+
+43
+00:01:55,225 --> 00:01:56,538
+suele dar lugar a dudas.
+
+44
+00:01:57,400 --> 00:01:59,550
+Empezáis en la terminal del ordenador.
+
+45
+00:02:00,412 --> 00:02:02,012
+Pero, al abrir la consola del
+
+46
+00:02:02,025 --> 00:02:04,625
+contenedor, ya estáis dentro de otro
+entorno.
+
+47
+00:02:05,500 --> 00:02:08,712
+Ahí podéis consultar el fichero y localizar
+las reservas.
+
+48
+00:02:09,575 --> 00:02:13,012
+Cuando terminéis, escribid exit para volver
+a vuestro equipo.
+
+49
+00:02:13,875 --> 00:02:16,988
+Y ahora, ¿cinco reservas significan cinco
+noches?
+
+50
+00:02:17,850 --> 00:02:18,475
+Claro que no.
+
+51
+00:02:18,488 --> 00:02:20,638
+Una familia puede quedarse varios días.
+
+52
+00:02:21,538 --> 00:02:24,575
+Al sumar las estancias de Laredo salen doce
+noches.
+
+53
+00:02:25,438 --> 00:02:27,112
+Ejecutad la comprobación de la
+
+54
+00:02:27,125 --> 00:02:28,800
+guía y guardad el resultado.
+
+55
+00:02:29,675 --> 00:02:32,125
+Explicad también qué habéis sumado y por
+qué.
+
+56
+00:02:33,075 --> 00:02:35,412
+Y así volvemos al misterio del principio.
+
+57
+00:02:36,275 --> 00:02:38,162
+En la unidad tres vais a comparar
+
+58
+00:02:38,175 --> 00:02:41,475
+dos versiones del mismo fichero, localizar
+la reserva
+
+59
+00:02:41,488 --> 00:02:43,750
+que cambió y recuperar la versión aprobada.
+
+60
+00:02:44,612 --> 00:02:47,300
+Eso sí, dejad aparte las reservas de
+MongoDB.
+
+61
+00:02:48,162 --> 00:02:50,188
+Son una muestra distinta y mezclar las
+
+62
+00:02:50,200 --> 00:02:52,600
+dos os llevaría a una conclusión equivocada.
+
+63
+00:02:53,488 --> 00:02:55,838
+Antes de cambiar de práctica, guardad las
+
+64
+00:02:55,850 --> 00:02:57,662
+evidencias y, si vais a usar otro
+
+65
+00:02:57,675 --> 00:03:00,525
+perfil, detened el anterior desde vuestro
+equipo.
+
+66
+00:03:01,388 --> 00:03:03,462
+¿Por dónde empezamos, entonces?
+
+67
+00:03:04,350 --> 00:03:06,650
+Volved a la portada, preparad el equipo y
+
+68
+00:03:06,662 --> 00:03:08,962
+abrid la primera práctica de la unidad dos.
+
+69
+00:03:09,838 --> 00:03:11,838
+A ver si sois capaces de demostrar de
+
+70
+00:03:11,850 --> 00:03:14,025
+dónde salen esas doce noches de Laredo.
