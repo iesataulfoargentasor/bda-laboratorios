@@ -1,0 +1,511 @@
+1
+00:00:00,100 --> 00:00:02,550
+Hoy nos llega un mensaje del equipo de
+guardia.
+
+2
+00:00:03,425 --> 00:00:05,562
+Ya hemos pedido dos copias del cierre.
+
+3
+00:00:06,450 --> 00:00:08,100
+¿Podemos quedarnos tranquilos?
+
+4
+00:00:08,962 --> 00:00:12,375
+Bueno, antes de responder, vamos a pedirles
+dos cosas.
+
+5
+00:00:13,250 --> 00:00:15,438
+Que nos enseñen dónde está cada copia y
+
+6
+00:00:15,450 --> 00:00:17,125
+que nos digan de qué fichero hablan.
+
+7
+00:00:18,012 --> 00:00:20,300
+Porque en Laredo seguimos teniendo una
+reserva
+
+8
+00:00:20,312 --> 00:00:22,025
+que pasó de tres a nueve noches.
+
+9
+00:00:22,912 --> 00:00:24,675
+Vamos a hacer dos ensayos.
+
+10
+00:00:25,662 --> 00:00:27,612
+En el primero solo tenemos un nodo de
+
+11
+00:00:27,625 --> 00:00:30,388
+datos y vamos a pedir dos copias del
+candidato.
+
+12
+00:00:31,250 --> 00:00:33,150
+En el segundo tendremos tres nodos
+
+13
+00:00:33,162 --> 00:00:35,850
+disponibles y pediremos dos copias del
+aprobado.
+
+14
+00:00:36,725 --> 00:00:38,950
+Fijaos en que cambia también el fichero.
+
+15
+00:00:39,812 --> 00:00:41,138
+Por eso vamos a apuntar
+
+16
+00:00:41,150 --> 00:00:42,450
+la ruta en cada prueba.
+
+17
+00:00:43,300 --> 00:00:45,075
+Si venís de la práctica de huellas y
+
+18
+00:00:45,088 --> 00:00:48,838
+estáis preparando la integradora, mantened
+abierta la misma terminal.
+
+19
+00:00:49,712 --> 00:00:51,450
+Seguid los cuatro primeros pasos
+
+20
+00:00:51,462 --> 00:00:53,125
+de los apuntes de mantenimiento.
+
+21
+00:00:53,988 --> 00:00:56,138
+Si solo queréis ensayar este apartado,
+
+22
+00:00:56,275 --> 00:00:58,600
+os enseño ahora cómo empezar desde cero.
+
+23
+00:00:59,462 --> 00:01:01,288
+En cuanto tengamos el candidato en
+
+24
+00:01:01,300 --> 00:01:04,213
+el sistema distribuido, volveremos a
+encontrarnos.
+
+25
+00:01:05,075 --> 00:01:07,275
+Para el ensayo independiente, abrid la
+
+26
+00:01:07,288 --> 00:01:09,338
+terminal en la carpeta del laboratorio.
+
+27
+00:01:10,212 --> 00:01:12,988
+Elegid la primera orden si trabajáis en
+Windows
+
+28
+00:01:13,000 --> 00:01:14,788
+o la segunda si estáis en Ubuntu.
+
+29
+00:01:15,662 --> 00:01:18,875
+Cuando el perfil esté listo, ejecutad la
+última línea.
+
+30
+00:01:19,750 --> 00:01:21,412
+Así entramos en la consola del
+
+31
+00:01:21,425 --> 00:01:23,538
+contenedor desde el que vamos a trabajar.
+
+32
+00:01:24,450 --> 00:01:26,175
+Aquí creamos una ruta nueva y
+
+33
+00:01:26,188 --> 00:01:28,250
+guardamos su nombre en la variable erre.
+
+34
+00:01:29,138 --> 00:01:31,012
+Después subimos el candidato.
+
+35
+00:01:31,888 --> 00:01:34,088
+La última orden nos permite consultar
+
+36
+00:01:34,100 --> 00:01:36,012
+los nodos de datos que están vivos.
+
+37
+00:01:36,888 --> 00:01:39,612
+En este primer escenario deberíamos
+encontrar uno.
+
+38
+00:01:40,500 --> 00:01:42,550
+Si os aparecen tres, comprobad qué
+
+39
+00:01:42,562 --> 00:01:44,650
+perfil habéis arrancado antes de seguir.
+
+40
+00:01:45,562 --> 00:01:48,025
+Ahora viene un paso que a veces nos
+saltamos.
+
+41
+00:01:48,900 --> 00:01:51,962
+Antes de tocar nada, guardad el informe del
+fichero.
+
+42
+00:01:52,825 --> 00:01:55,212
+Localizad el identificador del bloque, el
+
+43
+00:01:55,225 --> 00:01:57,475
+número de réplicas vivas y la ubicación.
+
+44
+00:01:58,338 --> 00:02:01,025
+Pensad en ello como una foto del estado
+inicial.
+
+45
+00:02:01,888 --> 00:02:03,800
+Dentro de un momento queremos volver
+
+46
+00:02:03,812 --> 00:02:05,762
+a mirar exactamente el mismo bloque.
+
+47
+00:02:06,675 --> 00:02:09,225
+Vamos a pedir un factor de replicación de
+dos.
+
+48
+00:02:10,150 --> 00:02:11,850
+¿Quiere decir eso que añadimos dos
+
+49
+00:02:11,862 --> 00:02:13,375
+copias a la que ya teníamos?
+
+50
+00:02:14,250 --> 00:02:14,762
+No.
+
+51
+00:02:15,625 --> 00:02:16,975
+Queremos dos en total.
+
+52
+00:02:17,862 --> 00:02:19,388
+Y aquí evitamos la opción de
+
+53
+00:02:19,400 --> 00:02:21,562
+esperar, porque el único nodo de datos
+
+54
+00:02:21,575 --> 00:02:23,312
+ya guarda una copia del bloque.
+
+55
+00:02:24,200 --> 00:02:26,188
+¿Dónde podría colocar la segunda?
+
+56
+00:02:27,050 --> 00:02:28,875
+Fijaos en estas dos líneas.
+
+57
+00:02:29,750 --> 00:02:31,938
+Arriba, el sistema nos dice que quería
+
+58
+00:02:31,950 --> 00:02:34,075
+dos réplicas y ha encontrado una viva.
+
+59
+00:02:34,938 --> 00:02:37,662
+Abajo, nos indica que el estado es
+saludable.
+
+60
+00:02:38,538 --> 00:02:39,512
+¿Se contradicen?
+
+61
+00:02:40,388 --> 00:02:43,288
+En este caso, el bloque sigue disponible,
+aunque
+
+62
+00:02:43,300 --> 00:02:45,438
+falta una copia para llegar al objetivo.
+
+63
+00:02:46,300 --> 00:02:48,425
+Si solo guardásemos la última línea,
+
+64
+00:02:48,638 --> 00:02:51,288
+perderíamos justo la información que
+buscábamos.
+
+65
+00:02:52,212 --> 00:02:53,700
+Volved a pedir un factor de
+
+66
+00:02:53,712 --> 00:02:55,350
+uno y repetid la consulta.
+
+67
+00:02:56,225 --> 00:02:59,338
+Ahora el objetivo y las copias disponibles
+coinciden.
+
+68
+00:03:00,200 --> 00:03:03,362
+Pero, un momento, ¿hemos conseguido una
+segunda copia?
+
+69
+00:03:04,225 --> 00:03:05,750
+Comparad las tres filas.
+
+70
+00:03:06,625 --> 00:03:08,062
+Lo único que ha cambiado es
+
+71
+00:03:08,075 --> 00:03:09,525
+lo que le pedimos al sistema.
+
+72
+00:03:10,400 --> 00:03:12,288
+El bloque sigue en un único nodo.
+
+73
+00:03:13,150 --> 00:03:16,312
+Antes de pasar al segundo escenario, haced
+una pausa.
+
+74
+00:03:17,175 --> 00:03:19,850
+Si estáis siguiendo la integradora, os toca
+
+75
+00:03:19,862 --> 00:03:22,188
+completar la recuperación manual del
+apartado
+
+76
+00:03:22,200 --> 00:03:24,300
+tres punto seis en esta misma sesión.
+
+77
+00:03:25,175 --> 00:03:26,662
+Anotad las rutas y copiad
+
+78
+00:03:26,675 --> 00:03:28,388
+las evidencias a vuestro equipo.
+
+79
+00:03:29,250 --> 00:03:31,850
+Si paráis ahora los contenedores, perderéis
+
+80
+00:03:31,862 --> 00:03:34,150
+las variables que necesitáis para continuar.
+
+81
+00:03:35,038 --> 00:03:37,162
+Una vez guardadas las pruebas, salid
+
+82
+00:03:37,175 --> 00:03:38,675
+de la consola del contenedor.
+
+83
+00:03:39,538 --> 00:03:41,250
+Ya en vuestro equipo, parad el
+
+84
+00:03:41,262 --> 00:03:43,525
+perfil anterior e iniciad el de integridad.
+
+85
+00:03:44,388 --> 00:03:47,188
+Esperad a que esté listo y lanzad la
+comprobación.
+
+86
+00:03:48,038 --> 00:03:50,125
+Este programa crea una ruta nueva.
+
+87
+00:03:50,988 --> 00:03:53,288
+Copiadla de vuestra salida, porque será la
+
+88
+00:03:53,300 --> 00:03:55,262
+que tengáis que buscar en el explorador.
+
+89
+00:03:56,125 --> 00:03:59,275
+Ahora sí, tenemos tres nodos de datos
+disponibles.
+
+90
+00:04:00,138 --> 00:04:02,975
+Eso no significa que cada bloque tenga tres
+copias.
+
+91
+00:04:03,838 --> 00:04:06,100
+Buscad el fichero aprobado en el informe.
+
+92
+00:04:06,962 --> 00:04:08,900
+Para su bloque esperamos dos réplicas
+
+93
+00:04:08,912 --> 00:04:10,638
+vivas en dos nodos distintos.
+
+94
+00:04:11,500 --> 00:04:13,750
+Después, bajad hasta el candidato.
+
+95
+00:04:14,612 --> 00:04:17,125
+En este ensayo se queda con una sola copia.
+
+96
+00:04:18,000 --> 00:04:19,675
+Abrid el explorador y seguid la
+
+97
+00:04:19,688 --> 00:04:21,175
+ruta que acabáis de guardar.
+
+98
+00:04:22,050 --> 00:04:24,625
+Para cada fichero, relacionad el
+identificador
+
+99
+00:04:24,638 --> 00:04:26,300
+del bloque con sus ubicaciones.
+
+100
+00:04:27,162 --> 00:04:29,438
+Los nombres que veis aquí son un ejemplo.
+
+101
+00:04:30,312 --> 00:04:32,762
+Utilizad los que aparezcan en vuestro
+informe.
+
+102
+00:04:33,625 --> 00:04:36,525
+Y recordad que, aunque sean nodos distintos,
+los
+
+103
+00:04:36,538 --> 00:04:39,275
+contenedores del aula comparten el mismo
+ordenador.
+
+104
+00:04:40,252 --> 00:04:41,490
+Volvamos a Laredo.
+
+105
+00:04:42,364 --> 00:04:45,464
+El comprobador descarga los dos ficheros,
+compara los
+
+106
+00:04:45,477 --> 00:04:48,552
+bytes con sus respectivos originales y suma
+las noches.
+
+107
+00:04:49,427 --> 00:04:51,102
+El aprobado da sesenta y dos
+
+108
+00:04:51,114 --> 00:04:53,052
+y el candidato, sesenta y ocho.
+
+109
+00:04:53,927 --> 00:04:57,152
+Las dos descargas pueden ser fieles a sus
+originales.
+
+110
+00:04:58,064 --> 00:05:00,627
+Ahora bien, si duplicásemos el candidato,
+
+111
+00:05:00,814 --> 00:05:03,040
+¿desaparecerían esas seis noches de más?
+
+112
+00:05:03,902 --> 00:05:06,627
+Para terminar, preparad una tabla con las
+rutas,
+
+113
+00:05:06,740 --> 00:05:09,690
+el objetivo, las copias vivas y sus
+ubicaciones.
+
+114
+00:05:10,590 --> 00:05:13,364
+Y debajo escribid vuestra decisión para
+dirección.
+
+115
+00:05:14,240 --> 00:05:16,777
+¿Qué versión coincide con el cierre de
+Finanzas?
+
+116
+00:05:17,664 --> 00:05:19,852
+¿Qué prueba demuestra que tiene dos copias?
+
+117
+00:05:20,727 --> 00:05:23,027
+Si podéis responder a las dos preguntas por
+
+118
+00:05:23,040 --> 00:05:26,527
+separado, ya sabéis explicar la diferencia
+entre conservar
+
+119
+00:05:26,540 --> 00:05:28,690
+un fichero y dar por bueno su contenido.

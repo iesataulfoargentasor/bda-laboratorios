@@ -1,0 +1,49 @@
+UT3 · 3.5 · UN BLOQUE, DOS ESCENARIOS
+BDA · IES Ataúlfo Argenta
+Reservas ficticias. Ejemplo B: https://github.com/iesataulfoargentasor/bda-laboratorios/actions/runs/50615728346/job/156181966476
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/integridad/
+
+00:00:00 · ¿Ya tenemos dos copias del cierre?
+Hoy nos llega un mensaje del equipo de guardia. Ya hemos pedido dos copias del cierre. ¿Podemos quedarnos tranquilos? Bueno, antes de responder, vamos a pedirles dos cosas. Que nos enseñen dónde está cada copia y que nos digan de qué fichero hablan. Porque en Laredo seguimos teniendo una reserva que pasó de tres a nueve noches.
+
+00:00:22 · Dos ensayos, dos ficheros
+Vamos a hacer dos ensayos. En el primero solo tenemos un nodo de datos y vamos a pedir dos copias del candidato. En el segundo tendremos tres nodos disponibles y pediremos dos copias del aprobado. Fijaos en que cambia también el fichero. Por eso vamos a apuntar la ruta en cada prueba.
+
+00:00:42 · ¿Venís de la práctica de huellas?
+Si venís de la práctica de huellas y estáis preparando la integradora, mantened abierta la misma terminal. Seguid los cuatro primeros pasos de los apuntes de mantenimiento. Si solo queréis ensayar este apartado, os enseño ahora cómo empezar desde cero. En cuanto tengamos el candidato en el sistema distribuido, volveremos a encontrarnos.
+
+00:01:04 · A · Arranque independiente
+Para el ensayo independiente, abrid la terminal en la carpeta del laboratorio. Elegid la primera orden si trabajáis en Windows o la segunda si estáis en Ubuntu. Cuando el perfil esté listo, ejecutad la última línea. Así entramos en la consola del contenedor desde el que vamos a trabajar.
+
+00:01:23 · A · Preparad el candidato
+Aquí creamos una ruta nueva y guardamos su nombre en la variable erre. Después subimos el candidato. La última orden nos permite consultar los nodos de datos que están vivos. En este primer escenario deberíamos encontrar uno. Si os aparecen tres, comprobad qué perfil habéis arrancado antes de seguir.
+
+00:01:45 · Antes del cambio
+Ahora viene un paso que a veces nos saltamos. Antes de tocar nada, guardad el informe del fichero. Localizad el identificador del bloque, el número de réplicas vivas y la ubicación. Pensad en ello como una foto del estado inicial. Dentro de un momento queremos volver a mirar exactamente el mismo bloque.
+
+00:02:06 · ¿Dos en total o dos más?
+Vamos a pedir un factor de replicación de dos. ¿Quiere decir eso que añadimos dos copias a la que ya teníamos? No. Queremos dos en total. Y aquí evitamos la opción de esperar, porque el único nodo de datos ya guarda una copia del bloque. ¿Dónde podría colocar la segunda?
+
+00:02:26 · ¿HEALTHY y una copia pendiente?
+Fijaos en estas dos líneas. Arriba, el sistema nos dice que quería dos réplicas y ha encontrado una viva. Abajo, nos indica que el estado es saludable. ¿Se contradicen? En este caso, el bloque sigue disponible, aunque falta una copia para llegar al objetivo. Si solo guardásemos la última línea, perderíamos justo la información que buscábamos.
+
+00:02:51 · Volved al factor inicial
+Volved a pedir un factor de uno y repetid la consulta. Ahora el objetivo y las copias disponibles coinciden. Pero, un momento, ¿hemos conseguido una segunda copia? Comparad las tres filas. Lo único que ha cambiado es lo que le pedimos al sistema. El bloque sigue en un único nodo.
+
+00:03:12 · Antes de cambiar de perfil
+Antes de pasar al segundo escenario, haced una pausa. Si estáis siguiendo la integradora, os toca completar la recuperación manual del apartado tres punto seis en esta misma sesión. Anotad las rutas y copiad las evidencias a vuestro equipo. Si paráis ahora los contenedores, perderéis las variables que necesitáis para continuar.
+
+00:03:34 · B · Cambiad de perfil
+Una vez guardadas las pruebas, salid de la consola del contenedor. Ya en vuestro equipo, parad el perfil anterior e iniciad el de integridad. Esperad a que esté listo y lanzad la comprobación. Este programa crea una ruta nueva. Copiadla de vuestra salida, porque será la que tengáis que buscar en el explorador.
+
+00:03:55 · Tres nodos disponibles, ¿tres copias?
+Ahora sí, tenemos tres nodos de datos disponibles. Eso no significa que cada bloque tenga tres copias. Buscad el fichero aprobado en el informe. Para su bloque esperamos dos réplicas vivas en dos nodos distintos. Después, bajad hasta el candidato. En este ensayo se queda con una sola copia.
+
+00:04:17 · ¿Dónde está cada copia?
+Abrid el explorador y seguid la ruta que acabáis de guardar. Para cada fichero, relacionad el identificador del bloque con sus ubicaciones. Los nombres que veis aquí son un ejemplo. Utilizad los que aparezcan en vuestro informe. Y recordad que, aunque sean nodos distintos, los contenedores del aula comparten el mismo ordenador.
+
+00:04:39 · Dos descargas fieles, dos totales
+Volvamos a Laredo. El comprobador descarga los dos ficheros, compara los bytes con sus respectivos originales y suma las noches. El aprobado da sesenta y dos y el candidato, sesenta y ocho. Las dos descargas pueden ser fieles a sus originales. Ahora bien, si duplicásemos el candidato, ¿desaparecerían esas seis noches de más?
+
+00:05:03 · ¿Qué diríais a dirección?
+Para terminar, preparad una tabla con las rutas, el objetivo, las copias vivas y sus ubicaciones. Y debajo escribid vuestra decisión para dirección. ¿Qué versión coincide con el cierre de Finanzas? ¿Qué prueba demuestra que tiene dos copias? Si podéis responder a las dos preguntas por separado, ya sabéis explicar la diferencia entre conservar un fichero y dar por bueno su contenido.
