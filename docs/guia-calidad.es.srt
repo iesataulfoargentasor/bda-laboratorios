@@ -1,0 +1,531 @@
+1
+00:00:00,100 --> 00:00:01,788
+Imaginad que sois la persona que
+
+2
+00:00:01,800 --> 00:00:03,500
+revisa el cierre de los hoteles.
+
+3
+00:00:04,362 --> 00:00:06,600
+Vuestra compañera os dice que ya ha contado
+
+4
+00:00:06,612 --> 00:00:08,512
+las reservas y que están las veinte.
+
+5
+00:00:09,400 --> 00:00:10,262
+Estupendo.
+
+6
+00:00:11,138 --> 00:00:14,138
+Pero entonces, ¿por qué aparecen seis noches
+de más?
+
+7
+00:00:15,025 --> 00:00:17,850
+Hoy vamos a localizar la diferencia y,
+después,
+
+8
+00:00:17,975 --> 00:00:20,512
+a medir cuánto cuesta comprobar un fichero
+grande.
+
+9
+00:00:21,438 --> 00:00:24,212
+Abrid la carpeta del laboratorio en vuestro
+equipo.
+
+10
+00:00:25,075 --> 00:00:27,900
+Dentro de prácticas, buscad el fichero
+aprobado por
+
+11
+00:00:27,912 --> 00:00:30,562
+Finanzas y el candidato que ha recibido el
+panel.
+
+12
+00:00:31,425 --> 00:00:33,225
+Abridlos con un editor de texto
+
+13
+00:00:33,238 --> 00:00:34,962
+y dejadlos uno al lado del otro.
+
+14
+00:00:35,825 --> 00:00:37,975
+De momento, sin guardar cambios.
+
+15
+00:00:38,862 --> 00:00:41,862
+¿Qué columna utilizaríais para encontrar la
+misma reserva
+
+16
+00:00:41,875 --> 00:00:44,512
+si alguien hubiese ordenado las filas de
+otra manera?
+
+17
+00:00:45,388 --> 00:00:47,900
+Exacto, el identificador de la reserva.
+
+18
+00:00:48,750 --> 00:00:50,975
+Buscad el número uno en ambos ficheros.
+
+19
+00:00:51,850 --> 00:00:54,575
+Coinciden el hotel, el canal y hasta el
+importe.
+
+20
+00:00:55,450 --> 00:00:57,200
+Ahora fijaos en las noches.
+
+21
+00:00:58,062 --> 00:00:59,475
+En el aprobado hay un tres
+
+22
+00:00:59,488 --> 00:01:01,075
+y en el candidato, un nueve.
+
+23
+00:01:01,938 --> 00:01:03,338
+Ya tenemos una pista.
+
+24
+00:01:04,213 --> 00:01:05,875
+¿Cómo averiguamos si explica la
+
+25
+00:01:05,888 --> 00:01:07,412
+diferencia de todo el grupo?
+
+26
+00:01:08,275 --> 00:01:09,425
+En el primer paso de la
+
+27
+00:01:09,438 --> 00:01:11,550
+página tenéis un fragmento de Python.
+
+28
+00:01:12,438 --> 00:01:14,362
+Guardadlo como comparar punto pe i,
+
+29
+00:01:14,512 --> 00:01:16,225
+junto a la carpeta de prácticas.
+
+30
+00:01:17,112 --> 00:01:18,812
+Abrid la terminal ahí mismo y
+
+31
+00:01:18,825 --> 00:01:20,875
+ejecutad la orden de vuestro sistema.
+
+32
+00:01:21,725 --> 00:01:23,038
+Si Python os dice que no
+
+33
+00:01:23,050 --> 00:01:25,762
+encuentra el fichero de reservas, comprobad
+desde
+
+34
+00:01:25,775 --> 00:01:27,800
+qué carpeta habéis lanzado el programa.
+
+35
+00:01:28,662 --> 00:01:30,712
+Vamos a leer la salida despacio.
+
+36
+00:01:31,638 --> 00:01:34,038
+El primer veinte cuenta las filas de datos.
+
+37
+00:01:34,900 --> 00:01:37,662
+El segundo cuenta los identificadores
+distintos.
+
+38
+00:01:38,525 --> 00:01:40,112
+Si se repitiese una clave en
+
+39
+00:01:40,125 --> 00:01:42,688
+lugar de otra, ese segundo número bajaría.
+
+40
+00:01:43,562 --> 00:01:44,850
+Pero cambiar un tres por un
+
+41
+00:01:44,862 --> 00:01:47,012
+nueve deja intactos los dos recuentos.
+
+42
+00:01:47,875 --> 00:01:50,488
+Por eso necesitamos mirar también qué
+sumamos.
+
+43
+00:01:51,375 --> 00:01:52,762
+Aquí entra el contador.
+
+44
+00:01:53,625 --> 00:01:56,188
+Cada vez que aparece Laredo, sumamos sus
+noches
+
+45
+00:01:56,200 --> 00:01:58,612
+a las que llevábamos acumuladas para ese
+hotel.
+
+46
+00:01:59,512 --> 00:02:01,325
+Si seguís las cinco reservas del
+
+47
+00:02:01,338 --> 00:02:03,250
+aprobado, veréis que suman doce.
+
+48
+00:02:04,112 --> 00:02:05,888
+Probad ahora con el candidato.
+
+49
+00:02:06,750 --> 00:02:08,850
+Antes de continuar, ¿cuánto os sale?
+
+50
+00:02:09,738 --> 00:02:11,225
+Son dieciocho noches.
+
+51
+00:02:12,100 --> 00:02:14,025
+Fijaos en que Python puede mostrar
+
+52
+00:02:14,038 --> 00:02:15,750
+los hoteles en distinto orden.
+
+53
+00:02:16,612 --> 00:02:18,388
+Buscad cada uno por su nombre.
+
+54
+00:02:19,262 --> 00:02:22,400
+Los otros cuatro conservan sus subtotales y,
+al sumar,
+
+55
+00:02:22,588 --> 00:02:24,938
+pasamos de sesenta y dos a sesenta y ocho.
+
+56
+00:02:25,812 --> 00:02:28,138
+La diferencia queda localizada en Laredo.
+
+57
+00:02:29,025 --> 00:02:31,275
+Para asegurar que no hubo otros cambios que
+se
+
+58
+00:02:31,288 --> 00:02:34,712
+compensasen, habría que comparar todos los
+campos por clave.
+
+59
+00:02:35,588 --> 00:02:37,200
+Y ahora viene otra pregunta.
+
+60
+00:02:38,062 --> 00:02:40,750
+Si el fichero ya trae nueve noches y
+calculamos
+
+61
+00:02:40,762 --> 00:02:43,412
+su huella, ¿nos avisará de que deberían ser
+tres?
+
+62
+00:02:44,288 --> 00:02:44,800
+No.
+
+63
+00:02:45,662 --> 00:02:47,575
+Para detectar un cambio necesitamos
+
+64
+00:02:47,588 --> 00:02:49,662
+una referencia anterior de confianza.
+
+65
+00:02:50,525 --> 00:02:52,275
+Y para saber qué cifra corresponde
+
+66
+00:02:52,288 --> 00:02:54,938
+al cierre, necesitamos el aprobado de
+Finanzas.
+
+67
+00:02:55,800 --> 00:02:58,188
+Son dos comprobaciones que se complementan.
+
+68
+00:02:59,062 --> 00:03:01,912
+Pensad ahora en el histórico de quinientos
+gigabytes.
+
+69
+00:03:02,775 --> 00:03:05,512
+Cuantos más ficheros pasan por el sistema,
+más
+
+70
+00:03:05,525 --> 00:03:07,750
+ocasiones hay de que alguno llegue cambiado.
+
+71
+00:03:08,612 --> 00:03:10,675
+Pero comprobarlos también lleva tiempo.
+
+72
+00:03:11,550 --> 00:03:13,050
+Vamos a medir ese coste en
+
+73
+00:03:13,062 --> 00:03:15,400
+vuestro ordenador con dos muestras pequeñas.
+
+74
+00:03:16,288 --> 00:03:19,100
+Para esta parte tampoco necesitáis arrancar
+Docker.
+
+75
+00:03:20,000 --> 00:03:22,338
+Ejecutad la orden que veis en pantalla.
+
+76
+00:03:23,200 --> 00:03:25,262
+El programa crea datos temporales de
+
+77
+00:03:25,275 --> 00:03:27,175
+ocho y sesenta y cuatro mebibytes.
+
+78
+00:03:28,050 --> 00:03:30,900
+Para cada tamaño alterna cinco lecturas
+sencillas y
+
+79
+00:03:30,912 --> 00:03:33,325
+cinco lecturas que además calculan la
+huella.
+
+80
+00:03:34,212 --> 00:03:36,225
+Así podemos comparar el mismo volumen
+
+81
+00:03:36,238 --> 00:03:38,300
+de datos haciendo una tarea adicional.
+
+82
+00:03:39,175 --> 00:03:42,062
+Los dos ficheros de reservas se quedan como
+estaban.
+
+83
+00:03:42,938 --> 00:03:44,825
+Vamos a coger las cinco pasadas
+
+84
+00:03:44,838 --> 00:03:46,325
+con huella de la muestra grande.
+
+85
+00:03:47,225 --> 00:03:48,888
+Las he ordenado de menor a mayor
+
+86
+00:03:48,900 --> 00:03:51,112
+y he pasado los segundos a milisegundos.
+
+87
+00:03:51,962 --> 00:03:53,400
+¿Con cuál os quedaríais?
+
+88
+00:03:54,275 --> 00:03:55,238
+Con la tercera.
+
+89
+00:03:56,100 --> 00:03:57,362
+Esa es la mediana.
+
+90
+00:03:58,250 --> 00:04:00,438
+En vuestra terminal ya aparece calculada
+
+91
+00:04:00,450 --> 00:04:01,925
+en la línea que pone real.
+
+92
+00:04:02,800 --> 00:04:04,888
+En esta ejecución, leer la muestra
+
+93
+00:04:04,900 --> 00:04:07,075
+grande llevó unos cuarenta milisegundos.
+
+94
+00:04:07,938 --> 00:04:09,188
+Al calcular también la
+
+95
+00:04:09,200 --> 00:04:11,800
+huella, tardamos unos doscientos veintitrés.
+
+96
+00:04:12,675 --> 00:04:15,862
+Así que añadimos unos ciento ochenta y tres
+milisegundos.
+
+97
+00:04:16,738 --> 00:04:19,138
+Fijaos también en la columna de procesador.
+
+98
+00:04:20,000 --> 00:04:22,162
+Mide el tiempo de trabajo del proceso.
+
+99
+00:04:23,025 --> 00:04:25,300
+No lo suméis al tiempo que habéis esperado.
+
+100
+00:04:26,284 --> 00:04:28,172
+Vamos a estimar cuánto tardaría la
+
+101
+00:04:28,184 --> 00:04:29,896
+lectura con huella del histórico.
+
+102
+00:04:30,759 --> 00:04:32,409
+Aquí hay una pequeña trampa.
+
+103
+00:04:33,272 --> 00:04:35,022
+El tamaño viene en gigabytes y
+
+104
+00:04:35,034 --> 00:04:37,059
+la velocidad en mebibytes por segundo.
+
+105
+00:04:37,934 --> 00:04:40,634
+Primero convertimos el tamaño a la misma
+unidad.
+
+106
+00:04:41,509 --> 00:04:43,922
+Después dividimos por la velocidad medida.
+
+107
+00:04:44,796 --> 00:04:48,022
+Con los datos del ejemplo salen casi
+veintiocho minutos.
+
+108
+00:04:48,896 --> 00:04:51,172
+¿Podemos prometerle ese plazo a dirección?
+
+109
+00:04:52,046 --> 00:04:52,959
+Todavía no.
+
+110
+00:04:53,822 --> 00:04:55,522
+Acabamos de escribir los datos
+
+111
+00:04:55,534 --> 00:04:57,072
+y de leerlos varias veces.
+
+112
+00:04:57,946 --> 00:05:00,509
+Es posible que parte de ellos siga en
+memoria.
+
+113
+00:05:01,384 --> 00:05:03,184
+Además, aquí no hemos medido la
+
+114
+00:05:03,196 --> 00:05:04,734
+red ni la carga de los nodos.
+
+115
+00:05:05,584 --> 00:05:07,772
+Así que anotad vuestra estimación junto
+
+116
+00:05:07,784 --> 00:05:10,196
+con esas limitaciones y repetid el cálculo
+
+117
+00:05:10,209 --> 00:05:11,934
+con la velocidad de vuestro equipo.
+
+118
+00:05:12,096 --> 00:05:14,359
+Para terminar, preparad dos pruebas.
+
+119
+00:05:15,234 --> 00:05:17,772
+En la primera, enseñad la reserva que cambió
+
+120
+00:05:17,784 --> 00:05:20,196
+y explicad por qué contar filas no bastaba.
+
+121
+00:05:21,059 --> 00:05:23,459
+En la segunda, comparad vuestras medianas
+
+122
+00:05:23,472 --> 00:05:25,959
+para cada tamaño y justificad la estimación.
+
+123
+00:05:26,822 --> 00:05:29,834
+Y dejad anotada una pregunta para la próxima
+práctica.
+
+124
+00:05:30,709 --> 00:05:33,146
+Si mañana vuelve a cambiar una reserva, ¿qué
+
+125
+00:05:33,159 --> 00:05:35,709
+tendríamos que guardar hoy para poder
+demostrarlo?

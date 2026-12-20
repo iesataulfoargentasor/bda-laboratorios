@@ -1,0 +1,49 @@
+UT3 · 3.1–3.2 · SEIS NOCHES DE DIFERENCIA
+BDA · IES Ataúlfo Argenta
+Reservas ficticias y mediciones locales de ejemplo.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/calidad/
+
+00:00:00 · Veinte reservas y seis noches de más
+Imaginad que sois la persona que revisa el cierre de los hoteles. Vuestra compañera os dice que ya ha contado las reservas y que están las veinte. Estupendo. Pero entonces, ¿por qué aparecen seis noches de más? Hoy vamos a localizar la diferencia y, después, a medir cuánto cuesta comprobar un fichero grande.
+
+00:00:20 · ¿Dónde está la misma reserva?
+Abrid la carpeta del laboratorio en vuestro equipo. Dentro de prácticas, buscad el fichero aprobado por Finanzas y el candidato que ha recibido el panel. Abridlos con un editor de texto y dejadlos uno al lado del otro. De momento, sin guardar cambios. ¿Qué columna utilizaríais para encontrar la misma reserva si alguien hubiese ordenado las filas de otra manera?
+
+00:00:44 · Seguid la reserva número 1
+Exacto, el identificador de la reserva. Buscad el número uno en ambos ficheros. Coinciden el hotel, el canal y hasta el importe. Ahora fijaos en las noches. En el aprobado hay un tres y en el candidato, un nueve. Ya tenemos una pista. ¿Cómo averiguamos si explica la diferencia de todo el grupo?
+
+00:01:07 · Ejecutad la comparación
+En el primer paso de la página tenéis un fragmento de Python. Guardadlo como comparar punto pe i, junto a la carpeta de prácticas. Abrid la terminal ahí mismo y ejecutad la orden de vuestro sistema. Si Python os dice que no encuentra el fichero de reservas, comprobad desde qué carpeta habéis lanzado el programa.
+
+00:01:28 · ¿Qué significan los dos veintes?
+Vamos a leer la salida despacio. El primer veinte cuenta las filas de datos. El segundo cuenta los identificadores distintos. Si se repitiese una clave en lugar de otra, ese segundo número bajaría. Pero cambiar un tres por un nueve deja intactos los dos recuentos. Por eso necesitamos mirar también qué sumamos.
+
+00:01:50 · Sumad las noches de Laredo
+Aquí entra el contador. Cada vez que aparece Laredo, sumamos sus noches a las que llevábamos acumuladas para ese hotel. Si seguís las cinco reservas del aprobado, veréis que suman doce. Probad ahora con el candidato. Antes de continuar, ¿cuánto os sale?
+
+00:02:09 · Comprobad los cinco hoteles
+Son dieciocho noches. Fijaos en que Python puede mostrar los hoteles en distinto orden. Buscad cada uno por su nombre. Los otros cuatro conservan sus subtotales y, al sumar, pasamos de sesenta y dos a sesenta y ocho. La diferencia queda localizada en Laredo. Para asegurar que no hubo otros cambios que se compensasen, habría que comparar todos los campos por clave.
+
+00:02:35 · ¿Puede una huella validar las noches?
+Y ahora viene otra pregunta. Si el fichero ya trae nueve noches y calculamos su huella, ¿nos avisará de que deberían ser tres? No. Para detectar un cambio necesitamos una referencia anterior de confianza. Y para saber qué cifra corresponde al cierre, necesitamos el aprobado de Finanzas. Son dos comprobaciones que se complementan.
+
+00:02:58 · ¿Y si el histórico ocupa 500 GB?
+Pensad ahora en el histórico de quinientos gigabytes. Cuantos más ficheros pasan por el sistema, más ocasiones hay de que alguno llegue cambiado. Pero comprobarlos también lleva tiempo. Vamos a medir ese coste en vuestro ordenador con dos muestras pequeñas. Para esta parte tampoco necesitáis arrancar Docker.
+
+00:03:19 · Lanzad la prueba local
+Ejecutad la orden que veis en pantalla. El programa crea datos temporales de ocho y sesenta y cuatro mebibytes. Para cada tamaño alterna cinco lecturas sencillas y cinco lecturas que además calculan la huella. Así podemos comparar el mismo volumen de datos haciendo una tarea adicional. Los dos ficheros de reservas se quedan como estaban.
+
+00:03:42 · ¿Cuál es la mediana?
+Vamos a coger las cinco pasadas con huella de la muestra grande. Las he ordenado de menor a mayor y he pasado los segundos a milisegundos. ¿Con cuál os quedaríais? Con la tercera. Esa es la mediana. En vuestra terminal ya aparece calculada en la línea que pone real.
+
+00:04:02 · ¿Cuánto tiempo añadimos?
+En esta ejecución, leer la muestra grande llevó unos cuarenta milisegundos. Al calcular también la huella, tardamos unos doscientos veintitrés. Así que añadimos unos ciento ochenta y tres milisegundos. Fijaos también en la columna de procesador. Mide el tiempo de trabajo del proceso. No lo suméis al tiempo que habéis esperado.
+
+00:04:25 · De 500 GB a minutos
+Vamos a estimar cuánto tardaría la lectura con huella del histórico. Aquí hay una pequeña trampa. El tamaño viene en gigabytes y la velocidad en mebibytes por segundo. Primero convertimos el tamaño a la misma unidad. Después dividimos por la velocidad medida. Con los datos del ejemplo salen casi veintiocho minutos. ¿Podemos prometerle ese plazo a dirección?
+
+00:04:51 · ¿Podemos prometer ese plazo?
+Todavía no. Acabamos de escribir los datos y de leerlos varias veces. Es posible que parte de ellos siga en memoria. Además, aquí no hemos medido la red ni la carga de los nodos. Así que anotad vuestra estimación junto con esas limitaciones y repetid el cálculo con la velocidad de vuestro equipo.
+
+00:05:12 · ¿Qué pruebas entregaríais?
+Para terminar, preparad dos pruebas. En la primera, enseñad la reserva que cambió y explicad por qué contar filas no bastaba. En la segunda, comparad vuestras medianas para cada tamaño y justificad la estimación. Y dejad anotada una pregunta para la próxima práctica. Si mañana vuelve a cambiar una reserva, ¿qué tendríamos que guardar hoy para poder demostrarlo?
