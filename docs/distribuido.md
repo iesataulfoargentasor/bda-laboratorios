@@ -68,7 +68,7 @@ Guarda el identificador de aplicación y el resultado por hotel. En [YARN](http:
     python3 aula.py iniciar ut2-distribuido
     ```
 
-
+Cuando el lanzador indique que está listo, ejecuta la comprobación.
 
 === "Windows · PowerShell"
 

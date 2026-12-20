@@ -71,7 +71,7 @@ Sal de Bash. En el equipo cambia de perfil. El comprobador crea una ruta nueva, 
     python3 aula.py parar
     ```
 
-
+Con el escenario anterior detenido, inicia el nuevo perfil.
 
 === "Windows · PowerShell"
 
@@ -85,7 +85,7 @@ Sal de Bash. En el equipo cambia de perfil. El comprobador crea una ruta nueva, 
     python3 aula.py iniciar ut3-integridad
     ```
 
-
+Cuando el lanzador indique que está listo, ejecuta la comprobación.
 
 === "Windows · PowerShell"
 

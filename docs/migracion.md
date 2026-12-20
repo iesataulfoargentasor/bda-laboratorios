@@ -24,7 +24,7 @@ Si vienes de 3.5 con las variables `T` y `R`, completa primero la [restauración
     python3 aula.py parar
     ```
 
-
+Con el escenario anterior detenido, inicia el nuevo perfil.
 
 === "Windows · PowerShell"
 
