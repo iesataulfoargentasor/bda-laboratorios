@@ -1,0 +1,317 @@
+name: bda-laboratorios
+services:
+  namenode:
+    profiles:
+    - ut2-hadoop
+    - ut2-distribuido
+    - ut3-integridad
+    - ut3-migracion
+    hostname: namenode
+    image: apache/hadoop:3.4.1
+    command:
+    - hdfs
+    - namenode
+    env_file:
+    - config.env
+    ports:
+    - 127.0.0.1:9870:9870
+    volumes:
+    - nombre:/tmp/hadoop-root/dfs/name
+    - ./practicas:/practicas:ro
+    working_dir: /practicas
+  datanode:
+    profiles:
+    - ut2-hadoop
+    - ut2-distribuido
+    - ut3-integridad
+    - ut3-migracion
+    hostname: datanode
+    image: apache/hadoop:3.4.1
+    command:
+    - hdfs
+    - datanode
+    env_file:
+    - config.env
+    volumes:
+    - bloques:/tmp/hadoop-root/dfs/data
+  resourcemanager:
+    profiles:
+    - ut2-hadoop
+    - ut2-distribuido
+    - ut3-integridad
+    - ut3-migracion
+    hostname: resourcemanager
+    image: apache/hadoop:3.4.1
+    command:
+    - yarn
+    - resourcemanager
+    env_file:
+    - config.env
+    ports:
+    - 127.0.0.1:8088:8088
+  nodemanager:
+    profiles:
+    - ut2-hadoop
+    - ut2-distribuido
+    - ut3-integridad
+    - ut3-migracion
+    hostname: nodemanager
+    image: apache/hadoop:3.4.1
+    command:
+    - yarn
+    - nodemanager
+    env_file:
+    - config.env
+  nodemanager2:
+    profiles:
+    - ut2-distribuido
+    hostname: nodemanager2
+    image: apache/hadoop:3.4.1
+    command:
+    - yarn
+    - nodemanager
+    env_file:
+    - config.env
+  datanode2:
+    profiles:
+    - ut3-integridad
+    hostname: datanode2
+    image: apache/hadoop:3.4.1
+    command:
+    - hdfs
+    - datanode
+    env_file:
+    - config.env
+    volumes:
+    - bloques2:/tmp/hadoop-root/dfs/data
+  datanode3:
+    profiles:
+    - ut3-integridad
+    hostname: datanode3
+    image: apache/hadoop:3.4.1
+    command:
+    - hdfs
+    - datanode
+    env_file:
+    - config.env
+    volumes:
+    - bloques3:/tmp/hadoop-root/dfs/data
+  destino:
+    profiles:
+    - ut3-migracion
+    hostname: destino
+    image: apache/hadoop:3.4.1
+    command:
+    - hdfs
+    - namenode
+    env_file:
+    - destino.env
+    ports:
+    - 127.0.0.1:19870:9870
+    volumes:
+    - nombre_destino:/tmp/hadoop-root/dfs/name
+    - ./practicas:/practicas:ro
+    working_dir: /practicas
+  archivo:
+    profiles:
+    - ut3-migracion
+    hostname: archivo
+    image: apache/hadoop:3.4.1
+    command:
+    - hdfs
+    - datanode
+    env_file:
+    - destino.env
+    volumes:
+    - bloques_destino:/tmp/hadoop-root/dfs/data
+  mongo:
+    profiles:
+    - ut2-mongo
+    hostname: mongo
+    image: mongo:7.0
+    ports:
+    - 127.0.0.1:27017:27017
+    volumes:
+    - documentos:/data/db
+    - ./practicas:/practicas:ro
+  rs-laredo:
+    profiles:
+    - ut2-replicas
+    hostname: rs-laredo
+    image: mongo:7.0
+    command:
+    - mongod
+    - --replSet
+    - hotelrs
+    - --bind_ip_all
+    ports:
+    - 127.0.0.1:27217:27017
+    volumes:
+    - vol_laredo:/data/db
+    - ./practicas:/practicas:ro
+  rs-potes:
+    profiles:
+    - ut2-replicas
+    hostname: rs-potes
+    image: mongo:7.0
+    command:
+    - mongod
+    - --replSet
+    - hotelrs
+    - --bind_ip_all
+    ports:
+    - 127.0.0.1:27218:27017
+    volumes:
+    - vol_potes:/data/db
+    - ./practicas:/practicas:ro
+  rs-noja:
+    profiles:
+    - ut2-replicas
+    hostname: rs-noja
+    image: mongo:7.0
+    command:
+    - mongod
+    - --replSet
+    - hotelrs
+    - --bind_ip_all
+    ports:
+    - 127.0.0.1:27219:27017
+    volumes:
+    - vol_noja:/data/db
+    - ./practicas:/practicas:ro
+  recepcion:
+    profiles:
+    - ut2-sharding
+    hostname: recepcion
+    image: mongo:7.0
+    command:
+    - mongos
+    - --bind_ip_all
+    - --configdb
+    - cfgrs/cfg-santander:27017
+    ports:
+    - 127.0.0.1:27117:27017
+    volumes:
+    - ./practicas:/practicas:ro
+    depends_on:
+    - cfg-santander
+    - trasmiera-a
+    - liebana-a
+  cfg-santander:
+    profiles:
+    - ut2-sharding
+    hostname: cfg-santander
+    image: mongo:7.0
+    command:
+    - mongod
+    - --configsvr
+    - --port
+    - '27017'
+    - --replSet
+    - cfgrs
+    - --bind_ip_all
+    ports:
+    - 127.0.0.1:27118:27017
+    volumes:
+    - vol_cfg:/data/configdb
+    - ./practicas:/practicas:ro
+  trasmiera-a:
+    profiles:
+    - ut2-sharding
+    hostname: trasmiera-a
+    image: mongo:7.0
+    command:
+    - mongod
+    - --shardsvr
+    - --port
+    - '27017'
+    - --replSet
+    - trasmiera
+    - --bind_ip_all
+    ports:
+    - 127.0.0.1:27119:27017
+    volumes:
+    - vol_tr_a:/data/db
+    - ./practicas:/practicas:ro
+  trasmiera-b:
+    profiles:
+    - ut2-sharding
+    hostname: trasmiera-b
+    image: mongo:7.0
+    command:
+    - mongod
+    - --shardsvr
+    - --port
+    - '27017'
+    - --replSet
+    - trasmiera
+    - --bind_ip_all
+    ports:
+    - 127.0.0.1:27120:27017
+    volumes:
+    - vol_tr_b:/data/db
+    - ./practicas:/practicas:ro
+  liebana-a:
+    profiles:
+    - ut2-sharding
+    hostname: liebana-a
+    image: mongo:7.0
+    command:
+    - mongod
+    - --shardsvr
+    - --port
+    - '27017'
+    - --replSet
+    - liebana
+    - --bind_ip_all
+    ports:
+    - 127.0.0.1:27121:27017
+    volumes:
+    - vol_li_a:/data/db
+    - ./practicas:/practicas:ro
+  liebana-b:
+    profiles:
+    - ut2-sharding
+    hostname: liebana-b
+    image: mongo:7.0
+    command:
+    - mongod
+    - --shardsvr
+    - --port
+    - '27017'
+    - --replSet
+    - liebana
+    - --bind_ip_all
+    ports:
+    - 127.0.0.1:27122:27017
+    volumes:
+    - vol_li_b:/data/db
+    - ./practicas:/practicas:ro
+  cuaderno:
+    profiles:
+    - ut2-mongo
+    - ut2-replicas
+    hostname: cuaderno
+    build: .
+    ports:
+    - 127.0.0.1:18888:8888
+    volumes:
+    - ./practicas:/practicas:ro
+    - cuadernos:/home/alumno/trabajo
+volumes:
+  nombre: {}
+  bloques: {}
+  bloques2: {}
+  bloques3: {}
+  nombre_destino: {}
+  bloques_destino: {}
+  documentos: {}
+  vol_laredo: {}
+  vol_potes: {}
+  vol_noja: {}
+  vol_cfg: {}
+  vol_tr_a: {}
+  vol_tr_b: {}
+  vol_li_a: {}
+  vol_li_b: {}
+  cuadernos: {}
