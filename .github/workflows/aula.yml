@@ -1,0 +1,30 @@
+name: Prácticas del grupo hotelero
+on:
+  push:
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        perfil: [ut2-hadoop, ut2-distribuido, ut2-mongo, ut2-replicas, ut2-sharding, ut3-integridad, ut3-migracion]
+    env:
+      LAB: ${{ matrix.perfil }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Preparar entorno
+        run: python3 aula.py iniciar "$LAB"
+      - name: Contrastar resultados
+        run: python3 aula.py probar "$LAB"
+      - name: Diagnóstico
+        if: failure()
+        run: |
+          docker compose --profile "$LAB" ps -a
+          docker compose --profile "$LAB" logs --tail 20 | grep -vi token
