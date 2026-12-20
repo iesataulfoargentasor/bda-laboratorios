@@ -1,0 +1,514 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.350
+Imaginad que acabáis de entrar en clase.
+
+2
+00:00:03.238 --> 00:00:05.412
+Tenéis delante los apuntes, la página
+
+3
+00:00:05.425 --> 00:00:06.962
+de los laboratorios y Docker.
+
+4
+00:00:07.838 --> 00:00:09.925
+Y ahora, ¿por dónde empezamos?
+
+5
+00:00:10.838 --> 00:00:13.400
+Hoy vamos a preparar juntos la primera
+sesión.
+
+6
+00:00:14.262 --> 00:00:17.138
+Al terminar, tendréis que poder explicar de
+dónde
+
+7
+00:00:17.150 --> 00:00:18.925
+salen las doce noches de Laredo y
+
+8
+00:00:18.938 --> 00:00:21.500
+dejar el equipo preparado para la próxima
+clase.
+
+9
+00:00:21.712 --> 00:00:23.350
+Empecemos por situarnos.
+
+10
+00:00:24.238 --> 00:00:26.800
+En los apuntes encontraréis la explicación.
+
+11
+00:00:27.675 --> 00:00:30.338
+En esta página tenéis los pasos de la
+práctica.
+
+12
+00:00:31.225 --> 00:00:32.838
+Y en vuestro ordenador vamos a
+
+13
+00:00:32.850 --> 00:00:35.550
+descargar una sola carpeta, la del
+laboratorio.
+
+14
+00:00:36.412 --> 00:00:39.525
+Dentro encontraréis el programa que organiza
+el arranque y
+
+15
+00:00:39.538 --> 00:00:42.150
+los datos del grupo hotelero que vamos a
+utilizar.
+
+16
+00:00:43.025 --> 00:00:45.138
+Si estáis en Windows, abrid Docker
+
+17
+00:00:45.150 --> 00:00:46.938
+Desktop y esperad a que arranque.
+
+18
+00:00:47.812 --> 00:00:49.450
+Después abrid PowerShell.
+
+19
+00:00:50.325 --> 00:00:52.738
+Si utilizáis Ubuntu, abrid una terminal
+
+20
+00:00:52.750 --> 00:00:54.350
+con acceso al motor de Docker.
+
+21
+00:00:55.238 --> 00:00:58.038
+En la página tenéis una pestaña para cada
+sistema.
+
+22
+00:00:58.900 --> 00:01:00.762
+Elegid la vuestra y ejecutad las
+
+23
+00:01:00.775 --> 00:01:02.800
+cuatro órdenes, una detrás de otra.
+
+24
+00:01:03.662 --> 00:01:06.200
+Deteneos un momento en la respuesta de
+Docker.
+
+25
+00:01:07.088 --> 00:01:08.612
+¿Veis la parte del cliente
+
+26
+00:01:08.625 --> 00:01:09.925
+y también la del servidor?
+
+27
+00:01:10.800 --> 00:01:13.012
+Si solo aparece el cliente y después un
+
+28
+00:01:13.025 --> 00:01:16.025
+error, todavía no tenemos comunicación con
+el motor.
+
+29
+00:01:16.900 --> 00:01:18.388
+Comprobad que está en marcha y
+
+30
+00:01:18.400 --> 00:01:20.212
+revisad la ayuda antes de seguir.
+
+31
+00:01:21.088 --> 00:01:24.312
+Volver a descargar el proyecto no arreglaría
+ese problema.
+
+32
+00:01:25.188 --> 00:01:27.150
+Vamos a descargar el laboratorio.
+
+33
+00:01:28.012 --> 00:01:30.375
+Elegid una carpeta donde guardéis vuestros
+
+34
+00:01:30.388 --> 00:01:32.575
+trabajos y ejecutad la primera orden.
+
+35
+00:01:33.450 --> 00:01:36.588
+Cuando termine, la segunda os lleva dentro
+del proyecto.
+
+36
+00:01:37.450 --> 00:01:39.862
+Esto solo hace falta hacerlo la primera vez.
+
+37
+00:01:40.738 --> 00:01:43.438
+Si mañana volvéis al aula, bastará con abrir
+
+38
+00:01:43.450 --> 00:01:46.012
+la terminal en la carpeta que acabáis de
+descargar.
+
+39
+00:01:46.888 --> 00:01:49.300
+¿Cómo sabemos si estamos en el sitio
+correcto?
+
+40
+00:01:50.175 --> 00:01:51.988
+Mostrad el contenido de la carpeta
+
+41
+00:01:52.000 --> 00:01:53.650
+y buscad estos tres nombres.
+
+42
+00:01:54.525 --> 00:01:56.400
+El programa de aula, el fichero
+
+43
+00:01:56.412 --> 00:01:58.775
+de configuración y la carpeta de prácticas.
+
+44
+00:01:59.638 --> 00:02:01.388
+Si lo que veis es la propia carpeta
+
+45
+00:02:01.400 --> 00:02:04.350
+del laboratorio, todavía estáis un nivel por
+encima.
+
+46
+00:02:05.212 --> 00:02:07.050
+Entrad en ella y volved a mirar.
+
+47
+00:02:07.912 --> 00:02:10.250
+Ahora ejecutad la orden de validación.
+
+48
+00:02:11.112 --> 00:02:13.050
+Tendréis delante siete perfiles.
+
+49
+00:02:13.912 --> 00:02:15.712
+Cada uno reúne los servicios que
+
+50
+00:02:15.725 --> 00:02:17.675
+hacen falta para un tipo de práctica.
+
+51
+00:02:18.550 --> 00:02:19.888
+Fijaos en el primero.
+
+52
+00:02:20.750 --> 00:02:23.000
+Ahí aparecen cuatro servicios de Hadoop.
+
+53
+00:02:23.862 --> 00:02:26.350
+¿Significa eso que ya se están ejecutando?
+
+54
+00:02:27.225 --> 00:02:28.138
+Todavía no.
+
+55
+00:02:29.000 --> 00:02:31.575
+Hasta aquí solo hemos leído la
+configuración.
+
+56
+00:02:32.438 --> 00:02:34.600
+Para esta primera sesión vamos a elegir el
+
+57
+00:02:34.612 --> 00:02:36.362
+perfil de Hadoop de la unidad dos.
+
+58
+00:02:37.225 --> 00:02:39.088
+Escribid la orden de inicio.
+
+59
+00:02:39.962 --> 00:02:41.725
+La primera vez puede tardar un poco
+
+60
+00:02:41.738 --> 00:02:44.075
+porque Docker tiene que descargar las
+imágenes.
+
+61
+00:02:44.962 --> 00:02:47.075
+Mientras aparezcan mensajes de espera,
+
+62
+00:02:47.225 --> 00:02:48.738
+dejad que el programa termine.
+
+63
+00:02:49.625 --> 00:02:51.238
+Buscad la palabra listo antes
+
+64
+00:02:51.250 --> 00:02:52.662
+de pasar a la comprobación.
+
+65
+00:02:53.538 --> 00:02:56.250
+A partir de aquí tenemos dos preguntas
+diferentes.
+
+66
+00:02:57.112 --> 00:02:58.825
+¿Qué servicios están en marcha?
+
+67
+00:02:59.688 --> 00:03:02.138
+Eso lo consultamos con la orden de estado.
+
+68
+00:03:03.012 --> 00:03:04.750
+Y la que más nos interesa, ¿es
+
+69
+00:03:04.762 --> 00:03:07.262
+capaz el laboratorio de procesar las
+reservas?
+
+70
+00:03:08.125 --> 00:03:10.875
+Para averiguarlo, ejecutad la prueba con el
+mismo
+
+71
+00:03:10.888 --> 00:03:13.250
+nombre de perfil que utilizasteis al
+arrancar.
+
+72
+00:03:14.138 --> 00:03:17.475
+Os enseño el resultado de una ejecución del
+laboratorio.
+
+73
+00:03:18.338 --> 00:03:20.675
+Tenemos veinte registros de cinco hoteles
+
+74
+00:03:20.688 --> 00:03:23.000
+y, en total, sesenta y dos noches.
+
+75
+00:03:23.875 --> 00:03:25.850
+Antes de seguir, buscad Laredo.
+
+76
+00:03:26.725 --> 00:03:28.238
+¿Qué significa ese doce?
+
+77
+00:03:29.100 --> 00:03:31.225
+¿Son doce reservas o doce noches?
+
+78
+00:03:32.088 --> 00:03:33.550
+Vamos a comprobarlo con los
+
+79
+00:03:33.562 --> 00:03:35.238
+datos que acabamos de descargar.
+
+80
+00:03:36.162 --> 00:03:37.962
+Abrid el fichero de reservas con
+
+81
+00:03:37.975 --> 00:03:40.375
+un editor de texto, sin guardar cambios.
+
+82
+00:03:41.288 --> 00:03:44.188
+Si buscáis Laredo, encontraréis cinco filas.
+
+83
+00:03:45.050 --> 00:03:47.050
+Ahora sumad la columna de noches.
+
+84
+00:03:47.912 --> 00:03:50.225
+Tres, dos, una, cuatro y dos.
+
+85
+00:03:51.138 --> 00:03:52.812
+Ahí están las doce noches.
+
+86
+00:03:53.675 --> 00:03:55.488
+Ya tenemos una forma de explicar
+
+87
+00:03:55.500 --> 00:03:57.650
+el resultado que ha mostrado la terminal.
+
+88
+00:03:58.525 --> 00:04:01.025
+Antes de continuar, una duda muy habitual.
+
+89
+00:04:01.888 --> 00:04:03.488
+¿Dónde escribo cada orden?
+
+90
+00:04:04.350 --> 00:04:05.850
+Las del programa de aula van
+
+91
+00:04:05.862 --> 00:04:07.488
+en la terminal de vuestro equipo.
+
+92
+00:04:08.338 --> 00:04:10.425
+Otras prácticas os pedirán entrar en una
+
+93
+00:04:10.438 --> 00:04:13.125
+consola dentro de Docker, abrir la consola
+de
+
+94
+00:04:13.138 --> 00:04:15.388
+Mongo o ejecutar celdas en un cuaderno.
+
+95
+00:04:16.262 --> 00:04:17.762
+Para esta primera prueba basta
+
+96
+00:04:17.775 --> 00:04:19.112
+con la terminal del equipo.
+
+97
+00:04:19.988 --> 00:04:22.838
+Guardad ahora una evidencia que os sirva
+mañana.
+
+98
+00:04:23.712 --> 00:04:26.088
+Anotad la hora, el perfil, qué fichero
+
+99
+00:04:26.100 --> 00:04:28.538
+habéis utilizado y qué orden habéis
+ejecutado.
+
+100
+00:04:29.412 --> 00:04:30.838
+Copiad la ruta que sale en
+
+101
+00:04:30.850 --> 00:04:33.425
+vuestra terminal, porque cambia en cada
+prueba.
+
+102
+00:04:34.300 --> 00:04:36.700
+Y añadid una frase explicando qué acabáis de
+
+103
+00:04:36.712 --> 00:04:39.012
+comprobar con las cinco reservas de Laredo.
+
+104
+00:04:39.988 --> 00:04:42.300
+¿Y si la prueba se detiene antes de
+terminar?
+
+105
+00:04:43.163 --> 00:04:45.138
+Guardad el primer mensaje de error.
+
+106
+00:04:46.000 --> 00:04:47.438
+Consultad el estado y las
+
+107
+00:04:47.450 --> 00:04:49.263
+últimas líneas de los registros.
+
+108
+00:04:50.138 --> 00:04:52.863
+Así podremos localizar el servicio que ha
+fallado.
+
+109
+00:04:53.738 --> 00:04:55.000
+Si el problema es que ya
+
+110
+00:04:55.013 --> 00:04:57.626
+teníais otro perfil activo, guardad el
+trabajo
+
+111
+00:04:57.638 --> 00:04:59.413
+de esa sesión antes de pararlo.
+
+112
+00:05:00.288 --> 00:05:01.913
+No borréis los volúmenes.
+
+113
+00:05:02.800 --> 00:05:04.963
+Para terminar, copiad a vuestro equipo
+
+114
+00:05:04.976 --> 00:05:07.263
+los resultados temporales que necesitéis.
+
+115
+00:05:08.138 --> 00:05:10.963
+Salid de las consolas internas si las habéis
+abierto
+
+116
+00:05:10.976 --> 00:05:13.550
+y parad el laboratorio desde la terminal del
+equipo.
+
+117
+00:05:14.450 --> 00:05:16.176
+Los volúmenes se conservan.
+
+118
+00:05:17.038 --> 00:05:20.826
+Y la próxima vez, acordaos, abrid la
+carpeta, consultad
+
+119
+00:05:20.838 --> 00:05:23.463
+qué perfil pide la práctica y arrancad solo
+ese.
+
+120
+00:05:24.338 --> 00:05:26.463
+Ya podéis empezar con la unidad dos.

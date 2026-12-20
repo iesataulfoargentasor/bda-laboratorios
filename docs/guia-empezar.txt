@@ -1,0 +1,49 @@
+BDA · TU PRIMERA SESIÓN DE LABORATORIO
+BDA · IES Ataúlfo Argenta
+Reservas ficticias. Ejecución: https://github.com/iesataulfoargentasor/bda-laboratorios/actions/runs/50615728346/job/156181966453
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/empezar/
+
+00:00:00 · Tu primera sesión de laboratorio
+Imaginad que acabáis de entrar en clase. Tenéis delante los apuntes, la página de los laboratorios y Docker. Y ahora, ¿por dónde empezamos? Hoy vamos a preparar juntos la primera sesión. Al terminar, tendréis que poder explicar de dónde salen las doce noches de Laredo y dejar el equipo preparado para la próxima clase.
+
+00:00:21 · ¿Qué necesito descargar?
+Empecemos por situarnos. En los apuntes encontraréis la explicación. En esta página tenéis los pasos de la práctica. Y en vuestro ordenador vamos a descargar una sola carpeta, la del laboratorio. Dentro encontraréis el programa que organiza el arranque y los datos del grupo hotelero que vamos a utilizar.
+
+00:00:42 · Comprobad el equipo
+Si estáis en Windows, abrid Docker Desktop y esperad a que arranque. Después abrid PowerShell. Si utilizáis Ubuntu, abrid una terminal con acceso al motor de Docker. En la página tenéis una pestaña para cada sistema. Elegid la vuestra y ejecutad las cuatro órdenes, una detrás de otra.
+
+00:01:03 · ¿Responde el motor de Docker?
+Deteneos un momento en la respuesta de Docker. ¿Veis la parte del cliente y también la del servidor? Si solo aparece el cliente y después un error, todavía no tenemos comunicación con el motor. Comprobad que está en marcha y revisad la ayuda antes de seguir. Volver a descargar el proyecto no arreglaría ese problema.
+
+00:01:24 · Descargad el proyecto una vez
+Vamos a descargar el laboratorio. Elegid una carpeta donde guardéis vuestros trabajos y ejecutad la primera orden. Cuando termine, la segunda os lleva dentro del proyecto. Esto solo hace falta hacerlo la primera vez. Si mañana volvéis al aula, bastará con abrir la terminal en la carpeta que acabáis de descargar.
+
+00:01:46 · ¿Estoy en la carpeta correcta?
+¿Cómo sabemos si estamos en el sitio correcto? Mostrad el contenido de la carpeta y buscad estos tres nombres. El programa de aula, el fichero de configuración y la carpeta de prácticas. Si lo que veis es la propia carpeta del laboratorio, todavía estáis un nivel por encima. Entrad en ella y volved a mirar.
+
+00:02:07 · Validar · ¿Qué escenarios existen?
+Ahora ejecutad la orden de validación. Tendréis delante siete perfiles. Cada uno reúne los servicios que hacen falta para un tipo de práctica. Fijaos en el primero. Ahí aparecen cuatro servicios de Hadoop. ¿Significa eso que ya se están ejecutando? Todavía no. Hasta aquí solo hemos leído la configuración.
+
+00:02:32 · Iniciar · Un solo perfil
+Para esta primera sesión vamos a elegir el perfil de Hadoop de la unidad dos. Escribid la orden de inicio. La primera vez puede tardar un poco porque Docker tiene que descargar las imágenes. Mientras aparezcan mensajes de espera, dejad que el programa termine. Buscad la palabra listo antes de pasar a la comprobación.
+
+00:02:53 · Estado y prueba · Dos preguntas
+A partir de aquí tenemos dos preguntas diferentes. ¿Qué servicios están en marcha? Eso lo consultamos con la orden de estado. Y la que más nos interesa, ¿es capaz el laboratorio de procesar las reservas? Para averiguarlo, ejecutad la prueba con el mismo nombre de perfil que utilizasteis al arrancar.
+
+00:03:13 · ¿Qué significa el 12 de Laredo?
+Os enseño el resultado de una ejecución del laboratorio. Tenemos veinte registros de cinco hoteles y, en total, sesenta y dos noches. Antes de seguir, buscad Laredo. ¿Qué significa ese doce? ¿Son doce reservas o doce noches? Vamos a comprobarlo con los datos que acabamos de descargar.
+
+00:03:35 · Cinco reservas, doce noches
+Abrid el fichero de reservas con un editor de texto, sin guardar cambios. Si buscáis Laredo, encontraréis cinco filas. Ahora sumad la columna de noches. Tres, dos, una, cuatro y dos. Ahí están las doce noches. Ya tenemos una forma de explicar el resultado que ha mostrado la terminal.
+
+00:03:58 · ¿Dónde escribo cada orden?
+Antes de continuar, una duda muy habitual. ¿Dónde escribo cada orden? Las del programa de aula van en la terminal de vuestro equipo. Otras prácticas os pedirán entrar en una consola dentro de Docker, abrir la consola de Mongo o ejecutar celdas en un cuaderno. Para esta primera prueba basta con la terminal del equipo.
+
+00:04:19 · Guardad una evidencia útil
+Guardad ahora una evidencia que os sirva mañana. Anotad la hora, el perfil, qué fichero habéis utilizado y qué orden habéis ejecutado. Copiad la ruta que sale en vuestra terminal, porque cambia en cada prueba. Y añadid una frase explicando qué acabáis de comprobar con las cinco reservas de Laredo.
+
+00:04:39 · Si algo falla, ¿por dónde empiezo?
+¿Y si la prueba se detiene antes de terminar? Guardad el primer mensaje de error. Consultad el estado y las últimas líneas de los registros. Así podremos localizar el servicio que ha fallado. Si el problema es que ya teníais otro perfil activo, guardad el trabajo de esa sesión antes de pararlo. No borréis los volúmenes.
+
+00:05:02 · Parar · Dejad el equipo preparado
+Para terminar, copiad a vuestro equipo los resultados temporales que necesitéis. Salid de las consolas internas si las habéis abierto y parad el laboratorio desde la terminal del equipo. Los volúmenes se conservan. Y la próxima vez, acordaos, abrid la carpeta, consultad qué perfil pide la práctica y arrancad solo ese. Ya podéis empezar con la unidad dos.
