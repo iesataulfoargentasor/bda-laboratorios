@@ -1,0 +1,52 @@
+UT2 · PRÁCTICA INTEGRADORA · EL CIERRE DE LAS 8:00
+BDA · IES Ataúlfo Argenta
+Ejemplos ficticios.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/cierre/
+
+00:00:00 · ¿Publicamos el cierre de las ocho?
+Son las once de la noche. Finanzas acaba de cerrar el día y mañana, a las ocho, gerencia espera el informe de los cuatro hoteles. Pero, diez minutos después del cierre, llama una familia para modificar su reserva en Laredo. ¿Dónde guardaríais ese cambio? ¿Tendríais que rehacer el informe que acabáis de empezar?
+
+00:00:21 · Dos usos, dos almacenes
+Pensad en lo que necesita cada equipo. Finanzas quiere recorrer el histórico tal y como estaba a las once. Recepción necesita encontrar una reserva concreta y cambiarla en ese momento. Por eso separamos los dos usos. Atendemos la llamada en el sistema de recepción y conservamos intacta la entrada del cierre.
+
+00:00:42 · Empezad con tres mil reservas
+Antes de trabajar con millones de registros, vamos a ensayar con tres mil reservas. Abrid la terminal en la carpeta del laboratorio y copiad la orden de vuestro sistema. Al terminar, entrad en la carpeta del ensayo. Encontraréis cuatro ficheros. Abrid los de reservas y cobros y mirad juntos los primeros registros.
+
+00:01:04 · ¿Cuánto se cobró en Santander?
+Fijaos en la primera reserva de Santander. Su importe es de mil cuarenta y ocho euros con cincuenta céntimos. Ahora buscad el mismo identificador en el fichero de cobros. Aparecen setecientos doce euros con ochenta. Si gerencia pregunta cuánto hemos cobrado, ¿qué cifra llevaríais al panel? Exacto. La segunda.
+
+00:01:28 · ¿Por qué falta la reserva número 3?
+Seguid bajando por los dos ficheros. La reserva número tres, de Laredo, está cancelada. No tiene una fila de cobro. Y aquí viene la trampa. El cobro número tres corresponde a la reserva cuatro. Si emparejamos las filas por su posición, asignaremos el dinero al hotel equivocado. Por eso utilizamos el identificador de la reserva.
+
+00:01:53 · Cuatro preguntas para el panel
+Ya podemos definir las cuatro preguntas del cierre. Para las noches, sumamos solo las estancias confirmadas. Para los ingresos, cruzamos las reservas con los cobros y sumamos lo cobrado. Las cancelaciones las contamos por canal, directamente en las reservas. Y, en los sensores, contamos lecturas. Una lectura de veinticuatro grados cuenta como una observación.
+
+00:02:18 · Generad el lote de evaluación
+Cuando el ensayo funcione, pasad al perfil de aula. Esta vez son tres millones de reservas. Comprobad antes el espacio disponible, porque los ficheros de entrada ocupan algo más de un gigabyte y todavía faltan las copias y los resultados. Si ya generasteis el lote en la plantilla de entrega, aprovechadlo. No hace falta generarlo dos veces.
+
+00:02:42 · Ahora verificad la entrada
+Fijaos bien en este paso. La primera orden crea los archivos. La segunda los vuelve a leer y compara los resultados con la referencia publicada. Si intentáis comprobar antes de generar, faltarán los ficheros. Y, aunque esta prueba salga bien, todavía hay que demostrar que vuestro programa calcula correctamente los cuatro indicadores.
+
+00:03:05 · ¿Podemos comparar los tiempos?
+Empezad con un cálculo local que os sirva de referencia. Después, ejecutad el cierre repartido y comparad cada hotel y cada canal. Recuperad una de esas preguntas y resolvedla también con un segundo motor. ¿Qué ocurriría si el trabajo terminase antes, pero faltasen las cancelaciones de la web? Ese tiempo no serviría para comparar dos cierres equivalentes.
+
+00:03:29 · Un trabajador frente a dos
+Para comparar uno y dos trabajadores, haced un calentamiento con cada configuración y medid después tres trabajos. Ordenad los tres tiempos y quedaos con el del medio. Buscad además dónde se ejecutaron las tareas. Si al añadir un trabajador tardáis más, conservad el resultado y explicad qué pudo influir.
+
+00:03:49 · Dos fallos, dos preguntas distintas
+Volvamos a la familia de Laredo. Imaginad que hemos anotado su nueva hora de llegada. Si falla un miembro de recepción, ¿podemos recuperar ese cambio? Y, si falla un nodo del histórico, ¿podemos seguir leyendo los ficheros? Son dos ensayos distintos. Comprobad primero las copias, detened un solo miembro y recuperadlo antes de pasar al siguiente ensayo.
+
+00:04:14 · ¿Qué aporta el nuevo módulo?
+Ahora gerencia quiere que el sistema pueda crecer. Elegid qué módulo añadiríais en vuestro diseño. Si añadís almacenamiento, enseñad dónde quedan los datos. Si añadís un trabajador, mostrad qué tareas ha realizado. Repetid la misma pregunta de negocio antes y después. ¿Ha cambiado el reparto? ¿Se conserva el resultado?
+
+00:04:39 · Una pregunta que llegó después
+Una semana después nos piden algo que no aparecía en el panel. ¿Cuánto se cobró por las reservas web de Laredo realizadas en julio? Antes de programar, decidid qué fecha vais a utilizar. Aquí nos preguntan cuándo se hizo la reserva. Aprovechad el histórico que ya tenéis y contrastad el resultado con un cálculo independiente.
+
+00:05:00 · ¿Qué pasa si el error se copia?
+Y si alguien borra una reserva por equivocación, ¿basta con tener una réplica? Pensad que el borrado también puede copiarse. Para volver al estado anterior necesitamos poder restaurar una versión guardada. Utilizad datos de prueba y explicad con precisión qué habéis conseguido recuperar y qué parte queda pendiente de probar.
+
+00:05:20 · ¿Cómo se demuestra cada bloque?
+En cada bloque, contad primero qué esperabais. Después, enseñad qué ejecutasteis, guardad la salida y explicad qué demuestra. Por ejemplo, recuperad la reserva de Santander. ¿Qué fila utilizaríais para demostrar que el dinero cobrado es distinto del precio de la reserva? Esa explicación es la que da sentido a la captura.
+
+00:05:42 · Preparad la entrega en Moodle
+Por último, dejad los ficheros grandes en vuestro equipo. Subid al repositorio el diseño, los programas, los avances y las evidencias. Indicad también las ayudas que habéis utilizado. Comprobad en el navegador que la versión está publicada y entregad en Moodle el enlace y el identificador completo de esa versión. Y ahora sí, ¿qué pruebas enseñaríais a gerencia para autorizar el cierre de las ocho?
