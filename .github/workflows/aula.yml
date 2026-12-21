@@ -31,6 +31,20 @@ jobs:
               test -r "$f"
               jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=300 --output-dir=/tmp "$f"
             done'
+      - name: Verificar la ampliación de rendimiento con 3.000 opiniones
+        run: |
+          docker compose --profile ut2-vectorial exec -T vectores python - <<'PY'
+          from motor_vectorial import Laboratorio
+          grande = Laboratorio("escala")
+          informe = grande.preparar(3000)
+          assert len(informe["indexados"]) == 3000
+          assert not any(grande.auditar().values())
+          print("Segundos de sincronización", informe["segundos"])
+          for lab, cantidad in [(Laboratorio(), 24), (grande, 3000)]:
+              medidas = lab.medir()
+              print(lab.nombre, medidas)
+              assert medidas["puntos"] == cantidad and len(medidas["ms"]) == 5
+          PY
   comprobar:
     runs-on: ubuntu-latest
     timeout-minutes: 18
