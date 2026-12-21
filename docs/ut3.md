@@ -72,6 +72,14 @@ En **5 minutos y 49 segundos** seguirás una reserva desde el CSV hasta el panel
 
     [:material-arrow-right: Abrir práctica](migracion.md)
 
+-   **3.7 · Integridad vectorial · Opcional**
+
+    ---
+
+    Una opinión cambia en MongoDB. ¿Cómo detectas y corriges una versión antigua en Qdrant sin perder el vínculo con el original?
+
+    [:material-arrow-right: Abrir práctica](integridad-vectorial.md)
+
 -   **Taller · Comparar Docker y AWS EMR**
 
     ---

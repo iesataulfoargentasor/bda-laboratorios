@@ -1,0 +1,309 @@
+1
+00:00:00,100 --> 00:00:02,338
+A primera hora, la responsable de
+
+2
+00:00:02,350 --> 00:00:04,462
+calidad de Laredo nos pide las opiniones
+
+3
+00:00:04,475 --> 00:00:06,738
+de quienes tuvieron problemas para
+descansar.
+
+4
+00:00:07,600 --> 00:00:10,350
+En pantalla tenéis dos mensajes del
+ejercicio.
+
+5
+00:00:11,238 --> 00:00:14,675
+Si solo buscáis la palabra descansar, ¿cuál
+encontraríais?
+
+6
+00:00:15,550 --> 00:00:17,288
+Y, sobre todo, ¿cuál de los dos
+
+7
+00:00:17,300 --> 00:00:19,425
+le interesa a la responsable de calidad?
+
+8
+00:00:20,300 --> 00:00:21,738
+Ahí está la dificultad.
+
+9
+00:00:22,612 --> 00:00:24,388
+La opinión que dice que durmieron de
+
+10
+00:00:24,400 --> 00:00:27,088
+maravilla contiene justo la palabra que
+buscábamos.
+
+11
+00:00:28,000 --> 00:00:29,812
+En cambio, la que nos interesa
+
+12
+00:00:29,825 --> 00:00:30,988
+habla de no pegar ojo.
+
+13
+00:00:31,850 --> 00:00:33,725
+Hoy vamos a preparar las opiniones
+
+14
+00:00:33,738 --> 00:00:36,325
+para poder buscarlas también por su
+significado.
+
+15
+00:00:37,200 --> 00:00:38,950
+Para empezar, abrid la terminal
+
+16
+00:00:38,962 --> 00:00:40,538
+en la carpeta del laboratorio.
+
+17
+00:00:41,412 --> 00:00:43,312
+Si venís de otro perfil, guardad
+
+18
+00:00:43,325 --> 00:00:45,125
+antes vuestro trabajo y paradlo.
+
+19
+00:00:46,000 --> 00:00:49,488
+Después, iniciad el perfil vectorial y
+ejecutad la prueba.
+
+20
+00:00:50,362 --> 00:00:52,238
+En el primer arranque, la descarga
+
+21
+00:00:52,250 --> 00:00:53,962
+del modelo puede llevar un rato.
+
+22
+00:00:54,838 --> 00:00:56,188
+Esperad a que termine.
+
+23
+00:00:57,088 --> 00:00:58,325
+Vamos al cuaderno.
+
+24
+00:00:59,288 --> 00:01:01,625
+Ejecutad esta orden desde vuestro equipo
+
+25
+00:01:01,638 --> 00:01:03,750
+y abrid la dirección que aparece debajo.
+
+26
+00:01:04,612 --> 00:01:05,912
+Si os pide el código de
+
+27
+00:01:05,925 --> 00:01:07,812
+acceso, copiadlo de la terminal.
+
+28
+00:01:08,688 --> 00:01:10,725
+Evitad que aparezca en las capturas.
+
+29
+00:01:11,588 --> 00:01:13,525
+Abrid el cuaderno de esta práctica
+
+30
+00:01:13,538 --> 00:01:15,012
+y avanzad celda a celda.
+
+31
+00:01:15,888 --> 00:01:18,475
+La primera parada es la colección de
+opiniones.
+
+32
+00:01:19,362 --> 00:01:22,962
+Trabajaremos con veinticuatro reseñas
+ficticias de seis hoteles.
+
+33
+00:01:23,825 --> 00:01:25,388
+Buscad la primera de Laredo.
+
+34
+00:01:26,262 --> 00:01:27,975
+Su identificador es el uno.
+
+35
+00:01:28,850 --> 00:01:32,338
+Nos interesa conservarlo porque, al
+terminar, queremos ser
+
+36
+00:01:32,350 --> 00:01:34,375
+capaces de volver desde el resultado de
+
+37
+00:01:34,388 --> 00:01:36,838
+una búsqueda hasta el documento que lo
+originó.
+
+38
+00:01:37,700 --> 00:01:40,225
+Ahora seleccionad el texto de esa opinión.
+
+39
+00:01:41,088 --> 00:01:42,862
+Un modelo de lenguaje lo convierte
+
+40
+00:01:42,875 --> 00:01:44,188
+en una lista de números.
+
+41
+00:01:45,088 --> 00:01:47,462
+A esa representación la llamamos embedding.
+
+42
+00:01:48,338 --> 00:01:50,625
+En nuestro ejemplo, cada texto produce
+
+43
+00:01:50,638 --> 00:01:52,650
+trescientos ochenta y cuatro valores.
+
+44
+00:01:53,512 --> 00:01:56,075
+Comprobad la longitud del vector antes de
+seguir.
+
+45
+00:01:56,938 --> 00:01:58,238
+¿Por qué tantos números?
+
+46
+00:01:59,112 --> 00:02:01,800
+Pensad en dos flechas dibujadas sobre un
+papel.
+
+47
+00:02:02,675 --> 00:02:05,462
+Si apuntan en una dirección parecida, el
+coseno
+
+48
+00:02:05,475 --> 00:02:07,612
+del ángulo que forman se acerca a uno.
+
+49
+00:02:08,500 --> 00:02:11,575
+Aquí hacemos esa comparación en muchas más
+dimensiones.
+
+50
+00:02:12,450 --> 00:02:14,850
+Y recordad, dos opiniones pueden tratar
+
+51
+00:02:14,862 --> 00:02:17,562
+el mismo tema y expresar valoraciones
+opuestas.
+
+52
+00:02:18,425 --> 00:02:20,175
+¿Dónde guardamos el resultado?
+
+53
+00:02:21,038 --> 00:02:23,425
+En la base de datos vectorial de la
+práctica.
+
+54
+00:02:24,300 --> 00:02:26,825
+Fijaos en los tres componentes de cada
+punto.
+
+55
+00:02:27,700 --> 00:02:31,112
+El identificador enlaza con la opinión, el
+vector permite
+
+56
+00:02:31,125 --> 00:02:34,375
+comparar significados y los datos asociados
+nos permitirán
+
+57
+00:02:34,388 --> 00:02:37,750
+limitar la búsqueda, por ejemplo, al hotel
+de Laredo.
+
+58
+00:02:38,612 --> 00:02:40,538
+Antes de darlo por bueno, comparad
+
+59
+00:02:40,550 --> 00:02:42,938
+los identificadores de las dos colecciones.
+
+60
+00:02:43,800 --> 00:02:46,188
+¿Bastaría con contar veinticuatro puntos?
+
+61
+00:02:47,050 --> 00:02:48,638
+Imaginad que falta el uno y,
+
+62
+00:02:48,738 --> 00:02:51,088
+por error, hemos incluido el veinticinco.
+
+63
+00:02:51,950 --> 00:02:53,762
+El total seguiría cuadrando.
+
+64
+00:02:54,625 --> 00:02:56,488
+Buscad también el texto original y
+
+65
+00:02:56,500 --> 00:02:58,225
+comprobad a qué hotel pertenece.
+
+66
+00:02:59,088 --> 00:03:01,400
+Guardad el identificador de la opinión, el
+
+67
+00:03:01,412 --> 00:03:03,975
+modelo utilizado, la dimensión del vector
+
+68
+00:03:03,988 --> 00:03:05,875
+y la comprobación que acabáis de hacer.
+
+69
+00:03:06,738 --> 00:03:09,300
+Y ahora pensad en una pregunta para el
+buscador.
+
+70
+00:03:10,162 --> 00:03:12,175
+¿Encontrará la queja de Laredo aunque el
+
+71
+00:03:12,188 --> 00:03:14,875
+cliente nunca haya escrito la palabra
+descansar?
+
+72
+00:03:15,738 --> 00:03:18,038
+Lo comprobaremos en la siguiente práctica.

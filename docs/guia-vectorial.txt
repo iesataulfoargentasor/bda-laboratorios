@@ -1,0 +1,34 @@
+UT2 · 2.10 Y 2.11 · EMBEDDINGS Y QDRANT
+BDA · IES Ataúlfo Argenta
+Opiniones ficticias del grupo hotelero de Cantabria.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/vectorial/
+
+00:00:00 · ¿Quién no pudo descansar en Laredo?
+A primera hora, la responsable de calidad de Laredo nos pide las opiniones de quienes tuvieron problemas para descansar. En pantalla tenéis dos mensajes del ejercicio. Si solo buscáis la palabra descansar, ¿cuál encontraríais? Y, sobre todo, ¿cuál de los dos le interesa a la responsable de calidad?
+
+00:00:19 · La palabra y la intención
+Ahí está la dificultad. La opinión que dice que durmieron de maravilla contiene justo la palabra que buscábamos. En cambio, la que nos interesa habla de no pegar ojo. Hoy vamos a preparar las opiniones para poder buscarlas también por su significado.
+
+00:00:36 · Preparad el perfil vectorial
+Para empezar, abrid la terminal en la carpeta del laboratorio. Si venís de otro perfil, guardad antes vuestro trabajo y paradlo. Después, iniciad el perfil vectorial y ejecutad la prueba. En el primer arranque, la descarga del modelo puede llevar un rato. Esperad a que termine.
+
+00:00:56 · Abrid el cuaderno en JupyterLab
+Vamos al cuaderno. Ejecutad esta orden desde vuestro equipo y abrid la dirección que aparece debajo. Si os pide el código de acceso, copiadlo de la terminal. Evitad que aparezca en las capturas. Abrid el cuaderno de esta práctica y avanzad celda a celda.
+
+00:01:15 · Seguid la opinión número 1
+La primera parada es la colección de opiniones. Trabajaremos con veinticuatro reseñas ficticias de seis hoteles. Buscad la primera de Laredo. Su identificador es el uno. Nos interesa conservarlo porque, al terminar, queremos ser capaces de volver desde el resultado de una búsqueda hasta el documento que lo originó.
+
+00:01:37 · Del texto al embedding
+Ahora seleccionad el texto de esa opinión. Un modelo de lenguaje lo convierte en una lista de números. A esa representación la llamamos embedding. En nuestro ejemplo, cada texto produce trescientos ochenta y cuatro valores. Comprobad la longitud del vector antes de seguir.
+
+00:01:56 · ¿Cómo comparamos dos vectores?
+¿Por qué tantos números? Pensad en dos flechas dibujadas sobre un papel. Si apuntan en una dirección parecida, el coseno del ángulo que forman se acerca a uno. Aquí hacemos esa comparación en muchas más dimensiones. Y recordad, dos opiniones pueden tratar el mismo tema y expresar valoraciones opuestas.
+
+00:02:17 · ¿Qué guarda Qdrant?
+¿Dónde guardamos el resultado? En la base de datos vectorial de la práctica. Fijaos en los tres componentes de cada punto. El identificador enlaza con la opinión, el vector permite comparar significados y los datos asociados nos permitirán limitar la búsqueda, por ejemplo, al hotel de Laredo.
+
+00:02:38 · ¿Basta con contar veinticuatro puntos?
+Antes de darlo por bueno, comparad los identificadores de las dos colecciones. ¿Bastaría con contar veinticuatro puntos? Imaginad que falta el uno y, por error, hemos incluido el veinticinco. El total seguiría cuadrando. Buscad también el texto original y comprobad a qué hotel pertenece.
+
+00:02:58 · ¿Qué vais a entregar?
+Guardad el identificador de la opinión, el modelo utilizado, la dimensión del vector y la comprobación que acabáis de hacer. Y ahora pensad en una pregunta para el buscador. ¿Encontrará la queja de Laredo aunque el cliente nunca haya escrito la palabra descansar? Lo comprobaremos en la siguiente práctica.

@@ -6,7 +6,7 @@ Empieza por el CSV de veinte reservas. Cambia a la muestra documental al llegar 
 
 ## ¿Cinco reservas o doce noches?
 
-Recepción cuenta cinco reservas en Laredo y gerencia ve doce noches en su informe. ¿Pueden tener razón las dos? Sigue el recorrido de las siete prácticas en **4 minutos y 49 segundos**.
+Recepción cuenta cinco reservas en Laredo y gerencia ve doce noches en su informe. ¿Pueden tener razón las dos? Sigue el recorrido de las siete prácticas originales en **4 minutos y 49 segundos**. Después de PyMongo puedes explorar dos prácticas opcionales sobre las opiniones de los huéspedes.
 
 <video controls playsinline preload="none" poster="../guia-ut2-portada.jpg" aria-label="Videoguía de la UT2 del almacenamiento al cierre por hotel" style="display:block;width:100%;max-width:900px;margin:1rem auto;border-radius:12px">
   <source src="../guia-ut2.mp4" type="video/mp4">
@@ -69,6 +69,22 @@ Recepción cuenta cinco reservas en Laredo y gerencia ve doce noches en su infor
     ¿Cómo enviarías a gerencia un resultado reproducible?
 
     [:material-arrow-right: Abrir práctica](pymongo.md)
+
+-   **2.10–2.11 · Embeddings y Qdrant · Opcional**
+
+    ---
+
+    ¿Cómo relacionas cada una de las 24 opiniones de MongoDB con su vector en Qdrant?
+
+    [:material-arrow-right: Abrir práctica](vectorial.md)
+
+-   **2.12 · Recuperación semántica · Opcional**
+
+    ---
+
+    ¿Cuántas de las tres primeras opiniones ayudan realmente a investigar las quejas sobre el descanso?
+
+    [:material-arrow-right: Abrir práctica](retrieval.md)
 
 -   **Práctica integradora · Cierre de las 8:00**
 

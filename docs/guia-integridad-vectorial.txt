@@ -1,0 +1,34 @@
+UT3 · AMPLIACIÓN 3.7 · INTEGRIDAD DEL ÍNDICE VECTORIAL
+BDA · IES Ataúlfo Argenta
+Opiniones ficticias de la ampliación de integridad vectorial.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/integridad-vectorial/
+
+00:00:00 · ¿Qué versión devuelve el buscador?
+Imaginad que en el hotel de Laredo corrigen una opinión. Nos dicen que los huéspedes durmieron de maravilla, pero que el aparcamiento les salió carísimo. Sin embargo, el buscador todavía conserva la versión anterior, que hablaba de una noche en vela. ¿Cómo demostraríais que esa opinión se ha quedado desactualizada?
+
+00:00:20 · Preparad el perfil de integridad
+Vamos a comprobarlo con el perfil vectorial de la unidad tres. Desde la carpeta del laboratorio, ejecutad la orden de inicio. Cuando esté listo, lanzad la prueba y abrid el cuaderno. Si venís de otro perfil, recordad guardar vuestras evidencias y pararlo antes de cambiar.
+
+00:00:38 · Seguid la opinión número 1
+En el cuaderno vamos a trabajar con copias de veinticuatro opiniones ficticias. En Mongo tenemos los textos de origen. En el índice vectorial guardamos una representación de cada opinión y algunos datos que permiten identificarla. Fijaos en el número uno. Ese identificador es el que nos permite seguir la opinión de Laredo en ambos sistemas.
+
+00:01:01 · ¿Qué ocurre si solo cambia el texto?
+Ahora, en la copia de Mongo, modificad el texto de la primera opinión. Antes de actualizar el índice, haced una pausa. Si volvemos a contar los documentos y los puntos, ¿qué diferencia vamos a encontrar? Ninguna. Seguimos teniendo la misma cantidad. Para descubrir el cambio necesitamos mirar dentro de cada registro.
+
+00:01:24 · Comparad la huella y la versión
+Recuperemos la idea de la huella. Calculadla a partir del texto actual y comparadla con la que se guardó al generar el vector. Si son distintas, ya tenéis una pista. Y si coinciden, revisad también el modelo y su versión. Dos modelos pueden producir vectores del mismo tamaño y representar el texto de formas diferentes.
+
+00:01:46 · ¿Qué identificadores faltan o sobran?
+¿Y si una opinión no aparece en los dos sitios? Comparad los identificadores. Si está en Mongo y falta en el índice, habrá que generar su vector. Si ocurre al revés, tenéis un punto huérfano. Antes de retirarlo, comprobad que estáis consultando la colección correcta y que habéis leído todo el origen.
+
+00:02:07 · Reparad solo lo que ha cambiado
+Volvamos al número uno. Generad el vector del texto corregido y guardadlo con el mismo identificador, junto con la huella y la versión del modelo. Así actualizamos el punto que ya existía. Repetid la comprobación. Si hemos reparado todas las diferencias y nada más ha cambiado, ¿cuántas actualizaciones deberían hacer falta ahora?
+
+00:02:31 · Reconstruid en otra colección
+Hagamos una prueba más. Reconstruid el índice en otra colección a partir de los documentos conservados en Mongo. Utilizad el mismo modelo y repetid la misma consulta en ambas colecciones. Comparad los identificadores, las puntuaciones y los textos que recuperáis. Si hay un empate, revisadlo antes de interpretar una diferencia de orden.
+
+00:02:54 · ¿Un resultado actualizado es útil?
+Y ahora, ¿qué pasa si la opinión de Laredo sigue apareciendo al preguntar por el descanso? Leedla otra vez. La frase dice que durmieron de maravilla. Habla de descanso, aunque la queja sea por el aparcamiento. Un resultado puede estar actualizado y, al mismo tiempo, ser poco útil para responder a una pregunta concreta.
+
+00:03:16 · ¿Qué necesita el siguiente turno?
+Para cerrar el parte, guardad la comparación inicial, las operaciones de reparación y la comprobación final. Medid por separado cuánto tarda actualizar los cambios y cuánto tarda reconstruir la colección completa. Y explicad a vuestro compañero qué tendríais que conservar para repetir la recuperación mañana. Esa será vuestra evidencia de esta ampliación.
