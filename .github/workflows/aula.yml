@@ -6,6 +6,31 @@ on:
 permissions:
   contents: read
 jobs:
+  opiniones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validar perfiles y construir el entorno de CPU
+        run: |
+          python3 aula.py validar
+          python3 aula.py iniciar ut2-vectorial
+      - name: Comparar métodos, sincronizar y reconstruir
+        run: |
+          python3 aula.py probar ut2-vectorial
+          python3 aula.py probar ut2-retrieval
+          python3 aula.py probar ut3-vectorial
+          python3 aula.py probar ut3-vectorial
+      - name: Ejecutar los tres cuadernos
+        run: |
+          docker compose --profile ut2-vectorial exec -T vectores bash -ec '
+            for tema in vectorial retrieval integridad-vectorial; do
+              f="bda-$tema.ipynb"
+              test -r "$f"
+              jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=300 --output-dir=/tmp "$f"
+            done'
   comprobar:
     runs-on: ubuntu-latest
     timeout-minutes: 18
