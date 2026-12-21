@@ -8,8 +8,9 @@ from pathlib import Path
 
 os.chdir(Path(__file__).resolve().parent)
 os.environ.pop("COMPOSE_PROFILES", None)
+vectoriales = ("ut2-vectorial", "ut2-retrieval", "ut3-vectorial")
 perfiles = ("ut2-hadoop", "ut2-distribuido", "ut2-mongo", "ut2-replicas",
-            "ut2-sharding", "ut3-integridad", "ut3-migracion")
+            "ut2-sharding", "ut3-integridad", "ut3-migracion") + vectoriales
 cli = argparse.ArgumentParser(description=__doc__)
 cli.add_argument("accion", choices=["iniciar", "probar", "estado", "parar", "validar"])
 cli.add_argument("perfil", nargs="?", choices=perfiles)
@@ -67,6 +68,12 @@ def replicar(n, archivo):
     esperar(n,["mongosh","--quiet","--eval","db.hello().primary"],":27017")
 
 def inicio(servicios):
+    if p in vectoriales:
+        dc("up","-d","--build")
+        esperar("mongo",["mongosh","--quiet","--eval","db.runCommand({ping:1}).ok"],"1")
+        esperar("vectores",["python","-c","import urllib.request as u;print(u.urlopen('http://qdrant:6333/readyz', timeout=5).status)"],"200")
+        ejecutar("vectores","python","/practicas/motor_vectorial.py","preparar")
+        return
     if "namenode" in servicios:
         dc("build","namenode")
         iniciar_hdfs("namenode",sorted(n for n in servicios if n.startswith("datanode")))
@@ -98,7 +105,9 @@ def inicio(servicios):
         script("recepcion","anadir-shards")
 
 def prueba():
-    if p=="ut2-mongo":
+    if p in vectoriales:
+        ejecutar("vectores","python","/practicas/motor_vectorial.py",p)
+    elif p=="ut2-mongo":
         script("mongo","comprobar_consultas","hotel")
         ejecutar("cuaderno","env","HOTEL_MONGO_URI=mongodb://mongo:27017","python","/practicas/parte_gerencia.py")
     elif p=="ut2-replicas":

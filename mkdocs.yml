@@ -84,6 +84,8 @@ nav:
       - 2.8 · Réplicas: replicas.md
       - 2.8 · Particiones: sharding.md
       - 2.9 · PyMongo: pymongo.md
+      - 2.10–2.11 · Embeddings y Qdrant: vectorial.md
+      - 2.12 · Recuperación semántica: retrieval.md
       - Práctica integradora: cierre.md
   - UT3:
       - Recorrido de la unidad: ut3.md
@@ -91,6 +93,7 @@ nav:
       - 3.3–3.4 · Huellas y cliente: huellas.md
       - 3.5 · Diagnóstico y réplicas: integridad.md
       - 3.6 · Migración con DistCp: migracion.md
+      - 3.7 · Integridad vectorial: integridad-vectorial.md
       - Taller · AWS EMR: emr.md
       - Práctica integradora: recuperacion.md
   - Ayuda: ayuda.md

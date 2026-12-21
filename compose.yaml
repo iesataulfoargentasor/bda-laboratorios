@@ -163,6 +163,9 @@ services:
   mongo:
     profiles:
     - ut2-mongo
+    - ut2-vectorial
+    - ut2-retrieval
+    - ut3-vectorial
     hostname: mongo
     image: mongo:7.0
     ports:
@@ -323,6 +326,34 @@ services:
     volumes:
     - vol_li_b:/data/db
     - ./practicas:/practicas:ro
+  qdrant:
+    profiles: [ut2-vectorial, ut2-retrieval, ut3-vectorial]
+    image: qdrant/qdrant:v1.16.2
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+    volumes:
+    - indice:/qdrant/storage
+    - instantaneas:/qdrant/snapshots
+  vectores:
+    profiles: [ut2-vectorial, ut2-retrieval, ut3-vectorial]
+    build:
+      context: .
+      dockerfile: Vectorial.Dockerfile
+    ports:
+    - 127.0.0.1:18888:8888
+    environment:
+      PYTHONPATH: /practicas
+      HF_HOME: /home/alumno/.cache/huggingface
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_XET: "1"
+      TOKENIZERS_PARALLELISM: "false"
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    volumes:
+    - ./practicas:/practicas:ro
+    - ./docs:/guias:ro
+    - trabajo_vectorial:/home/alumno/trabajo
+    - modelos:/home/alumno/.cache/huggingface
   cuaderno:
     profiles:
     - ut2-mongo
@@ -351,3 +382,7 @@ volumes:
   vol_li_a: {}
   vol_li_b: {}
   cuadernos: {}
+  indice: {}
+  instantaneas: {}
+  modelos: {}
+  trabajo_vectorial: {}
