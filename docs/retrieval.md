@@ -116,6 +116,16 @@ El ejemplo ilustra el cálculo. Usa tus cifras y revisa los valores `P@k` y `R@k
 ??? success "Comprueba el límite"
     Incluso con tres aciertos solo recuperarías tres de las cuatro opiniones relevantes. La cobertura máxima sería del 75 % y la precisión del 100 %.
 
+??? example "Después de calcular tus resultados · Una ejecución real en Docker"
+    En la [prueba del laboratorio](https://github.com/iesataulfoargentasor/bda-laboratorios/actions/runs/50904827382/job/157134209987), la consulta de descanso devolvió estos identificadores.
+
+    | Método | ID en orden | Aciertos | P@3 | R@3 |
+    |---|---|---:|---:|---:|
+    | Literal | 5 | 0 | 0 % | 0 % |
+    | Vectorial | 5, 3, 4 | 2 | 66,7 % | 50 % |
+
+    La opinión 5 habla de descansar, pero sus huéspedes durmieron de maravilla. Si Calidad lee solo el primer resultado, pierde las dos quejas que aparecen después. Además, la opinión 1, «No pudimos pegar ojo», queda fuera de las tres primeras. Prueba «¿Quién no pudo dormir por la noche?» y explica qué cambia. Mantén las etiquetas originales para comparar ambas preguntas. El orden de esta ejecución sirve para razonar sobre los errores, no es una lista que tengas que reproducir de memoria.
+
 ## 5. Limita la consulta a Laredo
 
 Aplica el filtro de hotel en la propia búsqueda. Si filtras después de recuperar solo tres resultados globales, puedes perder opiniones de Laredo que quedaron fuera de los tres primeros puestos.
