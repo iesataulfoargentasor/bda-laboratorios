@@ -72,7 +72,15 @@ En las siguientes sesiones abre la terminal dentro de esa carpeta. Ejecuta `dir`
     ```
 
 
-Verás **siete perfiles**. Esta comprobación lee la configuración sin arrancar contenedores.
+Verás **diez perfiles**. El vídeo muestra los siete originales. Se han añadido tres perfiles para la ampliación opcional de opiniones de huéspedes. Esta comprobación lee la configuración sin arrancar contenedores.
+
+| Si tu sesión trata de… | Perfil |
+|---|---|
+| [2.10–2.11 · Embeddings y Qdrant](vectorial.md) | `ut2-vectorial` |
+| [2.12 · Recuperación semántica](retrieval.md) | `ut2-retrieval` |
+| [3.7 · Integridad vectorial](integridad-vectorial.md) | `ut3-vectorial` |
+
+Si es tu primera clase, continúa con Hadoop. Para los perfiles vectoriales reserva tiempo y conexión a Internet la primera vez. Además de las imágenes, el laboratorio descarga el modelo de texto para ejecutarlo en la CPU.
 
 ## 3. Arranca solo el escenario de la sesión
 

@@ -1,0 +1,310 @@
+1
+00:00:00,100 --> 00:00:02,500
+¿Qué huéspedes tuvieron problemas para
+descansar?
+
+2
+00:00:03,362 --> 00:00:04,725
+Esa es la pregunta que nos
+
+3
+00:00:04,738 --> 00:00:06,450
+dejó la responsable de calidad.
+
+4
+00:00:07,312 --> 00:00:09,425
+Ya tenemos las opiniones preparadas.
+
+5
+00:00:10,300 --> 00:00:12,975
+Hoy vamos a pedirle al buscador tres
+resultados
+
+6
+00:00:12,988 --> 00:00:15,288
+y, antes de recomendárselo a los hoteles,
+
+7
+00:00:15,512 --> 00:00:18,075
+vamos a comprobar cuántos nos sirven de
+verdad.
+
+8
+00:00:18,950 --> 00:00:21,175
+Guardad el trabajo de la sesión anterior.
+
+9
+00:00:22,100 --> 00:00:24,675
+Si tenéis que cambiar de perfil, paradlo
+desde
+
+10
+00:00:24,688 --> 00:00:27,675
+vuestro equipo y arrancad el de recuperación
+semántica.
+
+11
+00:00:28,538 --> 00:00:30,125
+Ejecutad la prueba y abrid
+
+12
+00:00:30,138 --> 00:00:31,750
+el cuaderno de este apartado.
+
+13
+00:00:32,612 --> 00:00:34,650
+Como siempre, en Ubuntu utilizad la
+
+14
+00:00:34,662 --> 00:00:36,700
+orden de Python que termina en tres.
+
+15
+00:00:37,562 --> 00:00:39,975
+De momento, dejad el buscador a un lado.
+
+16
+00:00:40,838 --> 00:00:42,712
+Leed las opiniones y acordad qué
+
+17
+00:00:42,725 --> 00:00:45,038
+significa tener un problema para descansar.
+
+18
+00:00:45,912 --> 00:00:48,200
+En el ejercicio contamos las quejas por no
+
+19
+00:00:48,212 --> 00:00:50,575
+poder dormir o por despertarse de madrugada.
+
+20
+00:00:51,438 --> 00:00:53,475
+¿Incluiríais la del comedor ruidoso
+
+21
+00:00:53,488 --> 00:00:54,675
+a la hora del almuerzo?
+
+22
+00:00:55,550 --> 00:00:58,512
+Con ese criterio tenemos cuatro opiniones
+relevantes.
+
+23
+00:00:59,388 --> 00:01:02,700
+Anotad sus identificadores antes de mirar
+los resultados.
+
+24
+00:01:03,562 --> 00:01:06,700
+Ahora probad una búsqueda literal con la
+palabra descansar.
+
+25
+00:01:07,575 --> 00:01:09,775
+La opinión cinco contiene esa palabra,
+
+26
+00:01:09,950 --> 00:01:11,725
+pero la familia durmió de maravilla.
+
+27
+00:01:12,588 --> 00:01:14,950
+Guardad el ejemplo para compararlo después.
+
+28
+00:01:15,812 --> 00:01:17,475
+Vamos a pasar la pregunta por el
+
+29
+00:01:17,488 --> 00:01:19,962
+mismo modelo que utilizamos para las
+reseñas.
+
+30
+00:01:20,875 --> 00:01:23,350
+Así obtenemos un vector que podemos comparar
+
+31
+00:01:23,362 --> 00:01:25,312
+con los que guardamos en la colección.
+
+32
+00:01:26,175 --> 00:01:28,200
+Pedimos los tres puntos más próximos
+
+33
+00:01:28,212 --> 00:01:29,825
+según la similitud del coseno.
+
+34
+00:01:30,700 --> 00:01:34,012
+A este proceso de recuperar información lo
+llamamos retrieval.
+
+35
+00:01:34,875 --> 00:01:37,338
+Leed los tres textos que os hayan salido.
+
+36
+00:01:38,212 --> 00:01:40,338
+Fijaos en el orden, la puntuación
+
+37
+00:01:40,350 --> 00:01:42,038
+y el identificador de cada uno.
+
+38
+00:01:42,912 --> 00:01:44,700
+Una puntuación alta no equivale
+
+39
+00:01:44,712 --> 00:01:46,350
+a una probabilidad de acierto.
+
+40
+00:01:47,225 --> 00:01:48,662
+¿Cómo podríamos saber si los
+
+41
+00:01:48,675 --> 00:01:50,575
+resultados responden a la pregunta?
+
+42
+00:01:51,438 --> 00:01:54,188
+Recuperad la lista que preparasteis al
+principio.
+
+43
+00:01:55,050 --> 00:01:56,838
+Hagamos un ejemplo de cálculo.
+
+44
+00:01:57,712 --> 00:02:00,825
+Imaginad que dos de los tres resultados son
+relevantes.
+
+45
+00:02:01,688 --> 00:02:03,938
+¿Qué proporción de lo que recibimos nos
+sirve?
+
+46
+00:02:04,800 --> 00:02:05,738
+Dos de tres.
+
+47
+00:02:06,625 --> 00:02:07,975
+Esa es la precisión.
+
+48
+00:02:08,850 --> 00:02:10,175
+Y de las cuatro quejas que
+
+49
+00:02:10,188 --> 00:02:12,988
+sabíamos que existían, ¿cuántas encontramos?
+
+50
+00:02:13,900 --> 00:02:14,862
+Dos de cuatro.
+
+51
+00:02:15,800 --> 00:02:17,112
+Esa es la cobertura.
+
+52
+00:02:17,975 --> 00:02:19,688
+Ahora la responsable nos pide
+
+53
+00:02:19,700 --> 00:02:21,112
+que nos limitemos a Laredo.
+
+54
+00:02:21,988 --> 00:02:24,638
+Aplicad el filtro de hotel al hacer la
+consulta.
+
+55
+00:02:25,500 --> 00:02:28,600
+¿Cuántas opiniones relevantes quedan en
+nuestra referencia?
+
+56
+00:02:29,462 --> 00:02:31,638
+Solo dos, la primera y la cuarta.
+
+57
+00:02:32,512 --> 00:02:34,925
+Si evaluáis esta búsqueda, utilizad esas
+
+58
+00:02:34,938 --> 00:02:37,525
+dos como referencia para calcular la
+cobertura.
+
+59
+00:02:38,388 --> 00:02:40,925
+Repetid el contraste con las quejas por el
+precio
+
+60
+00:02:40,938 --> 00:02:43,462
+del aparcamiento y por la limpieza de los
+baños.
+
+61
+00:02:44,375 --> 00:02:46,388
+Reservad las veinticuatro opiniones
+
+62
+00:02:46,400 --> 00:02:48,400
+etiquetadas para evaluar la calidad.
+
+63
+00:02:49,262 --> 00:02:51,125
+Si queréis comparar tiempos con tres
+
+64
+00:02:51,138 --> 00:02:53,638
+mil opiniones sintéticas, hacedlo aparte.
+
+65
+00:02:54,512 --> 00:02:57,625
+Esa colección grande no tiene las respuestas
+de referencia.
+
+66
+00:02:58,500 --> 00:03:00,650
+Para terminar, elegid un acierto y un
+
+67
+00:03:00,662 --> 00:03:02,650
+error que os hayan llamado la atención.
+
+68
+00:03:03,500 --> 00:03:07,175
+Mostrad la pregunta, los textos recuperados
+y vuestras medidas.
+
+69
+00:03:08,038 --> 00:03:10,000
+Después explicad a la responsable de
+
+70
+00:03:10,012 --> 00:03:12,875
+calidad cuándo utilizaríais una búsqueda
+semántica y
+
+71
+00:03:12,888 --> 00:03:16,050
+cuándo necesitaríais además un filtro
+exacto.
+
+72
+00:03:16,925 --> 00:03:19,525
+¿Qué evidencia le enseñaríais para
+convencerla?

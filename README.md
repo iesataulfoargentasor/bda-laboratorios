@@ -29,7 +29,7 @@ cd bda-laboratorios
 python aula.py validar
 ```
 
-Verás la lista de servicios de los siete escenarios. Esta orden solo revisa la configuración. Los laboratorios usan su propia red y sus propios volúmenes. Antes de empezar, comprueba con `docker ps` que otro Hadoop no esté utilizando 9870 y 8088. No hace falta arrancar el [stack general](https://iesataulfoargentasor.github.io/bigdata-stack-docker/).
+Verás los servicios de diez perfiles, los siete originales y tres de ampliación opcional. Esta orden solo revisa la configuración. Los laboratorios usan su propia red y sus propios volúmenes. Antes de empezar, comprueba con `docker ps` que otro Hadoop no esté utilizando 9870 y 8088. No hace falta arrancar el [stack general](https://iesataulfoargentasor.github.io/bigdata-stack-docker/).
 
 **3. Arranca Hadoop.** Haz una predicción con [reservas.csv](practicas/reservas.csv). ¿Cuántas noches suman las cinco reservas de Laredo?
 
@@ -77,8 +77,11 @@ Ejecuta `python aula.py iniciar PERFIL` y después `python aula.py probar PERFIL
 | 2.5–2.7 y 2.9 | `ut2-mongo` | 30 comprobaciones de consultas y parte de gerencia con PyMongo. |
 | 2.8 y 2.9 | `ut2-replicas` | Tres miembros del conjunto hotelrs. Prueba de reserva de aparcamiento con transacción y reversión. |
 | 2.8 | `ut2-sharding` | Dos shards, corte en Potes, ubicación de rangos y conservación del contenido en las dos estrategias de particionado. |
+| 2.10–2.11 · Opcional | `ut2-vectorial` | Vínculo entre el texto de cada opinión en MongoDB y su vector en Qdrant. |
+| 2.12 · Opcional | `ut2-retrieval` | Tres primeros resultados, relevancia y filtros por hotel. |
 | 3.1–3.5 | `ut3-integridad` | Tres DataNodes. Comprueba las ubicaciones reales, las huellas y el cierre recuperado. |
 | 3.6 | `ut3-migracion` | Dos HDFS con volúmenes separados. DistCp copia el cierre al destino y lo restaura en otra ruta del origen. |
+| 3.7 · Opcional | `ut3-vectorial` | Detección y corrección de diferencias entre la fuente y el índice vectorial. |
 
 Los perfiles Hadoop comparten el HDFS de origen. Cuando vuelvas al perfil de un solo DataNode, las réplicas almacenadas en los otros dos estarán fuera de línea. Vuelve a `ut3-integridad` para leer esos datos. Los trabajadores comparten un ordenador físico. Un CSV de 20 filas sirve para comprobar el resultado. Para estudiar rendimiento, usa [el generador de varias entradas](practicas/generar_reservas_grandes.py), conserva la misma entrada y compara las medianas de tres ejecuciones tras calentar cada configuración.
 
@@ -112,6 +115,17 @@ with MongoClient("mongodb://mongo:27017") as cliente:
 Para 2.7, abre `docker compose --profile ut2-mongo exec mongo mongosh hotel_modelado` y ejecuta `load('/practicas/preparar_modelado.js')` una sola vez. Sigue los ejercicios de [modelado](https://iesataulfoargentasor.github.io/bda_2026_2027/ut2/modelado/) antes de cargar `comprobar_buckets.js`.
 
 En `ut2-replicas` observa el primario con `docker compose --profile ut2-replicas exec rs-laredo mongosh --eval "rs.status()"`. En `ut2-sharding` usa `docker compose --profile ut2-sharding exec recepcion mongosh hotel` y escribe `sh.status()` antes y después de probar. El primer ensayo mueve el rango y los siguientes verifican su ubicación. El router escucha en 27117. El conjunto de configuración tiene un solo miembro y cada shard tiene dos. Es una topología de enseñanza.
+
+## Ampliación opcional · Opiniones de los huéspedes
+
+¿Puedes encontrar «No pudimos pegar ojo en toda la noche» cuando buscas problemas para descansar? Trabajarás con [24 opiniones ficticias](practicas/datos_opiniones.py) distintas de las seis de la práctica documental. Para empezar, guarda tu trabajo y para el perfil anterior. La primera ejecución necesita Internet para descargar las imágenes y el modelo, que después se ejecuta en CPU.
+
+```text
+python aula.py iniciar ut2-vectorial
+python aula.py probar ut2-vectorial
+```
+
+Sigue [2.10–2.11 · Embeddings y Qdrant](https://iesataulfoargentasor.github.io/bda-laboratorios/vectorial/), [2.12 · Recuperación semántica](https://iesataulfoargentasor.github.io/bda-laboratorios/retrieval/) y [3.7 · Integridad vectorial](https://iesataulfoargentasor.github.io/bda-laboratorios/integridad-vectorial/). Guarda las evidencias antes de cambiar de perfil. El servidor de Jupyter de estos tres perfiles se llama `vectores`.
 
 ## UT3 · ¿Qué cierre publicarías?
 

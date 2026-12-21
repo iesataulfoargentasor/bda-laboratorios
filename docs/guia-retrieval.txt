@@ -1,0 +1,34 @@
+UT2 · 2.12 · RECUPERACIÓN SEMÁNTICA
+BDA · IES Ataúlfo Argenta
+Opiniones ficticias del grupo hotelero de Cantabria.
+Fuente: https://iesataulfoargentasor.github.io/bda-laboratorios/retrieval/
+
+00:00:00 · ¿Nos sirven las tres primeras opiniones?
+¿Qué huéspedes tuvieron problemas para descansar? Esa es la pregunta que nos dejó la responsable de calidad. Ya tenemos las opiniones preparadas. Hoy vamos a pedirle al buscador tres resultados y, antes de recomendárselo a los hoteles, vamos a comprobar cuántos nos sirven de verdad.
+
+00:00:18 · Preparad el perfil de búsqueda
+Guardad el trabajo de la sesión anterior. Si tenéis que cambiar de perfil, paradlo desde vuestro equipo y arrancad el de recuperación semántica. Ejecutad la prueba y abrid el cuaderno de este apartado. Como siempre, en Ubuntu utilizad la orden de Python que termina en tres.
+
+00:00:37 · ¿Qué cuenta como una queja de descanso?
+De momento, dejad el buscador a un lado. Leed las opiniones y acordad qué significa tener un problema para descansar. En el ejercicio contamos las quejas por no poder dormir o por despertarse de madrugada. ¿Incluiríais la del comedor ruidoso a la hora del almuerzo?
+
+00:00:55 · Guardad la respuesta de referencia
+Con ese criterio tenemos cuatro opiniones relevantes. Anotad sus identificadores antes de mirar los resultados. Ahora probad una búsqueda literal con la palabra descansar. La opinión cinco contiene esa palabra, pero la familia durmió de maravilla. Guardad el ejemplo para compararlo después.
+
+00:01:15 · Recuperación semántica con Qdrant
+Vamos a pasar la pregunta por el mismo modelo que utilizamos para las reseñas. Así obtenemos un vector que podemos comparar con los que guardamos en la colección. Pedimos los tres puntos más próximos según la similitud del coseno. A este proceso de recuperar información lo llamamos retrieval.
+
+00:01:34 · Leed los resultados antes de puntuar
+Leed los tres textos que os hayan salido. Fijaos en el orden, la puntuación y el identificador de cada uno. Una puntuación alta no equivale a una probabilidad de acierto. ¿Cómo podríamos saber si los resultados responden a la pregunta? Recuperad la lista que preparasteis al principio.
+
+00:01:54 · Dos aciertos entre tres resultados
+Hagamos un ejemplo de cálculo. Imaginad que dos de los tres resultados son relevantes. ¿Qué proporción de lo que recibimos nos sirve? Dos de tres. Esa es la precisión. Y de las cuatro quejas que sabíamos que existían, ¿cuántas encontramos? Dos de cuatro. Esa es la cobertura.
+
+00:02:17 · ¿Qué cambia al filtrar por Laredo?
+Ahora la responsable nos pide que nos limitemos a Laredo. Aplicad el filtro de hotel al hacer la consulta. ¿Cuántas opiniones relevantes quedan en nuestra referencia? Solo dos, la primera y la cuarta. Si evaluáis esta búsqueda, utilizad esas dos como referencia para calcular la cobertura.
+
+00:02:37 · Calidad y rendimiento por separado
+Repetid el contraste con las quejas por el precio del aparcamiento y por la limpieza de los baños. Reservad las veinticuatro opiniones etiquetadas para evaluar la calidad. Si queréis comparar tiempos con tres mil opiniones sintéticas, hacedlo aparte. Esa colección grande no tiene las respuestas de referencia.
+
+00:02:58 · ¿Qué recomendaríais a la responsable?
+Para terminar, elegid un acierto y un error que os hayan llamado la atención. Mostrad la pregunta, los textos recuperados y vuestras medidas. Después explicad a la responsable de calidad cuándo utilizaríais una búsqueda semántica y cuándo necesitaríais además un filtro exacto. ¿Qué evidencia le enseñaríais para convencerla?

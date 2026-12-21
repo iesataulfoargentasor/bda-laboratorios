@@ -1,0 +1,348 @@
+1
+00:00:00,100 --> 00:00:01,338
+Imaginad que en el hotel
+
+2
+00:00:01,350 --> 00:00:03,075
+de Laredo corrigen una opinión.
+
+3
+00:00:03,938 --> 00:00:06,512
+Nos dicen que los huéspedes durmieron de
+maravilla,
+
+4
+00:00:06,738 --> 00:00:08,962
+pero que el aparcamiento les salió carísimo.
+
+5
+00:00:09,825 --> 00:00:12,825
+Sin embargo, el buscador todavía conserva la
+versión
+
+6
+00:00:12,838 --> 00:00:15,212
+anterior, que hablaba de una noche en vela.
+
+7
+00:00:16,075 --> 00:00:19,600
+¿Cómo demostraríais que esa opinión se ha
+quedado desactualizada?
+
+8
+00:00:20,475 --> 00:00:22,250
+Vamos a comprobarlo con el perfil
+
+9
+00:00:22,262 --> 00:00:23,850
+vectorial de la unidad tres.
+
+10
+00:00:24,775 --> 00:00:26,612
+Desde la carpeta del laboratorio,
+
+11
+00:00:26,825 --> 00:00:28,588
+ejecutad la orden de inicio.
+
+12
+00:00:29,450 --> 00:00:31,088
+Cuando esté listo, lanzad la
+
+13
+00:00:31,100 --> 00:00:32,612
+prueba y abrid el cuaderno.
+
+14
+00:00:33,488 --> 00:00:35,900
+Si venís de otro perfil, recordad guardar
+
+15
+00:00:35,912 --> 00:00:38,400
+vuestras evidencias y pararlo antes de
+cambiar.
+
+16
+00:00:39,275 --> 00:00:40,988
+En el cuaderno vamos a trabajar
+
+17
+00:00:41,000 --> 00:00:43,612
+con copias de veinticuatro opiniones
+ficticias.
+
+18
+00:00:44,488 --> 00:00:46,625
+En Mongo tenemos los textos de origen.
+
+19
+00:00:47,488 --> 00:00:50,300
+En el índice vectorial guardamos una
+representación de
+
+20
+00:00:50,312 --> 00:00:53,375
+cada opinión y algunos datos que permiten
+identificarla.
+
+21
+00:00:54,238 --> 00:00:55,788
+Fijaos en el número uno.
+
+22
+00:00:56,662 --> 00:00:59,025
+Ese identificador es el que nos permite
+seguir
+
+23
+00:00:59,038 --> 00:01:01,088
+la opinión de Laredo en ambos sistemas.
+
+24
+00:01:01,975 --> 00:01:03,650
+Ahora, en la copia de Mongo,
+
+25
+00:01:03,800 --> 00:01:06,012
+modificad el texto de la primera opinión.
+
+26
+00:01:06,888 --> 00:01:09,725
+Antes de actualizar el índice, haced una
+pausa.
+
+27
+00:01:10,588 --> 00:01:12,575
+Si volvemos a contar los documentos y
+
+28
+00:01:12,588 --> 00:01:15,138
+los puntos, ¿qué diferencia vamos a
+encontrar?
+
+29
+00:01:16,012 --> 00:01:16,788
+Ninguna.
+
+30
+00:01:17,712 --> 00:01:19,738
+Seguimos teniendo la misma cantidad.
+
+31
+00:01:20,612 --> 00:01:22,538
+Para descubrir el cambio necesitamos
+
+32
+00:01:22,550 --> 00:01:24,200
+mirar dentro de cada registro.
+
+33
+00:01:25,062 --> 00:01:26,975
+Recuperemos la idea de la huella.
+
+34
+00:01:27,850 --> 00:01:30,700
+Calculadla a partir del texto actual y
+comparadla
+
+35
+00:01:30,712 --> 00:01:32,675
+con la que se guardó al generar el vector.
+
+36
+00:01:33,562 --> 00:01:36,062
+Si son distintas, ya tenéis una pista.
+
+37
+00:01:36,950 --> 00:01:38,862
+Y si coinciden, revisad también
+
+38
+00:01:38,875 --> 00:01:40,212
+el modelo y su versión.
+
+39
+00:01:41,075 --> 00:01:44,062
+Dos modelos pueden producir vectores del
+mismo tamaño
+
+40
+00:01:44,075 --> 00:01:46,525
+y representar el texto de formas diferentes.
+
+41
+00:01:47,400 --> 00:01:48,500
+¿Y si una opinión no
+
+42
+00:01:48,512 --> 00:01:49,938
+aparece en los dos sitios?
+
+43
+00:01:50,800 --> 00:01:52,562
+Comparad los identificadores.
+
+44
+00:01:53,425 --> 00:01:54,938
+Si está en Mongo y falta en
+
+45
+00:01:54,950 --> 00:01:57,025
+el índice, habrá que generar su vector.
+
+46
+00:01:57,900 --> 00:02:00,625
+Si ocurre al revés, tenéis un punto
+huérfano.
+
+47
+00:02:01,512 --> 00:02:04,575
+Antes de retirarlo, comprobad que estáis
+consultando la
+
+48
+00:02:04,588 --> 00:02:07,462
+colección correcta y que habéis leído todo
+el origen.
+
+49
+00:02:08,338 --> 00:02:09,825
+Volvamos al número uno.
+
+50
+00:02:10,700 --> 00:02:12,900
+Generad el vector del texto corregido y
+
+51
+00:02:12,912 --> 00:02:15,625
+guardadlo con el mismo identificador, junto
+con
+
+52
+00:02:15,638 --> 00:02:17,350
+la huella y la versión del modelo.
+
+53
+00:02:18,225 --> 00:02:20,875
+Así actualizamos el punto que ya existía.
+
+54
+00:02:21,750 --> 00:02:23,325
+Repetid la comprobación.
+
+55
+00:02:24,200 --> 00:02:26,600
+Si hemos reparado todas las diferencias y
+nada
+
+56
+00:02:26,612 --> 00:02:30,625
+más ha cambiado, ¿cuántas actualizaciones
+deberían hacer falta ahora?
+
+57
+00:02:31,488 --> 00:02:32,962
+Hagamos una prueba más.
+
+58
+00:02:33,862 --> 00:02:36,100
+Reconstruid el índice en otra colección a
+
+59
+00:02:36,112 --> 00:02:38,625
+partir de los documentos conservados en
+Mongo.
+
+60
+00:02:39,488 --> 00:02:41,438
+Utilizad el mismo modelo y repetid
+
+61
+00:02:41,450 --> 00:02:43,762
+la misma consulta en ambas colecciones.
+
+62
+00:02:44,625 --> 00:02:47,388
+Comparad los identificadores, las
+puntuaciones
+
+63
+00:02:47,400 --> 00:02:48,925
+y los textos que recuperáis.
+
+64
+00:02:49,788 --> 00:02:51,838
+Si hay un empate, revisadlo antes
+
+65
+00:02:51,850 --> 00:02:53,925
+de interpretar una diferencia de orden.
+
+66
+00:02:54,800 --> 00:02:56,650
+Y ahora, ¿qué pasa si la opinión de
+
+67
+00:02:56,662 --> 00:02:59,462
+Laredo sigue apareciendo al preguntar por el
+descanso?
+
+68
+00:03:00,325 --> 00:03:01,525
+Leedla otra vez.
+
+69
+00:03:02,400 --> 00:03:04,612
+La frase dice que durmieron de maravilla.
+
+70
+00:03:05,488 --> 00:03:07,112
+Habla de descanso, aunque la
+
+71
+00:03:07,125 --> 00:03:08,850
+queja sea por el aparcamiento.
+
+72
+00:03:09,712 --> 00:03:12,912
+Un resultado puede estar actualizado y, al
+mismo tiempo,
+
+73
+00:03:13,050 --> 00:03:15,912
+ser poco útil para responder a una pregunta
+concreta.
+
+74
+00:03:16,762 --> 00:03:19,712
+Para cerrar el parte, guardad la comparación
+inicial,
+
+75
+00:03:19,850 --> 00:03:22,712
+las operaciones de reparación y la
+comprobación final.
+
+76
+00:03:23,588 --> 00:03:26,612
+Medid por separado cuánto tarda actualizar
+los cambios
+
+77
+00:03:26,625 --> 00:03:29,325
+y cuánto tarda reconstruir la colección
+completa.
+
+78
+00:03:30,200 --> 00:03:32,575
+Y explicad a vuestro compañero qué tendríais
+
+79
+00:03:32,588 --> 00:03:35,250
+que conservar para repetir la recuperación
+mañana.
+
+80
+00:03:36,125 --> 00:03:38,725
+Esa será vuestra evidencia de esta
+ampliación.
